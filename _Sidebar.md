@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/XKkAqqy.png)
-[Home](https://github.com/Indyuce/mmoitems/wiki)
+[Home](https://github.com/Indyuce/mmocore/wiki)
 
 ## General
 * [[Item Types|Item-Types]]
