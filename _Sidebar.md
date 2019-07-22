@@ -1,13 +1,8 @@
 ![](https://i.imgur.com/XKkAqqy.png)
 [Home](https://github.com/Indyuce/mmocore/wiki)
 
-## General
-* [[Item Types|Item-Types]]
-* [[Item Stats & Options|Item-Stats-and-Options]]
-* [[Item Creation|Item-Creation]]
-
 ## Features
-* [[Mitigation|Mitigation]]
+* [[Waypoints|Waypoints]]
 * [[Elemental Damage|Elemental-Damage]]
 * [[Item Identification|Item-Identification]]
 * [[Item Tiers|Item-Tiers]]
