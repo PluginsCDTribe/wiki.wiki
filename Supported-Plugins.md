@@ -6,6 +6,10 @@ MMOCore has NO hard dependencies, but all of our soft dependencies are highly re
 
 This plugin is meant to go hand in hand with MMOCore. MMOItems provides Item restrictions, Item Stats, Quest Objectives, Triggers, Drop Table Items, and tons of other stuff. MMOItems is the only custom items plugin supported, and it can't be beat!
 
+* Mythicmobs
+
+Most of our mob features and custom drops tie into MythicMobs, the #1 mob creation plugin. Also **one of the most important features**, in order to create your own skills through MMOCore, you will utilize MythicMobs to make any skills you want.
+
 * CMI / Holograms / Holographic Displays
 
 Any one of these 3 plugins will hook into MMOCore to allow for special holograms built into the plugin.
