@@ -6,7 +6,7 @@
 
 
 ## Configuration Files
-* [Classes]
+* [[Classes]]
 * [[Recipes|Recipes]]
 * [[Classes|Classes]]
 * [[Classes|Classes]]
