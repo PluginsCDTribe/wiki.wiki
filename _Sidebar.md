@@ -12,18 +12,6 @@
 * [[Item Drop Tables|Item-Drop-Tables]]
 * [[Item Upgrading|Item-Upgrading]]
 
-## Crafting Stations
-* [[Crafting Stations|Crafting-Stations]]
-* [[Upgrading Recipes|Upgrading-Recipes]]
-* [[Recipe Conditions|Recipe-Conditions]]
-* [[Recipe Ingredients|Recipe-Ingredients]]
-
-## Item Management
-* [[Item Updater|Item-Updater]]
-
-## Abilities
-* [[Ability List|Ability-List]]
-
 ## Compatibility & API
 * [[Supported Plugins|Supported-Plugins]]
 * [[Custom Item Textures|Custom-Item-Textures]]
