@@ -6,7 +6,7 @@ Many plugins offer complicated formulas or restrictive level amounts, but not an
 
 # Default Config
 
-![](https://imgur.com/a/vAq9PW9)
+![](https://imgur.com/a/vAq9PW9.gif)
 
 In this default example, you start at level 1, then you need 400 EXP for level 2, 600 EXP for level 3, and so on. You can create as many levels as you want this method.
 
