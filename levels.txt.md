@@ -1,0 +1,13 @@
+# General
+
+levels.txt is where you define the amount of EXP needed to go from level to level within MMOCore! 
+
+Many plugins offer complicated formulas or restrictive level amounts, but not anymore.
+
+# Default Config
+
+![](https://imgur.com/a/vAq9PW9)
+
+In this default example, you start at level 1, then you need 400 EXP for level 2, 600 EXP for level 3, and so on. You can create as many levels as you want this method.
+
+Something to note, each time you level up, your EXP resets to 0/(required XP), the EXP does not build on itself.
