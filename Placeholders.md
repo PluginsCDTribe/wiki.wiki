@@ -1,4 +1,4 @@
-#Placeholders
+# Placeholders
 
 All placeholders automatically register upon plugin load, and require PAPI to work. You do not need to run any commands to initialize the placeholders.
 
