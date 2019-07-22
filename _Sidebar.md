@@ -3,21 +3,13 @@
 
 ## Features
 * [[Waypoints|Waypoints]]
-* [[Elemental Damage|Elemental-Damage]]
-* [[Item Identification|Item-Identification]]
-* [[Item Tiers|Item-Tiers]]
-* [[Gem Stones|Gem-Stones]]
-* [[Custom Durability|Custom-Durability]]
-* [[Item Sets|Item-Sets]]
-* [[Item Drop Tables|Item-Drop-Tables]]
-* [[Item Upgrading|Item-Upgrading]]
+
 
 ## Configuration Files
 * [[Classes|Classes]]
 
 ## Compatibility & API
 * [[Supported Plugins|Supported-Plugins]]
-* [[Custom Item Textures|Custom-Item-Textures]]
 * [[Plugin API|Plugin-API]]
 
 ## Other
