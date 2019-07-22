@@ -12,6 +12,9 @@
 * [[Item Drop Tables|Item-Drop-Tables]]
 * [[Item Upgrading|Item-Upgrading]]
 
+## Configuration Files
+* [[Classes|Classes]]
+
 ## Compatibility & API
 * [[Supported Plugins|Supported-Plugins]]
 * [[Custom Item Textures|Custom-Item-Textures]]
