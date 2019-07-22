@@ -13,7 +13,7 @@
 * [[Currency System]]
 * [[Custom Brewing]]
 * [[Custom Smelting]]
-* [[Player Skills]
+* [[Player Skills]]
 * [[Mana Explained]]
 * [[Waypoints]]
 * [[RPG Loot Chests]]
