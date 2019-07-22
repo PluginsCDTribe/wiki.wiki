@@ -25,6 +25,3 @@
 ## Compatibility & API
 * [[Supported Plugins|Supported-Plugins]]
 * [[Plugin API|Plugin-API]]
-
-## Other
-* [[Installation Guide|Installation-Guide]]
