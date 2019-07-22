@@ -1,1 +1,1 @@
-![Commands](https://imgur.com/a/TFjzaCR)
+![Commands](https://imgur.com/a/TFjzaCR.png)
