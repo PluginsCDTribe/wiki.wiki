@@ -8,7 +8,7 @@ Most of these items are from the /p, /profess, /waypoints, Bank, Anvil, /friend,
 
 **Something important to note is that you will need to use the placeholders like they are in the default template. If you want to display the proper thing, check the default template to see the built in placeholders. All of them are used in the default items.yml.**
 
-#Default Configuration (Will update as much as possible)
+# Default Configuration (Will update as much as possible)
 
 ```
 FISHING_PROFESSION:
