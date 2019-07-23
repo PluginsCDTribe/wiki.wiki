@@ -1,0 +1,18 @@
+# Overview
+
+Due to popular demand, one of MMOCores trademark features is its customizable class system! Setting up classes and giving them statistics is detailed in the "Classes Folder" section of the wiki.
+
+Our class system aims to provide a completely user determined class creation system that looks good and works good. We have picked up where other plugins have been abandoned!
+
+In order to bring up the class selection menu, you type /profess.
+![Profess Menu]([Imgur](https://imgur.com/xoM064u))
+
+In order to pick a class (or change classes) you will need a profess point. You get these via admin command. With this versatile command, the server administrators can hand out class points however they choose.
+
+![Profess Points being given]([Imgur](https://imgur.com/WdIqARy))
+
+Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
+
+The default class is human, and that is what players are initially. They will not be able to gain experience or level up in this class. 
+
+
