@@ -5,11 +5,12 @@ Due to popular demand, one of MMOCores trademark features is its customizable cl
 Our class system aims to provide a completely user determined class creation system that looks good and works good. We have picked up where other plugins have been abandoned!
 
 In order to bring up the class selection menu, you type /profess.
-![Profess Menu]([Imgur](https://imgur.com/xoM064u))
+
+![Profess Menu](https://i.imgur.com/xoM064u.gif)
 
 In order to pick a class (or change classes) you will need a profess point. You get these via admin command. With this versatile command, the server administrators can hand out class points however they choose.
 
-![Profess Points being given]([Imgur](https://imgur.com/WdIqARy))
+![Profess Points](https://i.imgur.com/WdIqARy.gif)
 
 Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
 
