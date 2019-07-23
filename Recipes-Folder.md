@@ -32,7 +32,7 @@ The "cook-time" is how long it takes to brew.
 
 You can setup tiered potions simply by creating new recipes that use the last recipe, as the new input, making a stronger potion.
 
-# Furnace
+# Furnace.yml
 
 ```
 # Make sure every furnace recipe has a different ID.
