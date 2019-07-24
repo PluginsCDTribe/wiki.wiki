@@ -155,31 +155,6 @@ LEAVE_PARTY:
     name: '&cLeave Party'
     lore: {}
 
-PARTY_MORALE:
-    item: CAKE
-    name: '&aParty Morale'
-    lore:
-    - '&7&oPlaying with your friends'
-    - '&7&ogreatly encourages you!'
-    - ''
-    - '&7Party Bonuses ({count}):'
-    - '&8- +{exp}% Party EXP!'
-    - '&8- +{regen}% Health Regeneration'
-
-BOOSTER_DISPLAY:
-    item: EXPERIENCE_BOTTLE
-    name: '&aEXP Boost'
-    lore:
-    - '&7Amount: &6+{value}%'
-    - '&7Time left: &6{left}'
-    - '&7'
-    - '&eStarted by {author}'
-
-NO_BOOSTER:
-    item: GRAY_STAINED_GLASS_PANE
-    name: '&cNo Booster'
-    lore: {}
-
 UPGRADE_SKILL:
     item: GREEN_STAINED_GLASS_PANE
     name: '&a&lUPGRADE {skill}'
