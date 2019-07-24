@@ -19,10 +19,6 @@
 | rpg booster create <profession/main> <extra> <length> (player) | Creates a [[booster|EXP-Boosters]] with specified power and length. |
 | rpg booster list | Displays active EXP boosters. |
 | rpg booster remove <uuid> | Removes a booster with specified ID. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 == Other
 | Usage | Description |
