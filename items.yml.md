@@ -11,99 +11,10 @@ Most of these items are from the /p, /profess, /waypoints, Bank, Anvil, /friend,
 # Default Configuration (Will update as much as possible)
 
 ```
-FISHING_PROFESSION:
-    item: FISHING_ROD
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oFishing may give you unique drops you'
-    - '&7&ocan''t find anywhere else. The more you'
-    - '&7&ofish, the easier it becomes to find these.'
-    - ''
-    - '&7Fishing Strength: &c{fish_strength}%'
-    - '&7Crit Fishing Rate: &c{crit_fish_chance}%'
-    - '&7Crit Failure Rate: &c{crit_fish_fail_chance}%'
-
-MINING_PROFESSION:
-    item: IRON_PICKAXE
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oMining unlocks rare ores and raw materials.'
-    - '&7&oThis is vital to your rise in power and strength,'
-    - '&7&omine frequently for unique and rare drops.'
-
-SMITHING_PROFESSION:
-    item: ANVIL
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oThis lore is supposed to explain in a'
-    - '&7&ofew lines how the server makes this profession'
-    - '&7&ounique, and how it is beneficial for players.'
-
-ALCHEMY_PROFESSION:
-    item: BREWING_STAND
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oIn a world where you are no longer limited to'
-    - '&7&osimple potions, try learning tons of new brewing'
-    - '&7&orecipes to give yourself the edge on the battlefield.'
-
-WOODCUTTING_PROFESSION:
-    item: IRON_AXE
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oThough it may seem like a boring task, woodcutting'
-    - '&7&ois vital to obtaining materials used for crafting and trade,'
-    - '&7&oand will help give you the upper hand in the arcane ways.'
-
-FARMING_PROFESSION:
-    item: IRON_HOE
-    name: '&a{profession}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - ''
-    - '&7&oWith tons of new food and consumable recipes,'
-    - '&7&oyou will need to stay on top of the crops in order'
-    - '&7&oto obtain the best food and drinks to keep yourself healthy.'
-
 BACK_TO_PROFESS_SELECTION:
     item: RED_STAINED_GLASS_PANE
     name: '&aBack to Class Selection'
     lore: {}
-
-PROFILE_ITEM:
-    item: PLAYER_HEAD
-    name: '&e{player}'
-    lore:
-    - ''
-    - '&7Current Level: &e{level}'
-    - '&7Progression: &e{exp} / {next_level}'
-    - '&8[&e{progress}&8] &e{percent}%'
-    - '&7Skill Points: &6{skill_points}'
-    - ''
-    - '&7Current Class: &c{profess}'
-    - '&7Class Points: &c{profess_points}'
 
 PREVIOUS_PAGE:
     item: ARROW
