@@ -1,5 +1,3 @@
-
-== General
 | Usage | Description |
 | /mmocore | Displays the main help page. |
 | /mmocore reload | Reloads the entire plugin, after editing config files. No need to restart your server! |
