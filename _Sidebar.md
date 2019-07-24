@@ -38,6 +38,7 @@
 * [[Classes Folder]]
 * [[Recipes Folder]]
 * [[Skills Folder]]
+### Config Files
 * [[blocks.yml]]
 * [[chests.yml]]
 * [[config.yml]]
