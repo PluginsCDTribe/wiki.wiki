@@ -1,6 +1,7 @@
 | Usage | Description |
 | /mmocore | Displays the main help page. |
-| /mmocore reload | Reloads the entire plugin, after editing config files. No need to restart your server! |
+| /mmocore reload | Reloads the entire plugin, after editing config files. No need to restart your server! 
+| **ADMIN**
 | /mmocore admin exp <player> <profession/main> <amount> | Manually gives experience to a player. |
 | /mmocore admin level <player> <profession/main> <amount> | Same parameters as the EXP command, gives X levels. |
 | /mmocore admin class-points <player> <amount> | Gives [[class points|Classes]] to a player. |
@@ -9,9 +10,11 @@
 | /mmocore admin nocd <player> | Used by admins to test skills without beign affected by skill cooldown or mana usage. |
 | /mmocore admin info <player> | Prompts every usefull info about an online player. |
 | /mmocore booster create <profession/main> <extra> <length> (player) | Creates a [[booster|EXP-Boosters]] with specified power and length. |
+| **BOOSTERS**
 | /mmocore booster list | Displays active EXP boosters. |
 | /mmocore booster remove <uuid> | Removes a booster with specified ID. |
 | /mmocore note <player> <worth> | Gives players a note worth $X. Can be [[deposited|Currency-System]]into banks. |
 | /mmocore coins <player> <amount> | Gives players gold coins based on the amount input. Can be deposited into banks. |
 | /mmocore tool <profession> <player> | This is an important command used to give a fresh level 1 tool to the player. Valid profession inputs are Mining (Pickaxe), Farming (Hoe), Fishing (Rod), and Woodcutting (Axe) |
+| **DEBUG & TECH**
 | /mmocore refreshpd <player> | Refreshes player data of a specific player. **Must be used after editing any skill, although a restart is recommended, use it at your own risk.** |
