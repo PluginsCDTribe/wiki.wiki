@@ -1,1 +1,8 @@
 Waypoints are a way for players to save their exploration progression. Waypoints are specific locations in any world which behave like Essentials warps and that players can unlock by pressing [sneak] while standing on them. Players can teleport to any waypoint which they have unlocked previously. However, traveling sometimes costs **Stellium**, which is a resource just like mana but which regenerates much slower. Stellium is used to balance waypoints.
+
+## Waypoints List
+![](https://i.imgur.com/PH1gn4w.png)\
+Players may open the waypoints menu by using `/waypoints` This menu displays every waypoint in the server, including locked ones. Unlocked waypoints are displayed using an ender eye. This menu can only be used to visualize waypoints, indeed waypoints may only be used when standing on a waypoint and pressing [sneak]: the same menu will open, however the waypoint you are standing on will be highlighted (using the vanilla glowing effect) and you will be able to use your stellium to teleport to any waypoint.
+
+## Waypoints Options, Compatibility Options
+Some waypoints are unlocked by default, more info about that over [[that page|waypoints.yml]]. Some other waypoints **cannot be unlocked by pressing [sneak]** therefore the only way to unlock them is to use the admin command. This command can be performed using a quest trigger when a quest is finished, therefore players would have to finish that quest in order to unlock a specific portion of the map!
