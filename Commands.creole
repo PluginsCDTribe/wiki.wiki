@@ -1,19 +1,19 @@
 
 == General
 | Usage | Description |
-| rpg | Displays the main help page. |
-| rpg reload | Reloads the entire plugin, after editing config files. No need to restart your server! |
-| rpg admin exp <player> <profession/main> <amount> | Manually gives experience to a player. You have parameters to specify what player, and then MAIN/MINING/WOODCUTTING/FARMING/FISHING/SMITHING/ALCHEMY, and then finally the amount. |
-| rpg admin level <player> <profession/main> <amount> | Same parameters as the EXP command, gives X levels. |
-| rpg admin class-points <player> <amount> | Gives [[class points|Classes]] to a player. |
-| rpg admin skill-points <player> <amount> | Gives [[skill-points|Skills]] to a player so they can upgrade their skills. |
-| rpg admin reset <player | HARD RESETS a player's info i.e class, level, EXP... |
-| rpg admin nocd <player> | Used by admins to test skills without beign affected by skill cooldown or mana usage. |
-| rpg admin info <player> | Prompts every usefull info about an online player. |
-| rpg booster create <profession/main> <extra> <length> (player) | Creates a [[booster|EXP-Boosters]] with specified power and length. |
-| rpg booster list | Displays active EXP boosters. |
-| rpg booster remove <uuid> | Removes a booster with specified ID. |
-| rpg note <player> <worth> | Gives players a note worth $X. Can be [[deposited|Currency-System]]into banks. |
-| rpg coins <player> <amount> | Gives players gold coins based on the amount input. Can be deposited into banks. |
-| rpg tool <profession> <player> | This is an important command used to give a fresh level 1 tool to the player. Valid profession inputs are Mining (Pickaxe), Farming (Hoe), Fishing (Rod), and Woodcutting (Axe) |
-| rpg refreshpd <player> | Refreshes player data of a specific player. **Must be used after editing any skill, although a restart is recommended, use it at your own risk.** |
+| /mmocore | Displays the main help page. |
+| /mmocore reload | Reloads the entire plugin, after editing config files. No need to restart your server! |
+| /mmocore admin exp <player> <profession/main> <amount> | Manually gives experience to a player. |
+| /mmocore admin level <player> <profession/main> <amount> | Same parameters as the EXP command, gives X levels. |
+| /mmocore admin class-points <player> <amount> | Gives [[class points|Classes]] to a player. |
+| /mmocore admin skill-points <player> <amount> | Gives [[skill-points|Skills]] to a player so they can upgrade their skills. |
+| /mmocore admin reset <player | HARD RESETS a player's info i.e class, level, EXP... |
+| /mmocore admin nocd <player> | Used by admins to test skills without beign affected by skill cooldown or mana usage. |
+| /mmocore admin info <player> | Prompts every usefull info about an online player. |
+| /mmocore booster create <profession/main> <extra> <length> (player) | Creates a [[booster|EXP-Boosters]] with specified power and length. |
+| /mmocore booster list | Displays active EXP boosters. |
+| /mmocore booster remove <uuid> | Removes a booster with specified ID. |
+| /mmocore note <player> <worth> | Gives players a note worth $X. Can be [[deposited|Currency-System]]into banks. |
+| /mmocore coins <player> <amount> | Gives players gold coins based on the amount input. Can be deposited into banks. |
+| /mmocore tool <profession> <player> | This is an important command used to give a fresh level 1 tool to the player. Valid profession inputs are Mining (Pickaxe), Farming (Hoe), Fishing (Rod), and Woodcutting (Axe) |
+| /mmocore refreshpd <player> | Refreshes player data of a specific player. **Must be used after editing any skill, although a restart is recommended, use it at your own risk.** |
