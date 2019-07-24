@@ -19,19 +19,19 @@ DIAMOND_ORE:
     temp-block: COBBLESTONE
 ```
 
-* DIAMOND_ORE
+* **DIAMOND_ORE**
 
 This determines what block is affected when broken.
 
-* drop-table
+* **drop-table**
 
 This determines what drop table to call when the defined block is broken.
 
-* regen-time
+* **regen-time**
 
 This is the time in ticks before the block reverts back to its defined block, in this case it is diamond ore.
 
-* temp-block
+* **temp-block**
 
 This is the unbreakable block that is placed while the main block is regenerating.
 
