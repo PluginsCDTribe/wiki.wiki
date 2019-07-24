@@ -15,7 +15,7 @@ Any one of these 3 plugins will hook into MMOCore to allow for special holograms
 Worldedit and Worldguard are highly recommended in order to utilize future flag checks and skills. Also to use the custom fishing mechanic you must have worldguard!
 
 ### PlaceholderAPI
-Used for all placeholders.
+Used for all [[placeholders|Placeholders]].
 
 ### Vault
 Vault is used when withdrawing physical currency from your balance or when depositing physical currency in your balance.
