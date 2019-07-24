@@ -19,7 +19,7 @@ This wiki page is unfinished as there are more loot options and plugin compatibi
         - 'gold{} .9 1-3'
         - 'gold{} .9 1-3'
         - 'gold{} .9 1-3'
-        - 'note{minw=1;maxw=10} .9 1-3'
+        - 'note{min=1;max=10} .9 1-3'
     
     # Ticks the chest takes to appear again.
     regen-time: 40
