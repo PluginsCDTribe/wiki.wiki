@@ -11,8 +11,6 @@
 * [[Leveling]]
 * [[MMOCore Tools Explained]]
 * [[Currency System]]
-* [[Custom Brewing]]
-* [[Custom Smelting]]
 * [[Player Skills]]
 * [[Mana Explained]]
 * [[Waypoints]]
@@ -22,7 +20,6 @@
 * [[Quests]]
 * [[Level Restrictions]]
 * [[Professions]]
-* [[Fishing Mechanic]]
 * [[Custom Enchants]]
 * [[Health Scaling]]
 * [[Custom Skill Casting]]
@@ -31,6 +28,11 @@
 * [[Combat Log]]
 * [[Friends]]
 * [[Parties]]
+
+## Professions
+* [[Fishing Mechanic]]
+* [[Custom Brewing]]
+* [[Custom Smelting]]
 
 ## Configuration Files
 * [[Classes Folder]]
