@@ -9,8 +9,8 @@ Health scaling is a small sized RPG feature which makes the player health bar al
 ## Health scale config
 You can configurate the health scale feature in the main plugin config file. It is pretty self explanatory:
 ```
-# Allows to scale health up/down to a specific
-# amount so extra health does not fill up the screen.
+# Allows to scale health up/down to a specific amount
+# so extra max health does not fill up the screen.
 health-scale:
     enabled: true
     scale: 40
