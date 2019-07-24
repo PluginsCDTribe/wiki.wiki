@@ -1,6 +1,7 @@
 == Presentation
 All placeholders automatically register upon plugin load, and require PlaceholderAPI to work. You do not need to run any commands to initialize the placeholders.
 
+== List
 | Placeholder | Usage |
 | %rpg_level% | Returns the main RPG level of the player. |
 | %rpg_health% | Returns a nicely formatted health number, rounded to 2 decimal places |
