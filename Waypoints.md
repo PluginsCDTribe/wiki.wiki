@@ -1,1 +1,1 @@
-Placeholder
+Waypoints are a way for players to save their exploration progression. Waypoints are specific locations in any world which behave like Essentials warps and that players can unlock by pressing [sneak] while standing on them. Players can teleport to any waypoint which they have unlocked previously. However, traveling sometimes costs **Stellium**, which is a resource just like mana but which regenerates much slower. Stellium is used to balance waypoints.
