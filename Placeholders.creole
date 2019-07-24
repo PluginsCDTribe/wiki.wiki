@@ -1,16 +1,16 @@
 All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders.
 
 | Placeholder | Usage |
-| %rpg_level% | Returns the main RPG level of the player. |
-| %rpg_health% | Returns a nicely formatted health number, rounded to 2 decimal places |
-| %rpg_max_health% | This will return the players max health, rounded to 2 decimal places. |
-| %rpg_experience% | Returns player experience. |
-| %rpg_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
-| %rpg_class_points% | Returns how many [[class points|Classes]] you have. |
-| %rpg_mana% | Returns how much mana you have, rounded. |
-| %rpg_max_mana% | Returns your maximum mana cap, rounded. |
-| %rpg_mana_bar% | Returns your mana in a bar instead of numbers. Good for visual representation. |
-| %rpg_stellium% | Returns how much stellium you have. |
-| %rpg_max_stellium% | Returns your maximum stellium cap, rounded. |
-| %rpg_stellium_bar% | Returns your stellium in a bar instead of numbers, good for visual representation. |
-| %rpg_class% | Returns the player class. |
+| %mmocore_level% | Returns the main RPG level of the player. |
+| %mmocore_health% | Returns a nicely formatted health number, rounded to 2 decimal places |
+| %mmocore_max_health% | This will return the players max health, rounded to 2 decimal places. |
+| %mmocore_experience% | Returns player experience. |
+| %rpmmocore_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
+| %mmocore_class_points% | Returns how many [[class points|Classes]] you have. |
+| %mmocore_mana% | Returns how much mana you have, rounded. |
+| %mmocore_max_mana% | Returns your maximum mana cap, rounded. |
+| %mmocore_mana_bar% | Returns your mana in a bar instead of numbers. Good for visual representation. |
+| %mmocore_stellium% | Returns how much stellium you have. |
+| %mmocore_max_stellium% | Returns your maximum stellium cap, rounded. |
+| %mmocore_stellium_bar% | Returns your stellium in a bar instead of numbers, good for visual representation. |
+| %mmocore_class% | Returns the player class. |
