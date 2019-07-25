@@ -12,7 +12,7 @@ In order to pick a class (or change classes) you will need a class point. You ge
 
 ![Profess Points](https://i.imgur.com/WdIqARy.gif)
 
-Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
+Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class and level restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
 
 The default class is human, and that is what players are initially. They will not be able to gain experience or level up in this class. 
 
