@@ -77,7 +77,7 @@ Once you have the MMOCore skill setup, head to your MythicMobs config and create
 ```
 IceBolt:
   Skills:
-  - projectile{onTick=IceBolt-Tick;onHit=IceBolt-Hit;v=8;i=1;hR=1;vR=1}
+  - projectile{onTick=IceBolt-Tick;onHit=IceBolt-Hit;v=8;i=1;hR=1;vR=1} @targetLocation
 IceBolt-Tick:
   Skills:
   - effect:particles{p=snowballpoof;amount=20;speed=0;hS=0.2;vS=0.2} @origin
