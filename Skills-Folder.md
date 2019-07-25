@@ -1,4 +1,4 @@
-# General
+## General
 
 The skills folder houses all of the skills that come with the plugin. All of the skills are hardcoded into the plugin jar. If you do not want to use a skill, simply do not assign it to a class.
 
@@ -6,7 +6,7 @@ Each skill has its own YML file where you can edit the lore and how it looks in 
 
 At this current time, there is no "create your own skill" system, **but we have decided the coolest thing to do is to allow MythicMobs skills to become MMOCore skills. This will effectively replace the need for SkillAPI, or any other skill creation plugins. You will be able to utilize the default skills that we have and continue to add, while creating hundreds of your own skills through MythicMobs syntax. More information on that to come.**
 
-# Example Skill
+## Example Skill
 
 ```
 name: Fire Storm
