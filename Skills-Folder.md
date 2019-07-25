@@ -92,6 +92,8 @@ MMOCore adds a new PAPI placeholder called `%mmocore_mm_cache_<skill>_<modifier>
 * `potion{type=SLOW;duration="%mmocore_mm_cache_IceBolt_slow% * 20";lvl=2}`.\
 Do not forget to multiply the duration by 20 since the MM input must be in ticks.
 
+Since that system utilizes PAPI placeholders, **you must have PlaceholderAPI installed in order to use this feature!**
+
 ## MMOCore and MythicMobs skills via skill power
 Free MythicMobs builds do not have the math formula option. The only way to make skill modifiers scale is to use **skill power** which is essentially a coefficient applied to specific skill values, like damage, projectile velocity, etc (more info on MM wiki).\
 Therefore, there are only two skill modifiers you can setup in MMOCore, which are `cooldown` (handled w/ MMOCore) and `power` which corresponds to the MM skill power the skill will be cast with.
