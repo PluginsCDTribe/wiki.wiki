@@ -87,7 +87,7 @@ IceBolt-Hit:
   - potion{type=SLOW;duration=100;lvl=2}
 ```
 Right now, the skill always deal the same amount of damage since there are the following lines: `damage{a=10}` and `potion{type=SLOW;duration=100;lvl=2}`. With MythicMobs **Premium**, you can enter math formulas for the damage and effect duration/amplifier. These formulas can retrieve PAPI placeholders which allow MM skills to deal a different amount of damage, based on the placeholders.\
-MMOCore adds a new PAPI placeholders called `%mmocore_mm_cache_<skill>_<modifier>%` which basically returns the value of the skill modifier. Therefore you can use this placeholder in the MM skills to apply the right amount of damage and effect duration:
+MMOCore adds a new PAPI placeholder called `%mmocore_mm_cache_<skill>_<modifier>%` which basically returns the value of the skill modifier. Therefore you can use this placeholder in the MM skills to apply the right amount of damage and effect duration:
 * `damage{a="%mmocore_mm_cache_IceBolt_damage%"}`
 * `potion{type=SLOW;duration="%mmocore_mm_cache_IceBolt_slow% * 20";lvl=2}`.\
 Do not forget to multiply the duration by 20 since the MM input must be in ticks.
