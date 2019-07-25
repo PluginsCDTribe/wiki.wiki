@@ -1,0 +1,10 @@
+| Skill | Description | Potential Class |
+| Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies | Mage |
+| Ambers | Ambers drop when dealing magic damage. Grants X% max mana back when picked up. | Mage |
+| Fire Storm | TARGETED- Fire projectiles cast on the target, dealing damage. | Mage |
+| Fireball | Damaging & igniting fireball. | Mage |
+| Minor Healings | Heals for X health target/self if crouching. | Healer, Mage, Any |
+| Greater Healings | Better version of skill above. | Healer, Mage, Any |
+| Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
+| Warp | Point the ground & teleport to target location. | Any |
+| Weaken | TARGETED- Weakens target, increasing damage taken. | Any |
