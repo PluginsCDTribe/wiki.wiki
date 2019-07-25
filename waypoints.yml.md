@@ -14,42 +14,38 @@ There is a cool animation for unlocking and teleporting as well, with sound effe
 
 ```
 spawn:
+
+    # Name of waypoint displayed in the waypoint GUI
     name: Spawn
+    
+    # Location of waypoint
     location: 'world 69 71 136 136 0'
+    
+    # Radius of waypoint around the specified location
     radius: 1.5
+    
+    # Stellium cost in order to use the waypoint.
     stellium: 3
+    
+    # Set 'sneak' to false in order to not have to sneak
+    sneak: true
+    
+    # Do players unlock this waypoint by default?
+    default: true
 
 spawn1:
     name: Spawn1
     location: 'world 69 71 136 136 0'
     radius: 1.5
     stellium: 3
+    default: false
 
 spawn2:
     name: Spawn2
     location: 'world 69 71 136 136 0'
     radius: 1.5
     stellium: 3
-
-spawn3:
-    name: Spawn3
-    location: 'world 69 71 136 136 0'
-    radius: 1.5
-    stellium: 3
-
-spawn4:
-    name: Spawn4
-    location: 'world 69 71 136 136 0'
-    radius: 1.5
-    stellium: 3
-
-spawn5:
-    name: Spawn5
-    location: 'world 69 71 136 136 0'
-    radius: 1.5
-    stellium: 3
-    default: true
-
+    sneak: false
 ```
 
 # Config Explanation
@@ -71,3 +67,7 @@ This defines how close a player has to be to the source waypoint block to shift 
 * Stellium
 
 This defines how much stellium it costs to travel to a specific waypoint. More high level waypoints may cost more stellium as defined here.
+
+* Sneak 
+
+Whether or not you must sneak to unlock the waypoint.
