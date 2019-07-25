@@ -1,4 +1,4 @@
-![](https://i.imgur.com/DanpsJt.png)
+![](https://i.imgur.com/Vyor7Op.png)
 [Home](https://github.com/Indyuce/mmocore/wiki)
 ## Welcome
 
