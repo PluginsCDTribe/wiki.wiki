@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Due to popular demand, one of MMOCores trademark features is its customizable class system! Setting up classes and giving them statistics is detailed in the [[Classes Folder]] section of the wiki.
 
