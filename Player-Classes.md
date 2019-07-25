@@ -1,6 +1,6 @@
 # Overview
 
-Due to popular demand, one of MMOCores trademark features is its customizable class system! Setting up classes and giving them statistics is detailed in the "Classes Folder" section of the wiki.
+Due to popular demand, one of MMOCores trademark features is its customizable class system! Setting up classes and giving them statistics is detailed in the [[Classes Folder]] section of the wiki.
 
 Our class system aims to provide a completely user determined class creation system that looks good and works good. We have picked up where other plugins have been abandoned!
 
