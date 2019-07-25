@@ -1,4 +1,4 @@
-| Skill | Description | Potential Class |
+| Skill      | Description | Potential Class |
 | Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies | Mage |
 | Ambers | Ambers drop when dealing magic damage. Grants X% max mana back when picked up. | Mage |
 | Fire Storm | TARGETED- Fire projectiles cast on the target, dealing damage. | Mage |
