@@ -1,4 +1,4 @@
-MMOCore has **NO **hard dependencies, but all of our soft dependencies are highly recommended for the best experience.
+MMOCore has **NO **hard dependencies, but all of our soft dependencies are highly recommended for the RPG best experience.
 
 ### MMOItems
 This plugin is meant to go hand in hand with MMOCore. MMOItems provides item level & class restrictions, Item Stats, Quest Objectives, Triggers, Drop Table Items, and tons of other stuff. MMOItems is the only plugin which has built-in support, and it can't be beat! You do not need to install any compatibility addon, all the following features are automatically setup when the plugins detect each other. More info on [[that wiki page|MMOItems-Compatibility]].
