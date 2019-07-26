@@ -1,4 +1,4 @@
-MMOCore is built to be used with [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) although it is not a dependency. MMOCore features a lot of compatibility options for MMOItems, here is the detailed list.
+MMOCore is built to be used with [[https://www.spigotmc.org/resources/mmoitems-premium.39267/|MMOItems]] although it is not a dependency. MMOCore features a lot of compatibility options for MMOItems, here is the detailed list.
 
 === Extra MMOItems Stats
 When using both MMOCore and MMOItems, extra item stats will automatically enable and will be added to the MMOItems item edition GUI.
