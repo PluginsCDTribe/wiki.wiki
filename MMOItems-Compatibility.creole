@@ -10,3 +10,6 @@ When using both MMOCore and MMOItems, extra item stats will automatically enable
 
 === Quest Objectives & Triggers
 MMOItems add new quest [[objectives|Quest-Folder]] to MMOCore quests, where players have to get an item and give it to a specific Citizen NPC. You can also setup quest [[triggers|Quest-Folder]] which give an MMOItem when a specific quest objective is completed. Last but not least, you can add items from MI to MMOCore [[drop tables|Drop-Tables]].
+
+=== Item Restrictions, Mana
+MMOItems features item restrictions, including level and class restrictions which **do work** with MMOCore. MMOItems abilities wand weapons may also use mana or stamina/stellium which is also supported by MMOCore.
