@@ -19,7 +19,7 @@ WorldEdit and WorldGuard are highly recommended in order to utilize future flag 
 Used for all [[placeholders|Placeholders]].
 
 ### Vault
-Vault is used when withdrawing physical currency from your balance or when depositing physical currency in your balance.
+Vault is used when withdrawing physical currency from your balance or when depositing physical currency in your balance. More info [[here|Currency-System]].
 
 ### Citizens
 Used in some [[quest objectives|Quests-Folder]] where players have to bring a specific item back to a Citizen NPC.
