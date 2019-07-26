@@ -16,8 +16,8 @@
 * [[Waypoints]]
 * [[RPG Loot Chests]]
 * [[Custom Block Drops/Regen]]
-* [[Lootsplosions]]
-* [[Quests|Quest-Folder]]
+* [[Lootsplosion]]
+* [[Quests]]
 * [[Level Restrictions]]
 * [[Professions]]
 * [[Custom Enchants]]
@@ -38,6 +38,7 @@
 * [[Classes Folder]]
 * [[Recipes Folder]]
 * [[Skills Folder]]
+* [[Quests Folder|Quest-Folder]]
 * [[GUI Folder]]
 * [[Drop-Tables|drop-tables.yml]]
 ### Config Files
