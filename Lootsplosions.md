@@ -9,4 +9,7 @@ lootsplosion:
     height: .5
 ```
 Configurable in your config.yml, you can change the X and Y variance at which items will fly out of mobs. Now you can kill bosses and have tons of glowing items go flying for your players to loot!
+
+---
+
 ![](https://i.imgur.com/oSUizuE.gif)
