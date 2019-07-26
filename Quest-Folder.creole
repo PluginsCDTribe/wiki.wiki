@@ -90,12 +90,14 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 | goto | Player has to go to some location. | {{{goto{world=<world-name>;x=<x>;y=<y>;z=<z>;range=<radius>}}}} |
 
 === Citizens Objectives
+| Objective | Description | Format |
 | getitem | Player has to give a Citizen NPC an item. | {{{getitem{type=<MATERIAL>;npc=<Citizen_ID;amount=<AMOUNT>}}}} |
 | getmmoitem | Player has to give a Citizen NPC an item from MMOItems. | {{{getitem{type=<MI_TYPE>;id=<MI_ID>;npc=<Citizen-ID>;amount=<AMOUNT>}}}} |
 | talkto | Player must talk to an NPC. | {{{talkto{npc=<Citizen_ID>}}}} |
 {{{getitem{type=MATERIAL;id=DIAMOND;amount=3;npc=0}}}} in this example, you are bringing 3 MMOItems diamonds to the NPC with the ID 0.
 
 === MythicMobs Objectives
+| Objective | Description | Format |
 | killmythicmob | Player has to kill X mythic mobs. | {{{killmythicmob{name=<mythicMobsInternalName>;amount=<AMOUNT>}}}} |
 
 == Available Trigger Types
@@ -105,5 +107,9 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 | experience | Makes the console perform a command. | {{{exp{profession=<PROFESSION>;amount=<AMOUNT>}}}} |
 | sound | Broadcasts a sound to the player. | {{{sound{sound=<SOUND_NAME>;volume=<VOLUME>;pitch=<PITCH>}}}} |
 | item | Gives an item to the player. | {{{item{type=DIAMOND;amount=3}}}} |
+
+=== MMOItems Triggers
+| Trigger | Description | Format/Example |
+| mmoitem | Gives an mmoitem to the player. | {{{mmoitem{type=SWORD;id=FALCON_BLADE;amount=2}}}} |
 
 All of these types and triggers are shown in the default config with how to properly use them. The message and command triggers support placeholders from [[PlaceholderAPI|https://www.spigotmc.org/resources/placeholderapi.6245/]]. 
