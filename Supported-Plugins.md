@@ -10,7 +10,7 @@ MythicMobs also adds more options to the quest system: you can setup quests wher
 ### CMI / Holograms / Holographic Displays
 Any one of these 3 plugins will hook into MMOCore to allow for special holograms built into the plugin for instance when fishing.
 
-### WorldEdit and Worldguard
+### WorldEdit and WorldGuard
 WorldEdit and WorldGuard are highly recommended in order to utilize future flag checks and skills.
 
 ### PlaceholderAPI
