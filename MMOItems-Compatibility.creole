@@ -1,0 +1,12 @@
+MMOCore is built to be used with [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) although it is not a dependency. MMOCore features a lot of compatibility options for MMOItems, here is the detailed list.
+
+=== Extra MMOItems Stats
+When using both MMOCore and MMOItems, extra item stats will automatically enable and will be added to the MMOItems item edition GUI.
+| Stat | Description |
+| Max Mana | This stat is a default MI stat but it **does** support MMOCore |
+| Max Stellium | Allows to add extra MMOCore stellium. |
+| Mana Regeneration | Increases mana regen by X%. |
+| Stellium Regeneration | Increases stellium regen by X%. |
+
+=== Quest Objectives & Triggers
+Using MMOItems you can add objectives to MMOCore quests where players have to get an item and give it to a specific Citizen NPC. You can also setup quest triggers which give an MMOItem when a specific quest objective is completed. Last but not least, you can add items from MI to MMOCore [[drop tables|Quest-Folder]].
