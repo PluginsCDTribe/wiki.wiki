@@ -28,7 +28,7 @@
 
 ## Smaller Features
 * [[Health Scaling]]
-* [[Lootsplosion]]
+* [[Lootsplosions]]
 * [[EXP Bar]]
 
 ## Professions
