@@ -5,5 +5,5 @@ This simple RPG option lets you display the current player's RPG level using the
 # Requires a SERVER reload when changed.
 override-vanilla-exp: true
 ```
-![](https://i.imgur.com/SbErxxz.png)
+![](https://i.imgur.com/SbErxxz.png)\
 ![](https://i.imgur.com/5f1IZ9F.png)
