@@ -8,3 +8,6 @@
 | Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
 | Warp | Point the ground & teleport to target location. | Any |
 | Weaken | TARGETED- Weakens target, increasing damage taken. | Any |
+
+== Creating skills using MythicMobs
+More info about that [[here|Skills-Folder]].
