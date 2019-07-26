@@ -1,12 +1,10 @@
 ![](https://i.imgur.com/Vyor7Op.png)
 [Home](https://github.com/Indyuce/mmocore/wiki)
 ## Welcome
-
 * [[Commands]]
 * [[Placeholders]]
 
 ## Features
-
 * [[Player Classes]]
 * [[Leveling]]
 * [[MMOCore Tools Explained]]
@@ -16,18 +14,21 @@
 * [[Waypoints]]
 * [[RPG Loot Chests]]
 * [[Custom Block Drops/Regen]]
-* [[Lootsplosion]]
 * [[Quests]]
 * [[Level Restrictions]]
 * [[Professions]]
 * [[Custom Enchants]]
-* [[Health Scaling]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
 * [[Menus]]
 * [[Combat Log]]
 * [[Friends]]
 * [[Parties]]
+
+## Smaller Features
+* [[Health Scaling]]
+* [[Lootsplosion]]
+* [[EXP Bar]]
 
 ## Professions
 * [[Fishing Mechanic]]
