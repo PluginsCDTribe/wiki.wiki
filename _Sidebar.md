@@ -46,7 +46,6 @@
 ### Config Files
 * [[blocks.yml]]
 * [[chests.yml]]
-* [[config.yml]]
 * [[items.yml]]
 * [[levels.txt]]
 * [[messages.yml]]
