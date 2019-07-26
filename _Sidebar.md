@@ -17,7 +17,7 @@
 * [[RPG Loot Chests]]
 * [[Custom Block Drops/Regen]]
 * [[Lootsplosions]]
-* [[Quests]]
+* [[Quests|Quest-Folder]]
 * [[Level Restrictions]]
 * [[Professions]]
 * [[Custom Enchants]]
