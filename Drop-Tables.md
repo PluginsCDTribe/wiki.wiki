@@ -1,6 +1,6 @@
 # General
 
-drop-tables.yml is where you setup all of your custom drop tables for block drops.
+The /drop-tables folder is where you setup all of your custom drop tables for block drops.
 
 Drop tables currently offer support for vanilla items, mmoitems, and other drop tables. So you can have drop tables within drop tables for different item probabilities.
 
