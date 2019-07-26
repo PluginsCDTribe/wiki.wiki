@@ -13,7 +13,7 @@
 * [[Mana Explained]]
 * [[Armor Weight]]
 * [[Waypoints]]
-* [[RPG Loot Chests]]
+* [[Loot Chests]]
 * [[Custom Block Drops/Regen]]
 * [[Quests]]
 * [[Level Restrictions]]
