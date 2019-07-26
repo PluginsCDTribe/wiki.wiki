@@ -42,7 +42,7 @@
 * [[Skills Folder]]
 * [[Quests Folder|Quest-Folder]]
 * [[GUI Folder]]
-* [[Drop Tables|drop-tables.yml]]
+* [[Drop Tables]]
 ### Config Files
 * [[blocks.yml]]
 * [[chests.yml]]
