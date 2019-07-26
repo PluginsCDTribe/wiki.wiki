@@ -86,40 +86,9 @@ IceBolt-Hit:
   - damage{a=10}
   - potion{type=SLOW;duration=100;lvl=2}
 ```
-Right now, the skill always deal the same amount of damage since there are the following lines: `damage{a=10}` and `potion{type=SLOW;duration=100;lvl=2}`. With MythicMobs **Premium**, you can enter math formulas for the damage and effect duration/amplifier. These formulas can retrieve PAPI placeholders which allow MM skills to deal a different amount of damage, based on the placeholders.\
-MMOCore adds a new PAPI placeholder called `%mmocore_mm_cache_<skill>_<modifier>%` which basically returns the value of the skill modifier. Therefore you can use this placeholder in the MM skills to apply the right amount of damage and effect duration:
-* `damage{a="%mmocore_mm_cache_IceBolt_damage%"}`
-* `potion{type=SLOW;duration="%mmocore_mm_cache_IceBolt_slow% * 20";lvl=2}`.\
+Right now, the skill always deal the same amount of damage since there are the following lines: `damage{a=10}` and `potion{type=SLOW;duration=100;lvl=2}`. With MythicMobs **Premium**, you can enter math formulas for the damage and effect duration/amplifier. These formulas can retrieve MythicMobs placeholders which allow MM skills to deal a different amount of damage, based on what the placeholders output! Although math formulas are not available in the free MM version, you can use fully use the placeholder system.
+
+MMOCore adds a new MythicMob placeholder called `<mmocore.skill.(skill).(modifier)>%` which basically returns the value of the skill modifier. Therefore you can use this placeholder in the MM skills to apply the right amount of damage and effect duration:
+* `damage{a="<mmocore.skill.IceBolt.damage>"}`
+* `potion{type=SLOW;duration="<mmocore.skill.IceBolt.slow> * 20";lvl=2}`.\
 Do not forget to multiply the duration by 20 since the MM input must be in ticks.
-
-Since that system utilizes PAPI placeholders, **you must have PlaceholderAPI installed in order to use this feature!**
-
-## MMOCore and MythicMobs skills via skill power
-Free MythicMobs builds do not have the math formula option. The only way to make skill modifiers scale is to use **skill power** which is essentially a coefficient applied to specific skill values, like damage, projectile velocity, etc (more info on MM wiki).\
-Therefore, there are only two skill modifiers you can setup in MMOCore, which are `cooldown` (handled w/ MMOCore) and `power` which corresponds to the MM skill power the skill will be cast with.
-```
-# The internal name of the MM skill
-mythicmobs-skill-id: IceBolt
-
-# Display options
-name: Ice Bolt
-lore:
-- 'Shoots a deadly ice bolt which'
-- 'deals 10 damage and slows'
-- 'your target down for 4 seconds.'
-- 'Skill Power: &b{power}'
-- ''
-- '&e{cooldown}s Cooldown'
-material: ICE
-
-# Ability modifiers
-cooldown:
-    base: 3.0
-    per-level: -0.1
-    max: 3.0
-    min: 1.0
-power:
-    base: 1
-    per-level: .3
-```
-![](https://i.imgur.com/ZQryC7f.png)
