@@ -11,6 +11,7 @@
 * [[Currency System]]
 * [[Player Skills]]
 * [[Mana Explained]]
+* [[Armor Weight]]
 * [[Waypoints]]
 * [[RPG Loot Chests]]
 * [[Custom Block Drops/Regen]]
