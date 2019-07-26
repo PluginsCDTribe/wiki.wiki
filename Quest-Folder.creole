@@ -1,0 +1,109 @@
+The oh so popular quest feature is all setup within this config folder. GUI editing and other features are planned down the road.
+
+== Quest Example
+
+```
+# Levels players must have in
+# order to unlock this quest.
+level-req:
+    main: 10
+    mining: 5
+
+# Quest name displayed in the quest menu.
+name: 'A Whole New World'
+
+# Quest lore displayed in the quest menu.
+lore:
+- 'This is the tutorial quest.'
+- 'Lore example...'
+- ''
+- '&eRewards:'
+- '&7► Wooden Tools'
+- '&7► Leather Armor'
+- '&7► 100 EXP'
+
+# Quests the player must finish
+# in order to unlock this one.
+parent: []
+
+# Cooldown in hours. Don't put any
+# to make the quest a one-time quest.
+# Put it to 0 to make it instantly redoable.
+delay: 12
+
+# Objectives the player needs to
+# complete. Once they're all complete,
+# the quest will end.
+objectives:
+    1:
+        type: 'clickon{world="world";x=56;y=68;z=115;range=5}'
+        lore: 'Head to the camp.'
+        triggers:
+        - 'message{format="&aGood job, now get some oak logs!"}'
+        - 'sound{sound=ENTITY_EXPERIENCE_ORB_PICKUP}'
+    2:
+        type: 'mine{type="OAK_LOG";amount=3}'
+        lore: 'Get three oak logs!'
+        triggers:
+        - 'message{format="&aGood job, now give these logs to the blacksmith."}'
+        - 'sound{sound="ENTITY_EXPERIENCE_ORB_PICKUP"}'
+    3:
+        type: 'getitem{type="OAK_LOG";amount=3;npc=0}'
+        lore: 'Give these oak logs to the blacksmith.'
+        triggers:
+        - 'message{format="&aGood job, now talk to the blacksmith again to claim your weapons!"}'
+        - 'sound{sound=ENTITY_EXPERIENCE_ORB_PICKUP}'
+    4:
+        type: 'talkto{npc=0}'
+        lore: 'Get your weapons from the blacksmith!'
+        triggers:
+        - 'message{format="&aNow go kill 5 skeletal knights to finish tutorial!"}'
+        - 'sound{sound=ENTITY_PLAYER_LEVELUP}'
+    5:
+        type: 'killmythicmob{name="SkeletalKnight";amount=5}'
+        lore: 'Kill 5 skeletal knights!'
+        triggers:
+        - 'message{format="&a&lYou have successfully finished the tutorial!"}'
+        - 'sound{sound="ENTITY_PLAYER_LEVELUP"}'
+        - 'mmoitem{type=SWORD;id=CUTLASS}'
+```
+
+== Breakdown
+ The config above is one of the YAML file you can setup in the quests folder (one YAML config per quest). The first config option is `level-req` feature. This determines what level the player needs to be in order to unlock the quest. Our default config sets it to level 10 main, and level 5 mining profession.
+
+After that, you can set the **name **of the quest that is displayed in the quest menu. The initial name that you set earlier is just for ID purposes in the config.
+
+Next, you can set the **lore** of the quest that is displayed in the quest menu. Just a reminder, adding rewards here will not actually give rewards. It is just for show.
+
+Next option is the **parent** option, this determines if there is another quest the player must finish in order to unlock the specific quest.
+
+Next option is the **cooldown** on the quest. If you want it to be a one time quest, you put nothing in the option. If you want it to be instantly redoable, set it to 0. Otherwise, the cooldown is in hours.
+
+== Objectives
+Next, the quest file lets you put in the **objectives**. A quest is a series of objectives a player must complete in order to win some rewards. Inside of an objective you have the type, lore, and the triggers. **Type** is what determines what the player must do, **Lore** defines what the quest tells the player to do, and **triggers** determine what happens when the player completes the actual objective. Triggers can be either used to give information to the player about the RPG story line or instructions for the next objective, or simply **quest rewards**.
+
+=== General Objectives
+| Objective | Description | Format |
+| clickon | Player has to click somewhere in the map. | clickon{world=<world-name>;x=<x>;y=<y>;z=<z>;range=<radius> |
+| mineblock | Player has to mine X blocks of the same type. | mineblock{type=<MATERIAL>;amount=<amount>} |
+| killmob | Player must kill X vanilla mobs. | killmob{type=<ENTITY_TYPE>;amount=<AMOUNT>} |
+| goto | Player has to go to some location. | goto{world=<world-name>;x=<x>;y=<y>;z=<z>;range=<radius>} |
+
+=== Citizens Objectives
+| getitem | Player has to give a Citizen NPC an item. | getitem{type=<MATERIAL>;npc=<Citizen_ID;amount=<AMOUNT>} |
+| getmmoitem | Player has to give a Citizen NPC an item from MMOItems. | getitem{type=<MI_TYPE>;id=<MI_ID>;npc=<Citizen-ID>;amount=<AMOUNT>} |
+| talkto | Player must talk to an NPC. | talkto{npc=<Citizen_ID>} |
+{{{getitem{type=MATERIAL;id=DIAMOND;amount=3;npc=0}}}} in this example, you are bringing 3 MMOItems diamonds to the NPC with the ID 0.
+
+=== MythicMobs Objectives
+| killmythicmob | Player has to kill X mythic mobs. | killmythicmob{name=<mythicMobsInternalName>;amount=<AMOUNT>} |
+
+== Available Trigger Types
+| Trigger | Description | Format/Example |
+| message | Sends a message to the player. | message{format="&aYour message here... "} |
+| command | Makes the console perform a command. | command{format="tellraw @a {"text":"Hello!"}"} |
+| experience | Makes the console perform a command. | exp{profession=<PROFESSION>;amount=<AMOUNT>} |
+| sound | Broadcasts a sound to the player. | sound{sound=<SOUND_NAME>;volume=<VOLUME>;pitch=<PITCH>} |
+| item | Gives an item to the player. | item{type=DIAMOND;amount=3 |
+
+All of these types and triggers are shown in the default config with how to properly use them. The message and command triggers support placeholders from [[PlaceholderAPI|https://www.spigotmc.org/resources/placeholderapi.6245/]]. 
