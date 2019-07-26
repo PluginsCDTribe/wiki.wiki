@@ -16,4 +16,4 @@ Classes are cool in order to tie in with MMOItems or other plugins in order to d
 
 The default class is human, and that is what players are initially. They will not be able to gain experience or level up in this class. 
 
-
+**More info on how to setup the classes folder [[here|Class-Folder]].**
