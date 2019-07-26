@@ -22,4 +22,4 @@ Used for all [[placeholders|Placeholders]].
 Vault is used when withdrawing physical currency from your balance or when depositing physical currency in your balance.
 
 ### Citizens
-Used in some [[quest objectives|Quests-Folder]].
+Used in some [[quest objectives|Quests-Folder]] where players have to bring a specific item back to a Citizen NPC.
