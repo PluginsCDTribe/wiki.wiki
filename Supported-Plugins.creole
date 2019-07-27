@@ -9,7 +9,7 @@ MythicMobs also adds more options to the quest system: you can setup quests wher
 
 === MythicMobs drop table items
 MMOCore adds new drop item types to MythicMobs drop tables, here is the list:
-| Drop Table Item | Usage | Description |
+| Drop Item | Usage | Description |
 | Gold Pouch | {{{gold_pouch{min=10;max=100}}}} | Gold pouch containing a random amount of $$ between MIN and MAX |
 | Gold Coin| {{{gold_coin{}}}} | Drops a gold coin worth $1 |
 | Note | {{{note{min=20;max=30}}}} | Drops a note with random worth. |
