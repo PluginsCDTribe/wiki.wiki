@@ -83,5 +83,6 @@ Loading these options are made using _MMOLoader_ instances. The more loaders MMO
         return null;
     }
 ```
-As you can see, you must override one method from the MMOLoader instance for each option type (trigger/condition/drop item...). `config` returns an object which lets you get info about line configs like `vanilla{type=DIAMOND} 0.5 1-3` (similar to MythicMobs API).\
-Once your MMOLoader is setup, you must register it in MMOCore using `MMOCore.plugin.loadManager.registerLoader(yourMMOLoader)`.
+As you can see, you must override one method from the MMOLoader instance for each option type (trigger/condition/drop item...). `config` returns an object which lets you get info about line configs like `vanilla{type=DIAMOND} 0.5 1-3` (similar to MythicMobs API).
+
+Once your MMOLoader is setup, you must register it in MMOCore using `MMOCore.plugin.loadManager.registerLoader(yourMMOLoader)`. Make sure you register it before **MMOCore is enabled**. Either make your plugin load before MMOItems and register it when it enables, or don't risk any loading order issue and register it when your plugin is **loading**.
