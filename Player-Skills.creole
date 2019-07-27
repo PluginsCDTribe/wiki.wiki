@@ -1,5 +1,5 @@
 == General
-Skills are amazing and unique abilities that players can use to defeat their enemies or buff their party mates fighting and surviving. Skills are either **passive** i.E always active, in which case they don't need to be bound to take effect, or **active**. Active skills must be bound and cast in order to be used.
+Skills are amazing and unique abilities that players can use to defeat their enemies or buff their party mates fighting and surviving. Skills are either **passive** i.e always active, in which case they don't need to be bound to take effect, or **active**. Active skills must be bound and cast in order to be used.
 
 == Upgrading a skill
 Upgrading a skill **increases its power**. Players can choose the skill they would like to upgrade based on their play style and skill path they decided to follow. Upgrading a skill takes **one skill point** which are earned when leveling up. You can upgrade your skills in the skill GUI ({{{/skills}}}).
