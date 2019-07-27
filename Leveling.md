@@ -43,4 +43,4 @@ level-up-exp:
 
 If you want to directly give main EXP to a player for finishing quests, doing tasks, or killing mobs, you can simply use the command! In order to get mobs to drop exp, you need to use MythicMobs and run commands on death that give MMOCore EXP.
 
-You can toggle whether or not the main EXP level should override the vanilla EXP bar.
+You can toggle whether or not the main EXP level should [[override the vanilla EXP bar|EXP-Bar]].
