@@ -1,6 +1,6 @@
 ## General
 
-levels.txt is where you define the amount of EXP needed to go from level to level within MMOCore! These amounts are also used in professsion and tool levels _except tools only earn 40% of the player EXP._ Many plugins offer complicated formulas or restrictive level amounts, but not anymore.
+levels.txt is where you define the amount of EXP needed to go from level to level within MMOCore! These amounts are used in **player**, **professsion**, and **tool **levels _except tools only earn 40% of the player EXP._ Many plugins offer complicated formulas or restrictive level amounts, but not anymore.
 
 ## Default Config
 
