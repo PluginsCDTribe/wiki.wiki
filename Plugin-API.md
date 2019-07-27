@@ -1,5 +1,5 @@
 ## Player data
-Player data is stored inside `PlayerData` instances which can be manipulated and accessed using static methods from that class: `PlayerData#get(UUID/Player)`. You can modify the player class, level, party, skill data, quest data, and many more.
+Player data is stored inside `PlayerData` instances which can be manipulated and accessed using static methods from that class: `PlayerData#get(UUID/Player)`. You can modify the player class, level, party, skill data, quest data, and many more. Player data is loaded sync when the player joins, on event priority NORMAL.
 
 ## Damage API
 There is sometimes no way of differenciating a melee attack from a skill attack, however some MMOCore skills only trigger on melee or magic damage... Therefore it is important for **any plugin which damages entities** to tell MMOCore what type of damage this is. This damage registration is done via _DamageHandler_'s. The _DamageHandler_ interface has two methods to override which are `isCustomDamaged(Entity)` and `getCustomDamage(Entity)`.
