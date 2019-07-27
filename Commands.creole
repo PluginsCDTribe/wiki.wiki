@@ -7,7 +7,7 @@
 | **ADMIN**
 | /mmocore admin exp <player> <profession/main> <amount> | Manually gives experience to a player. |
 | /mmocore admin level <player> <profession/main> <amount> | Same parameters as the EXP command, gives X levels. |
-| /mmocore admin class-points <player> <amount> | Gives [[class points|Classes]] to a player. |
+| /mmocore admin class-points <player> <amount> | Gives [[class points|Player-Classes]] to a player. |
 | /mmocore admin skill-points <player> <amount> | Gives [[skill points|Skills]] to a player so they can upgrade their skills. |
 | /mmocore admin reset <player | HARD RESETS a player's info i.e class, level, EXP... |
 | /mmocore admin nocd <player> | Used by admins to test skills without beign affected by skill cooldown or mana usage. |
