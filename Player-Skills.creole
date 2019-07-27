@@ -9,6 +9,7 @@ Select the skill you'd like to upgrade by scrolling through your class' skills a
 == Binding active skills
 Players have 6 skill slots which they can use to bind **active** skills to certain keybinds, therefore they can't have more than 6 active skills bound at a time. Players may bind skills to skill slots using the skill GUI available using {{{/skills}}}. Once their skills are upgraded (see above), they can click the {{{Switch to Binding}}} item, in order to display their current available skill slots. They can also see what active skills they have currently bound.
 You may bind the selected skill to a skill slot by clicking the corresponding item. As soon as you click it, it will update and display the newest skill. If slot X is unused, skills bound onto other skill slots will automatically refill empty slots so **lower keybinds are always used**.
+{{https://i.imgur.com/hZgSZ0O.gif}}
 
 == List
 | Skill | Description | Potential Class |
