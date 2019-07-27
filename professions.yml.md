@@ -1,24 +1,10 @@
-# General
-
 professions.yml is an extremely important, packed file with tons of options and things to change about all of the professions.
 
 Under the default configuration I will break down all of the options and what they mean.
 
-# Default Config
+## Default Config
 
 ```
-# MMOItems dropped when fishing.
-# You need to indicate the region ID.
-# Item Format: <ITEM_TYPE>.<ITEM_ID>
-# 'tugs' corresponds to the amount of tugs needed to fish.
-fishing-drops:
-    test:
-        normal-fish:
-            coef: 3
-            tugs: 4-5
-            item: MATERIAL.FRESH_COD
-            exp: 1-6
-
 # Main (no profession) experience given to the player
 # whenever he levels up one of his professions.
 level-up-exp:
@@ -99,31 +85,7 @@ tool-durabilities:
 # creating an MMOItem with ID 'TOOL_ENCHANT_GEM'.
 ```
 
-# Breaking it all down
-
-This config file may also seem very overwhelming, but it is not bad at all once you understand what you are looking at.
-
-* fishing-drops
-
-This is the first option you come across in professions.yml, and it is very, very important. Let's take a look at our example.
-
-```
-fishing-drops:
-    test:
-        normal-fish:
-            coef: 3
-            tugs: 4-5
-            item: MATERIAL.FRESH_COD
-            exp: 1-6
-```
-
-You never change the text "fishing-drops", that is just the title of the section.
-
-The text under that, currently "test" is defining a worldguard region. You can setup different worldguard regions in different parts of your world that have different fishing drops! 
-
-Next, tabbed into the "test" worldguard region is our first custom fishing drop called "normal-fish". 
-
-Our normal fish has a coefficient of 3, takes between 4-5 tugs to pull out of the water, and will give you an MMOItem Material called "FRESH_COD". It will give you between 1-6 FISHING Experience, to level up your fishing profession and fishing rod, if you are using an MMOCore fishing rod.
+## Breaking it all down
 
 * **tool-names**
 
