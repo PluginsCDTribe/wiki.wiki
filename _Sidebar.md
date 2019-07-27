@@ -55,4 +55,6 @@
 
 ## Compatibility & API
 * [[Supported Plugins|Supported-Plugins]]
+* [[MMOItems|MMOItems-Compatibility]]
+* [[MythicMobs|MythicMobs-Compatibility]]
 * [[Plugin API|Plugin-API]]
