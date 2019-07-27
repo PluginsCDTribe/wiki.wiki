@@ -1,4 +1,17 @@
-| Skill      | Description | Potential Class |
+== General
+Skills are amazing and unique abilities that players can use to defeat their enemies or buff their party mates fighting and surviving. Skills are either **passive** i.E always active, in which case they don't need to be bound to take effect, or **active**. Active skills must be bound and cast in order to be used.
+
+== Upgrading a skill
+Upgrading a skill increases its power. Players can choose the skill they would like to upgrade based on their play style and skill path they decided to follow. Upgrading a skill takes **one skill point** which are earned when leveling up. You can upgrade your skills in the skill GUI (`/skills`).\
+()![https://i.imgur.com/RMa1UTF.gif]
+Select the skill you'd like to upgrade by scrolling through your class' skills at the top of the GUI, and click on the upgrade item. On the bottom of the GUI, you can see how powerful the spell would be with a higher level.
+
+== Binding active skills
+Players have 6 skill slots which they can use to bind skills to certain keybinds, therefore they can't have more than 6 **active** skills bound at a time. Players may bind skills to skill slots using the skill GUI available using `/skills`. Once their skills are upgraded (see above), they can click the `Switch to Binding` item, in order to display their current available skill slots.\
+You may 
+
+## List
+| Skill | Description | Potential Class |
 | Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies | Mage |
 | Ambers | Ambers drop when dealing magic damage. Grants X% max mana back when picked up. | Mage |
 | Fire Storm | TARGETED- Fire projectiles cast on the target, dealing damage. | Mage |
