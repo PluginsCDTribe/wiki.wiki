@@ -1,4 +1,4 @@
-"Lootsplosion" is a nickname for an effect we mimicked from other games such as the Borderlands series. Instead of killing mobs, and getting very boring drops that go on the ground, now your drops can LOOTSPLODE!
+_Lootsplosion_ is a nickname for an effect we mimicked from other games such as the Borderlands series. Instead of killing mobs, and getting very boring drops that go on the ground, now your drops can LOOTSPLODE!
 ```
 # Offset is the distance traveled on X and Y coordinates
 # Height is the Y velocity coordinate. Lootsplosions
