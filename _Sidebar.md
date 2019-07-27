@@ -21,7 +21,6 @@
 * [[Custom Enchants]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
-* [[Menus]]
 * [[Combat Log]]
 * [[Friends]]
 * [[Parties]]
