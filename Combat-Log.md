@@ -2,4 +2,4 @@ Combat log is a useful feature which lets players know when they enter or quit c
 Players are sent a chat message whenever entering or quiting fights.
 
 ### Health Regeneration
-Player health regeneration scales with the player max health. For instance, 10% Health Regeneration means that the player regenerates 10% of his max health per second, which is really important.
+Player health regeneration scales with the player max health. For instance, 10% Health Regeneration means that the player regenerates 10% of his max health per second, which is really huge.
