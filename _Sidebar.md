@@ -7,7 +7,6 @@
 ## Features
 * [[Player Classes]]
 * [[Leveling]]
-* [[MMOCore Tools Explained]]
 * [[Currency System]]
 * [[Player Skills]]
 * [[Mana Explained]]
