@@ -5,18 +5,83 @@ blocks.yml handles all of your custom drops and regen times for your world. This
 # Default Config
 
 ```
+
 DIAMOND_ORE:
 
     # Refer to drop-tables.yml
     # The drop table used by the block.
-    drop-table: diamond-drop-table
+    drop-table:
+        items:
+        - 'vanilla{type=DIAMOND} 1 1-3'
+       # - 'mmoitem{type=material;id=RARE_DIAMOND} .1 1-3'
+       # - 'droptable{id=other-drop-table} .1'
     
-    # Ticks the block takes to appear again
-    regen-time: 2000
+    # Triggers when destroying the block, can
+    # be used to give exp to a player!
+    triggers:
+    - 'exp{profession=mining;amount=20}'
     
-    # The temporary block which shows
-    # during the block regen time.
-    temp-block: COBBLESTONE
+    # Set to false if you want to disable vanila drops.
+    vanilla-drops: false
+    
+    regen:
+    
+        # Ticks the block takes to appear again
+        time: 2000
+        
+        # The temporary block which shows
+        # during the block regen time.
+        #
+        # !! Warning !!
+        # When using the temp-block option, make sure you choose
+        # one temp block and don't use it anywhere else in the
+        # configuration so that block regens do not affect each other
+        temp-block: STONE
+
+EMERALD_ORE:
+    drop-table:
+        items:
+        - 'vanilla{type=EMERALD} 1 1-9'
+    vanilla-drops: false
+    regen:
+        time: 2000
+        temp-block: STONE
+    triggers:
+    - 'exp{profession=mining;amount=32}'
+
+# Woodcutting
+OAK_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+SPRUCE_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+BIRCH_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+JUNGLE_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+JUNGLE_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+ACACIA_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+DARK_OAK_LOG:
+    triggers:
+    - 'exp{profession=woodcutting;amount=2}'
+
+# Farming
+CARROTS:
+    triggers:
+    - 'exp{profession=farming;amount=2}'
+POTATOES:
+    triggers:
+    - 'exp{profession=farming;amount=2}'
+WHEAT:
+    triggers:
+    - 'exp{profession=farming;amount=2}'
 ```
 
 * **DIAMOND_ORE**
