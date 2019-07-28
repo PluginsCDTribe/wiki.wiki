@@ -43,6 +43,7 @@
 * [[GUI Folder]]
 * [[Drop Tables]]
 ### Config Files
+* [[config.yml]]
 * [[blocks.yml]]
 * [[chests.yml]]
 * [[items.yml]]
