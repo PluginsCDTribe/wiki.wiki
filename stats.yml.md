@@ -18,6 +18,12 @@ default:
     MOVEMENT_SPEED:
         base: .2
         per-level: 0
+    ARMOR:
+        base: 0
+        per-level: 0
+    ARMOR_TOUGHNESS:
+        base: 0
+        per-level: 0
     SPEED_MALUS_REDUCTION:
         base: 0
         per-level: 0
@@ -64,6 +70,29 @@ default:
         per-level: -.01
         min: 1
         max: 100
+
+# How much decimal places the different stats 
+# display in the GUIs (e.g in player stats).
+# Use # to show a decimal, or nothing if there is no decimal
+# Use 0 to display the decimal anyway (even if 0)
+# https://docs.oracle.com/javase/7/docs/api/java/text/DecimalFormat.html
+decimal-format:
+    ATTACK_DAMAGE: '0.#'
+    ATTACK_SPEED: '0.#'
+    MAX_HEALTH: '0.#'
+    MOVEMENT_SPEED: '0.##'
+    ARMOR: '0.#'
+    ARMOR_TOUGHNESS: '0.###'
+    SPEED_MALUS_REDUCTION: '0.#'
+    KNOCKBACK_RESISTANCE: '0.##'
+    HEALTH_REGENERATION: '0.##'
+    MAX_MANA: '0.#'
+    MANA_REGENERATION: '0.##'
+    MAX_STELLIUM: '0.#'
+    STELLIUM_REGENERATION: '0.##'
+    FISHING_STRENGTH: '0.#'
+    CRITICAL_FISHING_CHANCE: '0.#'
+    CRITICAL_FISHING_FAILURE_CHANCE: '0.#'
 
 # How coefficients work: the higher the coefficient, the higher the chance is
 # for the enchant to be the one applied when a tool levels up.
@@ -145,6 +174,7 @@ enchant-format:
     FORTUNE: '&c+{value}% Loot Fortune'
     GATHERING_HASTE: '&c+{value}% Gathering Haste'
     LUCK_OF_THE_FIELD: '&c+{value}% Luck of the Field'
+
 ```
 # Stats List
 This file may look scary at first, but I promise you it is not all that. Lets break it down.
