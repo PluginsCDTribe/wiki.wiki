@@ -46,6 +46,7 @@
 * [[config.yml]]
 * [[blocks.yml]]
 * [[chests.yml]]
+* [[fishing-drop-tables.yml]]
 * [[items.yml]]
 * [[levels.txt]]
 * [[messages.yml]]
