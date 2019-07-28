@@ -4,4 +4,4 @@ MMOCore has its own built in mana system. This hooks into MMOItems for "Mana Req
 
 Spells utilize mana (configurable), and so can MMOItems items.
 
-You can display mana using placeholders, but by default it comes up in the actionbar when using mana.
+You can display mana using [[placeholders|Placeholders]], but by default it comes up in the actionbar when using mana.
