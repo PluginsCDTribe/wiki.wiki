@@ -91,7 +91,7 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 
 === Citizens Objectives
 | Objective | Description | Format |
-| getitem | Player has to give a Citizen NPC an item. | {{{getitem{type=<MATERIAL>;npc=<Citizen_ID;amount=<AMOUNT>}}}} |
+| getitem | Player has to give a Citizen NPC an item. | {{{getitem{type=<MATERIAL>;npc=<Citizen_ID>;amount=<AMOUNT>}}}} |
 | getmmoitem | Player has to give a Citizen NPC an item from MMOItems. | {{{getitem{type=<MI_TYPE>;id=<MI_ID>;npc=<Citizen-ID>;amount=<AMOUNT>}}}} |
 | talkto | Player must talk to an NPC. | {{{talkto{npc=<Citizen_ID>}}}} |
 {{{getitem{type=MATERIAL;id=DIAMOND;amount=3;npc=0}}}} in this example, you are bringing 3 MMOItems diamonds to the NPC with the ID 0.
