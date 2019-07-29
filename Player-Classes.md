@@ -10,7 +10,7 @@ In order to bring up the class selection menu, you type /profess.
 ## Class Points
 In order to pick a class (or change classes) you will need a class point. You get these via admin command. With this versatile command, the server administrators can hand out class points however they choose.
 
-![Profess Points](https://i.imgur.com/WdIqARy.gif)
+![Class Points](https://i.imgur.com/23FPfq6.png)
 
 Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class and level restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
 
