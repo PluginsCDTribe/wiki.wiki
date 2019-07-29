@@ -17,7 +17,6 @@
 * [[Quests]]
 * [[Level Restrictions]]
 * [[Professions]]
-* [[Custom Enchants]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
 * [[Combat Log]]
