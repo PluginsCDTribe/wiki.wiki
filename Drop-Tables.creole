@@ -21,13 +21,9 @@ other-drop-table:
     items: []
 ```
 
-This section is very self explanatory, and is detailed well with comments within the file.
+This section is very self explanatory, and is detailed well with comments within the file. First you name your drop table, in this example it is named {{{diamond-drop-table}}}. We know from reading the wiki on blocks.yml that this is the drop table that is called when breaking a diamond ore.
 
-First you name your drop table, in this example it is named diamond-drop-table. We know from reading the wiki on blocks.yml that this is the drop table that is called when breaking a diamond ore.
-
-The items it can drop is vanilla diamonds, a rare diamond from mmoitems, and an example drop table to see the format. 
-
-The numbers after the item mean the chance, and then the amount. Amount can be a range.
+The items it can drop is vanilla diamonds, a rare diamond from mmoitems, and an example drop table to see the format.  The numbers after the item mean the chance, and then the amount. Amount can be a range.
 
 == Available drop table items
 | Drop Item | Format |
