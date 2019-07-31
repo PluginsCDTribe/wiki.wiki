@@ -30,7 +30,7 @@
 * [[Fishing]]
 * [[Alchemy]]
 * [[Custom Smelting]]
-* [[Mining & Block Regen]]
+* [[Mining and Block Regen]]
 
 ## Configuration Files
 * [[Classes Folder]]
