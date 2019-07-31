@@ -16,7 +16,6 @@
 * [[Custom Block Drops/Regen]]
 * [[Quests]]
 * [[Level Restrictions]]
-* [[Professions]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
 * [[Combat Log]]
