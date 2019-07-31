@@ -31,7 +31,7 @@ The numbers after the item mean the chance, and then the amount. Amount can be a
 
 == Available drop table items
 | Drop Item | Format |
-| Another Drop Table | {{{droptable{id=drop-table-id}}}} <chance> <amount> |
-| Vanilla Item | {{{vanilla{type=ITEM_MATERIAL}}}} <chance> <amount> |
-| Gold Coin | {{{gold{}}}} <chance> <amount> |
-| Note | {{{note{min=MIN_WORTH;max=MAX_WORTH}}}} <chance> <amount> |
+| Another Drop Table | {{{droptable{id=drop-table-id} <chance> <amount>}}} |
+| Vanilla Item | {{{vanilla{type=ITEM_MATERIAL} <chance> <amount>}}} |
+| Gold Coin | {{{gold{} <chance> <amount>}}} |
+| Note | {{{note{min=MIN_WORTH;max=MAX_WORTH} <chance> <amount>}}} |
