@@ -15,7 +15,6 @@
 * [[Loot Chests]]
 * [[Custom Block Drops/Regen]]
 * [[Quests]]
-* [[Level Restrictions]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
 * [[Combat Log]]
