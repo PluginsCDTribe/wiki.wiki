@@ -1,15 +1,7 @@
-# General
-
 The /drop-tables folder is where you setup all of your custom drop tables for block drops. Drop tables currently offer support for vanilla items, mmoitems, and other drop tables. So you can have drop tables within drop tables for different item probabilities.
 
-# Default Config
-
+== Default Config
 ```
-# DROP FORMATS
-# vanilla{type=<ITEM_TYPE>} <chance> <min-max>
-# mmoitem{type=<MMOITEM_TYPE>;id=<MMOITEM_ID>} <chance> <min-max>
-# droptable{id=<DROPTABLE_ID>} <chance>
-#
 # You may create as many drop tables as you want. You can also
 # make drop tables refer to other drop tables.
 #
@@ -36,3 +28,10 @@ First you name your drop table, in this example it is named diamond-drop-table. 
 The items it can drop is vanilla diamonds, a rare diamond from mmoitems, and an example drop table to see the format. 
 
 The numbers after the item mean the chance, and then the amount. Amount can be a range.
+
+== Available drop table items
+| Drop Item | Format |
+| Another Drop Table | {{{droptable{id=drop-table-id}}}} <chance> <amount> |
+| Vanilla Item | {{{vanilla{type=ITEM_MATERIAL}}}} <chance> <amount> |
+| Gold Coin | {{{gold{}}}} <chance> <amount> |
+| Note | {{{note{min=MIN_WORTH;max=MAX_WORTH}}}} <chance> <amount> |
