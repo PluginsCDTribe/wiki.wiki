@@ -3,7 +3,7 @@
 MMOCore also lets you completely override vanilla block drop tables and add complex drop tables with custom items and MMOItems support. You can also entirely disable vanilla drops for every block.
 
 You can setup regenerating blocks and block drop tables in **ANY** profession config file, however we will be having a look at the Mining profession block drop tables (ores, stone).
-{{https://i.imgur.com/xiL4NX0.gif}}
+![](https://i.imgur.com/xiL4NX0.gif)
 
 ## Config example: /professions/mining.yml
 
