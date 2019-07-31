@@ -47,7 +47,6 @@
 * [[items.yml]]
 * [[levels.txt]]
 * [[messages.yml]]
-* [[professions.yml]]
 * [[restrictions.yml]]
 * [[stats.yml]]
 * [[waypoints.yml]]
