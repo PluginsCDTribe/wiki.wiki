@@ -7,7 +7,7 @@ Currently, the `fishitem` experience source only supports item materials, which 
 
 **If you don't want to utilize professions in general**, just ignore the fishing experience sources and use the fishing drop tables without specifying any experience. **If you don't want to utilize the MMOCore fishing drop tables**, just use the fishing experience sources, and delete any default fishing drop tables.
 
-## /professions/fishing.yml
+## Config example: /professions/fishing.yml
 ```
 name: Fishing
 experience:
