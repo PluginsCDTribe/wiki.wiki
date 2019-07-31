@@ -30,3 +30,16 @@ exp-sources:
 | Mine Block | {{{mineblock{type=BLOCK_MATERIAL}}}} | When a specific block is mined |
 | Smelt Item | {{{smeltitem{type=ITEM_MATERIAL}}}} | When an item is smelted (furnaces) |
 | Brew potion | {{{brewpotion{type=SPEED,REGEN,...}}}} | [[More info on Alchemy|Alchemy]] |
+
+== Config Example: smelting.yml
+```
+# Display options
+name: Smelting
+
+# Experience given to the main level
+# when leveling up this profession
+experience:
+    base: 20
+    per-level: 3
+```
+All profession config files are saved in the /MMOCore/profession plugin folder. You may configure the profession display name as well as the class experience the player receives whenever leveling this specific profession.
