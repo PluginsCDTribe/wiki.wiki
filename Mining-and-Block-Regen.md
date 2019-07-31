@@ -64,4 +64,4 @@ This is the time in ticks before the block reverts back to its defined block, in
 * **temp-block**\
 This is the block that is placed while the main block is regenerating.
 
-So in this example, when a diamond ore is broken, it will call upon the specified drop table, and it will turn into cobblestone. It will revert back to diamond ore and become mineable again after 2000 ticks i.e 1 minute and 40 seconds.
+So in this example, when a diamond ore is broken, it will call upon the specified drop table, and it will turn into **stone**. It will revert back to diamond ore and become mineable again after **2000 ticks** i.e 1 minute and 40 seconds.
