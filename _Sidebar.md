@@ -29,7 +29,7 @@
 * [[EXP Bar]]
 
 ## Professions
-* [[Custom professions]]
+* [[Custom Professions]]
 * [[Fishing Mechanic]]
 * [[Custom Brewing]]
 * [[Custom Smelting]]
