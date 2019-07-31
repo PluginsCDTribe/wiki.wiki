@@ -54,7 +54,7 @@ When a player fishes, MMOCore goes through all the fishing drop tables and picks
 If you create a drop table with no condition, make sure it's the last one otherwise it will always be chosen by MMOCore. Moreover creating a no-condition fishing drop table means that MMOCore fishing drop tables **always** override the default vanilla drop tables.
 
 ## Fishing drop table items
-Fishing drop table items follow the same format as [[drop-tables]] items **however** you must specify two extra parameters which are `tugs` i.e the amount of tugs you need in order to successfully fish the item, and `experience` which is the fishing experience given when successfully fishing the item. The experience may be a range.
+Fishing drop table items follow the same format as [[drop tables]] items **however** you must specify two extra parameters which are `tugs` i.e the amount of tugs you need in order to successfully fish the item, and `experience` which is the fishing experience given when successfully fishing the item. The experience may be a range.
 
 ### Tugs
 MMOCore improves the default fishing mecanism by adding **tugs**. When a player catches a fish, the fish tries to resist, therefore the player must spam-click his fishing rod until it gives up! The tugs dictate the amount of clicks needed to catch the fish.
