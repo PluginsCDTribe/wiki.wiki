@@ -28,7 +28,7 @@
 
 ## Professions
 * [[Custom Professions]]
-* [[Fishing Mechanic]]
+* [[Fishing]]
 * [[Alchemy]]
 * [[Custom Smelting]]
 
@@ -43,7 +43,6 @@
 * [[config.yml]]
 * [[blocks.yml]]
 * [[chests.yml]]
-* [[fishing-drop-tables.yml]]
 * [[items.yml]]
 * [[levels.txt]]
 * [[messages.yml]]
