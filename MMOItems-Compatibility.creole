@@ -10,7 +10,7 @@ When using both MMOCore and MMOItems, extra item stats will automatically enable
 
 === Extra drop table items
 | Item | Usage | Description |
-| mmoitem | {{{mmoitem{type=MMOITEM_TYPE;id=MMOITEM_ID} <chance> <min-max>}}} | Adds an mmoitem to a MMOCre [[drop table|Drop-Tables]]. |
+| mmoitem | {{{mmoitem{type=MMOITEM_TYPE;id=MMOITEM_ID} <chance> <min-max>}}} | Adds an mmoitem to a MMOCore [[drop table|Drop-Tables]]. |
 
 === Quest Objectives & Triggers
 MMOItems add new quest [[objectives|Quest-Folder]] to MMOCore quests, where players have to get an item and give it to a specific Citizen NPC. You can also setup quest [[triggers|Quest-Folder]] which give an MMOItem when a specific quest objective is completed. Last but not least, you can add items from MI to MMOCore [[drop tables|Drop-Tables]].
