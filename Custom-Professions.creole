@@ -1,4 +1,6 @@
-Although MMOCore features at the moment 7 default professions, you can create as many professions as you want to make your leveling system more interesting. Professions can have specific experience sources i.e actions players can perform in order to get X exp in a specific profession.
+Although MMOCore features at the moment 7 default professions, you can create as many professions as you want to make your leveling system more interesting. Professions can have specific **experience sources** i.e actions players can perform in order to get X exp in a specific profession.
+
+Once players have earned enough experience in their profession, they not only level up their profession but also receive some class EXP which can level up their main level and give them skill points.
 
 == Experience sources
 Let's have a look at an example. These are the default experience sources for the //Woodcutting// profession. It basically gives the player anywhere from 1 to 3 experience points whenever he cuts a log.
