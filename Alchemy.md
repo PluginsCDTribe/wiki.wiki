@@ -45,4 +45,6 @@ On the other hand, mundane, thick and awkward potions should give less experienc
 
 Every potion type has a base EXP which the player earns when brewing 1, 2 or 3 potions (at the same time) of this type in a brewing stand, for example the player will earn 15EXP from brewing a fire resistance potion and 20EXP from brewing a jump potion _(with the default setup)_.
 
-When using redstone to extend the effect duration, the player will earn X% of the potion effect base experience e.g when extending a jump potion, the player will earn `40% * 20`
+When using **redstone to extend the effect duration**, the player will earn X% of the potion effect base experience e.g when extending a jump potion, the player will earn `40% * 20 = 5EXP`. This percentage can be setup with the `special.extend` option. When using **glowstone to upgrade the effect**, the player will also earn X% of the potion effect base experience. This percentage can be setup with the `special.upgrade` option.
+
+When using **gunpowder to brew a splash potion** or **dragon breath to brew a lingering potion**, the player will earn X% of the potion effect base experience (percentages are configurable using `special.splash` and `special.lingering`).
