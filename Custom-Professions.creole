@@ -23,7 +23,7 @@ exp-sources:
 - 'mineblock{type=WHEAT;amount=1-3}'
 ```
 
-== All experience sources
+== Every experience source
 | Source | Usage | Description |
 | Kill Mob | {{{killmob{type=MOB_ENTITY_TYPE}}}} | Killing a mob grants exp |
 | Fish Item | {{{fishitem{type=ITEM_MATERIAL}}}} | Fishing an item grants exp |
