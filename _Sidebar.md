@@ -13,7 +13,6 @@
 * [[Armor Weight]]
 * [[Waypoints]]
 * [[Loot Chests]]
-* [[Custom Block Drops/Regen]]
 * [[Quests]]
 * [[Custom Skill Casting]]
 * [[EXP Boosters]]
@@ -31,6 +30,7 @@
 * [[Fishing]]
 * [[Alchemy]]
 * [[Custom Smelting]]
+* [[Mining & Block Regen]]
 
 ## Configuration Files
 * [[Classes Folder]]
@@ -41,7 +41,6 @@
 * [[Drop Tables]]
 ### Config Files
 * [[config.yml]]
-* [[blocks.yml]]
 * [[chests.yml]]
 * [[items.yml]]
 * [[levels.txt]]
