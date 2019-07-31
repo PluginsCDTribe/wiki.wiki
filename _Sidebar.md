@@ -29,7 +29,7 @@
 ## Professions
 * [[Custom Professions]]
 * [[Fishing Mechanic]]
-* [[Custom Brewing]]
+* [[Alchemy]]
 * [[Custom Smelting]]
 
 ## Configuration Files
