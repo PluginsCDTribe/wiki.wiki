@@ -23,3 +23,17 @@
 | /mmocore booster remove <uuid> | Removes a booster with specified ID. |
 | **DEBUG & TECH**
 | /mmocore refreshpd <player> | Refreshes player data of a specific player. **Must be used after editing any skill, although a restart is recommended, use it at your own risk.** |
+
+### Other Commands
+| Usage | Description |
+| /player or /p | Open the character menu |
+| /class (player) | Force open the class selection GUI |
+| /waypoints | Open the waypoints GUI | 
+| /deposit (player) | Force open the [[deposit|Currency-System]] GUI | 
+| /withdraw (player) | Makes a player [[withdraw|Currency-System]] some cash |
+| **SOCIAL** |
+| /party | Open the party menu |
+| /friends | Open the friend list |
+| **GAMEPLAY** |
+| /skills | Open the skill list |
+| /quests | Open the quest list |
