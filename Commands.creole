@@ -24,7 +24,7 @@
 | **DEBUG & TECH**
 | /mmocore refreshpd <player> | Refreshes player data of a specific player. **Must be used after editing any skill, although a restart is recommended, use it at your own risk.** |
 
-### Other Commands
+== Other Commands
 | Usage | Description |
 | /player or /p | Open the character menu |
 | /class (player) | Force open the class selection GUI |
