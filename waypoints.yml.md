@@ -51,20 +51,26 @@ spawn2:
 # Config Explanation
 You may have as many waypoints as you wish, even more than 1 GUI page. The options are as follows:
 
-* **Name**\
+* **Name**
+
 This is the name is that displayed for the waypoint in the /waypoints menu. This is different then the internal ID which is only used for config purposes. They can be different.
 
-* **Location**\
+* **Location**
+
 This is where you define where the waypoint block is. Your options are WORLD, X, Y, Z, PITCH, YAW. Pitch and Yaw define where the player is looking. Always put a 0 at the end as shown in the default configs.
 
-* **Radius**\
+* **Radius**
+
 This defines how close a player has to be to the source waypoint block to shift and unlock it. Radius is in blocks, and 5 blocks means that if a player shifts anywhere within 5 blocks of the waypoint, they will unlock it. It is best to match the radius to the build/monument that you put your waypoint in.
 
-* **Stellium**\
+* **Stellium**
+
 This defines how much stellium it costs to travel to a specific waypoint. More high level waypoints may cost more stellium as defined here.
 
-* **Sneak**\
+* **Sneak**
+
 Whether or not you must sneak to unlock the waypoint.
 
-* **Default**\
+* **Default**
+
 Whether or not this waypoint is unlocked by default.
