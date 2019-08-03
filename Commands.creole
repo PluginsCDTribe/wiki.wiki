@@ -9,6 +9,7 @@
 | /mmocore waypoints unlock <waypoint> <player> | Manually unlocks a waypoint for a set player.|
 | /mmocore waypoints open <player> | Opens the waypoint menu AND checks if a player is standing on a waypoint |
 | **ADMIN**
+| /mmocore admin class <player> <class> | Sets a player's class |
 | /mmocore admin exp <player> <profession/main> <amount> | Manually gives experience to a player. |
 | /mmocore admin level <player> <profession/main> <amount> | Same parameters as the EXP command, gives X levels. |
 | /mmocore admin class-points <player> <amount> | Gives [[class points|Player-Classes]] to a player. |
