@@ -10,7 +10,7 @@ lootsplosion:
 ```
 Configurable in your config.yml, you can change the X and Y variance at which items will fly out of mobs. Now you can kill bosses and have tons of glowing items go flying for your players to loot!
 
-Lootsplosions is fully compatible with MMOItems tiers. When **tiered** items from MI are dropped using MythicMobs drop tables, the dropped items will leave behind them a coloured trail of particles which color depend on their loot!
+Lootsplosions is fully compatible with MMOItems tiers. When **tiered** items are dropped using MythicMobs drop tables, the dropped items will leave behind them a coloured trail of particles which color depend on their loot!
 
 ---
 
