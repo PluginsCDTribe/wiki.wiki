@@ -30,7 +30,7 @@ You can bind the selected skill to a specific slot by clicking the corresponding
 | Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies. The higher the damage, the longer the stun. | Mage |
 | Telekinesy | Target's movement is taken over. Left click to knock him back and end skill. | Mage |
 | Warp | Point the ground & teleport to target location. | Any |
-| Weaken | TARGETED- Weakens target, increasing damage taken. | Any |
+| Weaken | Weakens target, increasing damage taken. | Any |
 
 == Creating skills using MythicMobs
 More info about that [[here|Skills-Folder]].
