@@ -15,13 +15,20 @@ You can bind the selected skill to a specific slot by clicking the corresponding
 
 == List
 | Skill | Description | Potential Class |
-| Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies | Mage |
 | Ambers | Ambers drop when dealing magic damage. Grants X% max mana back when picked up. | Mage |
+| Combo Attack | Repeatedly slashes the target for X total damage. | Rogue, Warrior |
+| Control | Slows the target. When left clicking, knocks him back in target direction. | Mage |
+| Deep Wound | Punctures target, damaged is increased based on target's missing health | Warrior, Tank/Paladin |
+| Empowered Attack | Charges your weapon with lightning. Your next attack deals extra damage and spreads onto nearby enemies | Warrior, Mage |
+| Evade | You become immune to damage till you attack again/end of duration | Rogue, Mage |
 | Fire Storm | TARGETED- Fire projectiles cast on the target, dealing damage. | Mage |
 | Fireball | Damaging & igniting fireball. | Mage |
-| Minor Healings | Heals for X health target/self if crouching. | Healer, Mage, Any |
-| Greater Healings | Better version of skill above. | Healer, Mage, Any |
+| Furtive Strike | Deals damage, greatly increased if target is isolated | Rogue |
 | Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
+| Greater Healings | Better version of skill above. | Healer, Mage, Any |
+| Minor Healings | Heals for X health target/self if crouching. | Healer, Mage, Any |
+| Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies | Mage |
+| Telekinesy | Target's movement is taken over. Left click to knock him back and end skill. | Mage |
 | Warp | Point the ground & teleport to target location. | Any |
 | Weaken | TARGETED- Weakens target, increasing damage taken. | Any |
 
