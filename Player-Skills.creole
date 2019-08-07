@@ -21,7 +21,7 @@ You can bind the selected skill to a specific slot by clicking the corresponding
 | Deep Wound | Punctures target, damaged is increased based on target's missing health | Warrior, Tank/Paladin |
 | Empowered Attack | Charges your weapon with lightning. Your next attack deals extra damage and spreads onto nearby enemies | Warrior, Mage |
 | Evade | You become immune to damage till you attack again/end of duration | Rogue, Mage |
-| Fire Storm | TARGETED- Fire projectiles cast on the target, dealing damage. | Mage |
+| Fire Storm | Fire projectiles cast on the target, dealing damage. | Mage |
 | Fireball | Damaging & igniting fireball. | Mage |
 | Furtive Strike | Deals damage, greatly increased if target is isolated | Rogue |
 | Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
