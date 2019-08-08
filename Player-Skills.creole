@@ -26,6 +26,7 @@ You can bind the selected skill to a specific slot by clicking the corresponding
 | Furtive Strike | Deals damage, greatly increased if target is isolated | Rogue |
 | Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
 | Greater Healings | Better version of skill above. | Healer, Mage, Any |
+| Human Shield | Reduces damage taken by ally, and redirect to your a portion of the block damage. | Paladin, Tank |
 | Minor Healings | Heals for X health target/self if crouching. | Healer, Mage, Any |
 | Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies. The higher the damage, the longer the stun. | Mage |
 | Telekinesy | Target's movement is taken over. Left click to knock him back and end skill. | Mage |
