@@ -3,6 +3,7 @@
 ## Welcome
 * [[Commands]]
 * [[Placeholders]]
+* [[Permissions]]
 
 ## Features
 * [[Player Classes]]
