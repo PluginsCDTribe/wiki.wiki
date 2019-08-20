@@ -10,7 +10,7 @@ MythicMobs adds new quest objectives and allows you to create an infinite amount
 Any one of these 3 plugins will hook into MMOCore to allow for special holograms built into the plugin for instance when fishing.
 
 == WorldEdit and WorldGuard
-WorldEdit and WorldGuard are highly recommended in order to utilize future flag checks and skills.
+WorldEdit and WorldGuard are highly recommended in order to utilize future flag checks and skills. WorldGuard can be used to restrict fishing drop tables and block regen/restrictions to certain regions.
 
 == PlaceholderAPI
 Used for all [[placeholders|Placeholders]].
