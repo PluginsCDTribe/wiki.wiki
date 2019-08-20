@@ -26,6 +26,7 @@ exp-sources:
 == Every experience source
 | Source | Usage | Description |
 | Kill Mob | {{{killmob{type=MOB_ENTITY_TYPE}}}} | Killing a mob grants exp |
+| Kill Mythic Mob | {{{killmythicmob{type=MobInternalName}}}} | Killing a MythicMob grants exp |
 | Fish Item | {{{fishitem{type=ITEM_MATERIAL}}}} | Fishing an item grants exp |
 | Mine Block | {{{mineblock{type=BLOCK_MATERIAL}}}} | When a specific block is mined |
 | Smelt Item | {{{smeltitem{type=ITEM_MATERIAL}}}} | When an item is smelted (furnaces) |
