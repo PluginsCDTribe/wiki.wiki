@@ -29,7 +29,7 @@ exp-sources: {}
 on-fish:
     overriding-drop-table:
         conditions:
-        - 'region{name=swamp}'
+        - 'region{name=swamp,second-region}'
         
         # When drop table is read, one of these
         # items will be selected randomly.
