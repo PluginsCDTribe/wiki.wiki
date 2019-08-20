@@ -1,4 +1,4 @@
-# General
+## General
 
 waypoints.yml is the configuration and creation folder for all waypoints used. Waypoints are completely optional, and if you do not wish to use them on your server, simply do not set any up. There will be no conflicts.
 
@@ -10,7 +10,7 @@ A player may perform /waypoints from anywhere in the world to check what he has 
 
 There is a cool animation for unlocking and teleporting as well, with sound effects.
 
-# Default Config
+## Default Config
 
 ```
 
@@ -61,7 +61,7 @@ spawn2:
 
 ```
 
-# Config Explanation
+## Config Explanation
 You may have as many waypoints as you wish, even more than 1 GUI page. The options are as follows:
 
 * **Name**
