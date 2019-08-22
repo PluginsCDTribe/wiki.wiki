@@ -25,7 +25,8 @@ Event triggers can be used to perform specific actions when specific events take
 The two first event triggers gives 2 to 3 mana (or rage in the case of the Warrior) to any player whose class is Warrior, whenever he deals **both** physical and melee damage. The third event trigger gives 1 skill point to the warrior whenever he levels up his main class.
 
 ### Available Events
-- `level-up`, `level-up-<profession-id>` e.g `level-up-mining`
+- `level-up`
+- `level-up-<profession-id>` e.g `level-up-mining`
 - `melee-damage`
 - `physical-damage`
 - `magic-damage`
