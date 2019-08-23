@@ -7,7 +7,7 @@ All placeholders automatically register upon plugin load, and require **Placehol
 | %mmocore_health% | Nicely formatted health number, rounded to 2 decimal places |
 | %mmocore_max_health% | This will return the players max health, rounded to 2 decimal places. |
 | %mmocore_experience% | Returns player experience. |
-| %rpmmocore_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
+| %mmocore_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
 | %mmocore_class_points% | Returns how many [[class points|Classes]] you have. |
 | %mmocore_mana% | Returns how much mana you have, rounded. |
 | %mmocore_max_mana% | Returns your maximum mana cap, rounded. |
