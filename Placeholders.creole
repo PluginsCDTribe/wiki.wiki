@@ -2,6 +2,7 @@ All placeholders automatically register upon plugin load, and require **Placehol
 
 | Placeholder | Output |
 | %mmocore_level% | Main RPG player level. |
+| %mmocore_combat% | true/false based on if the player is in combat. |
 | %mmocore_health% | Nicely formatted health number, rounded to 2 decimal places |
 | %mmocore_max_health% | This will return the players max health, rounded to 2 decimal places. |
 | %mmocore_experience% | Returns player experience. |
