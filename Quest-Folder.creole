@@ -110,6 +110,6 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 | mmoitem | Gives an mmoitem to the player. | {{{mmoitem{type=SWORD;id=FALCON_BLADE;amount=2}}}} |
 | mana | Give/take/set player mana. | {{{mana{operation=<GIVE/SET/TAKE>;amount=2-3}}}} |
 | stellium | Give/take set player stellium. | {{{stellium{operation=<GIVE/SET/TAKE>;amount=2-3}}}} |
-| mmskill | Cast a MythicMobs skill. | {{{stellium{id=MythicMobsSkillInternalName}}}} |
+| mmskill | Cast a MythicMobs skill. | {{{mmskill{id=MythicMobsSkillInternalName}}}} |
 
 All of these types and triggers are shown in the default config with how to properly use them. The message and command triggers support placeholders from [[PlaceholderAPI|https://www.spigotmc.org/resources/placeholderapi.6245/]]. 
