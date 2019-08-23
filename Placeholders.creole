@@ -15,4 +15,4 @@ All placeholders automatically register upon plugin load, and require **Placehol
 | %mmocore_stellium% | Returns how much stellium you have. |
 | %mmocore_max_stellium% | Returns your maximum stellium cap, rounded. |
 | %mmocore_stellium_bar% | Returns your stellium in a bar instead of numbers, good for visual representation. |
-| %mmocore_class% | Returns the player class. |
+| %mmocore_class% | Player class name, or name of default class. |
