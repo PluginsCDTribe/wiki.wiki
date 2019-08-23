@@ -1,8 +1,8 @@
 All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders.
 
-| Placeholder | Usage |
-| %mmocore_level% | Returns the main RPG level of the player. |
-| %mmocore_health% | Returns a nicely formatted health number, rounded to 2 decimal places |
+| Placeholder | Output |
+| %mmocore_level% | Main RPG player level. |
+| %mmocore_health% | Nicely formatted health number, rounded to 2 decimal places |
 | %mmocore_max_health% | This will return the players max health, rounded to 2 decimal places. |
 | %mmocore_experience% | Returns player experience. |
 | %rpmmocore_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
