@@ -25,13 +25,12 @@ heavy-armors:
     - IRON_LEGGINGS
     - IRON_BOOTS
 
-# The list of all worlds which the BLOCK REGEN and
-# MINING RESTRICTIONS features apply in. Block drop
-# tables apply in any world.
-custom-mine-world-white-list:
-- world
-- world2
-- world1
+# The list of all conditions which must be met for the
+# BLOCK REGEN and BLOCK RESTRICTIONS to apply.
+# Set to 'custom-min-conditions: []' for no condition.
+custom-mine-conditions:
+- 'world{name="world1,world2,world_nether,world_the_end"}'
+- 'region{name="region1,region2,__global__"}'
 
 # Offset is the distance traveled on X and Y coordinates
 # Height is the Y velocity coordinate. Lootsplosions
@@ -45,21 +44,15 @@ lootsplosion:
 
 party:
 
-    # Edit party buffs here.
+    # Edit party buffs here. You may
+    # add as many stats as you want.
     buff:
-        health-regen: 3
-        experience: 5
+        health-regeneration: 3
+        additional-experience: 5
     
     # Prefix you need to put in the chat
     # to talk in the party chat.
     chat-prefix: '@'
-
-# Enable Smithing, Alchemy and Smelting. These three professions
-# currently require MMOItems. Smithing has a custom anvil menu.
-# These three professions also ENTIRELY override Minecraft
-# default brewing stand, anvil and furnace recipes.
-# Requires a SERVER reload when changed.
-enable-mmoitems-professions: false
 
 # Enable this open to override vanilla EXP and display
 # level progress on the vanilla experience bar.
