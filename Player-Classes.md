@@ -32,3 +32,4 @@ Available triggers can be visualized [[here|Quest-Folder]], scroll all the way d
 - `melee-damage`
 - `physical-damage`
 - `magic-damage`
+- `class-chosen`
