@@ -50,6 +50,5 @@ intelligence:
 ```
 
 ## Breakdown
-The config is pretty self explanatory. Every config section corresponds to a player attribute. You need to specify the attribute name which will be used to display the attributes in the different plugin GUIs, the maximum amount of **attribute points** you can spend in that specific attribute, and the stat buffs the attribute gives. These buffs correspond to the stats given to the player for **every attribute point spent in that attribute**.
-
-## Attribute Menu
+The config is pretty self explanatory. Every config section corresponds to a player attribute. You need to specify the attribute name which will be used to display the attributes in the different plugin GUIs, the maximum amount of **attribute points** you can spend in that specific attribute, and the stat buffs the attribute gives. These buffs correspond to the stats given to the player for **every attribute point spent in that attribute**.\
+You can check out the list of available player stats [[here|Player-Stats]].
