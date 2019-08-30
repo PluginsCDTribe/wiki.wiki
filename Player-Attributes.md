@@ -4,11 +4,14 @@ Player attributes are a well known RPG feature which adds more complexity aka th
 Attributes are RPG statistics which players can level up to unlock new perks. Currently MMOCore only supports stat buffs but we plan on adding item use restrictions where players must have at least X of a specific attribute in order to use an item. Using attribute placeholders you can also setup conditions in things like MythicMobs skills.
 
 ## Overview of default attributes
-The default **Strength** MMOCore attribute is meant to be leveled up by warriors or tanky classes like paladins because it grants both extra **weapon damage** for extra damage burst and **maximum health** for extra tankiness.
+The default **Strength** MMOCore attribute is meant to be leveled up by warriors or tanky classes like paladins because it grants both extra **weapon damage** for extra damage burst and **maximum health** for extra tankiness.\
+![](https://i.imgur.com/kCuN5Ig.png)
 
-Warriors, rogues or marksmen may focus on leveling up their **dexterity** because it increases their movement speed (either to escape for lighter classes like rogues or marksmen, or to run in the fight for warriors), their **projectile damage** for marksmen and their **physical damage** (both physical skills and weapons).
+Warriors, rogues or marksmen may focus on leveling up their **dexterity** because it increases their movement speed (either to escape for lighter classes like rogues or marksmen, or to run in the fight for warriors), their **projectile damage** for marksmen and their **physical damage** (both physical skills and weapons).\
+![](https://i.imgur.com/rpSb5oQ.png)
 
-Last but not least, **intelligence** is mainly for mages because it increases **a lot** (compared to other attributes) damage dealt by magical skills. It also reduces skill cooldowns which can be used by any other class.
+Last but not least, **intelligence** is mainly for mages because it increases **a lot** (compared to other attributes) damage dealt by magical skills. It also reduces skill cooldowns which can be used by any other class.\
+![](https://i.imgur.com/LcIDEt8.png)
 
 Keep in mind you can fully edit these attributes using the _attributes.yml_ config file. Default attributes are really classic and you can add as many as you want to make attribute leveling more complex and interesting!
 
