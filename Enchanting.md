@@ -47,5 +47,5 @@ base-enchant-exp:
 ```
 
 ## Example
-A player enchants a diamond sword with _Efficiency IV_, _Unbreaking III_ and _Silk Touch_. Therefore the experience given to the player is: `total = sum of all (<enchant exp> * <enchant level>)`\
+A player enchants a diamond sword with _Efficiency IV_, _Unbreaking III_ and _Silk Touch_. Therefore the experience given to the player is: `total = sum of all (<enchant exp> * <enchant level>)` i.e
 `total = 4 * 40 + 3 * 10 + 1 * 50 = 160 + 30 + 50 = 240 Enchanting EXP`
