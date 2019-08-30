@@ -30,6 +30,6 @@ repair-exp:
 ```
 
 ## Note
-All items do not have the same amount of maximum durability however repairing a tool in the anvil **always repairs 25% of that maximum amount!** This is why the experience values look a bit weird. When repairing a diamond pickaxe using a diamond in the anvil, you are repairing about 390 durability points which is `390 / 100 * 1,923 = 7.6 EXP`.
+All items do not have the same amount of maximum durability however repairing a tool in the anvil **always repairs 25% of that maximum amount!** This is why the experience values look a bit weird. When repairing a diamond pickaxe using a diamond in the anvil, you are repairing 25% of these 1561 durability points which is about 390 durability points corresponding to `390 / 100 * 1,923 = 7.6 EXP`.
 
-When repairing a golden sword, you are only repairing 8 durability points which represents `8 / 100 * 62.5 = 5 EXP`.
+When repairing a golden sword, you are only repairing 25% of 32 durability points i.e 8 durability points which represents `8 / 100 * 62.5 = 5 EXP`. Repairing a diamond sword using the vanilla anvil gives more experience that repairing a golden sword.
