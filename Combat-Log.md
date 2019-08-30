@@ -5,4 +5,4 @@ In MMOCore, combat sometimes (based on class config) also dictates **when** and 
 
 Resource regeneration can be different from class to class. Some heavy classes like paladins or warriors have a health regeneration which scales **with maximum or missing health** which grants them much more survivability when temporarily quiting fights, so they can head back into it really quickly.
 
-Other weaker classes like rogues or marksmen which have higher burst damage potentials only regen their health when out of combat because they are weaker and it makes it more challenging to survive.
+Other weaker classes like rogues or marksmen which have a higher burst damage or DPS potential only regen their health when out of combat because they are weaker and it makes it more challenging to survive.
