@@ -31,7 +31,7 @@
 * [[Custom Professions]]
 * [[Fishing]]
 * [[Alchemy]]
-* [[Custom Smelting]]
+* [[Enchanting]]
 * [[Mining and Block Regen]]
 
 ## Configuration Files
