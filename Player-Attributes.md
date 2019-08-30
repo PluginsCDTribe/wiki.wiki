@@ -30,23 +30,23 @@ strength:
     # Buffs given every 1 attribute point spent
     # in this specific attribute.
     buff:
-        weapon_damage: 2%
+        weapon_damage: 2
         max_health: 1%
 
 dexterity:
     name: Dexterity
     max-points: 40
     buff:
-        physical_damage: 1.5%
-        projectile_damage: 1%
+        physical_damage: 1.5
+        projectile_damage: 1
         attack_speed: 0.5%
 
 intelligence:
     name: Intelligence
     max-points: 40
     buff:
-        magical_damage: 2%
-        cooldown_reduction: 1%
+        magical_damage: 2
+        cooldown_reduction: 1
 ```
 
 ## Breakdown
