@@ -8,7 +8,7 @@
 ## Features
 * [[Player Classes]]
 * [[Leveling]]
-* [[Player Attributes]]
+* [[Player Attributes]] **New**
 * [[Currency System]]
 * [[Player Skills]]
 * [[Mana Explained]]
