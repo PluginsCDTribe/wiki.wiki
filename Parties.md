@@ -7,8 +7,8 @@ To begin, you can type the /party command. If you are not already in a party, it
 After that, you will be brought into the main party GUI. Inside the GUI is where you will invite your friends, and see the information on the party. By default, parties give a slight regeneration and experience boost.\
 ![](https://i.imgur.com/7Vx1Ld2.png)
 
-## Party Buff
-The more players are in your party, the more party buffs you will get. Party buffs are completely configurable in the config.yml:
+## Party Buffs
+The more players are in your party, the more party buffs you will get. Party buffs are completely configurable in the config.yml. These buffs are displayed on a special cake item which pops up in the player stats GUI when you are in a party!
 ```
 party:
 
