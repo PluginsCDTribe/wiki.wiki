@@ -32,6 +32,7 @@
 * [[Fishing]]
 * [[Alchemy]]
 * [[Enchanting]]
+* [[Smithing]]
 * [[Mining and Block Regen]]
 
 ## Configuration Files
