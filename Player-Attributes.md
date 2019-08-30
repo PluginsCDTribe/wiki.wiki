@@ -4,7 +4,7 @@ Player attributes are a well known RPG feature which adds more complexity aka th
 Attributes are RPG statistics which players can level up to unlock new perks. Currently MMOCore only supports stat buffs but we plan on adding item use restrictions where players must have at least X of a specific attribute in order to use an item. Using attribute placeholders you can also setup conditions in things like MythicMobs skills.
 
 ## Attribute Menu
-Using the attribute menu (which you can access using /attributes), players can see what attributes they have, level up their attributes or **use a attribute reallocation point** to reset their point allocation in order to redistribute their attribute points.\
+Using the attribute menu (which you can access using /attributes), players can see what attributes they have, level up their attributes or **use an attribute reallocation point** to reset their point allocation in order to redistribute their attribute points.\
 ![](https://i.imgur.com/8p9ckkU.gif)
 
 ## Overview of default attributes
