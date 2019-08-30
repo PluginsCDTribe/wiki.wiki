@@ -1,7 +1,8 @@
 Enchanting is a specific type of profession in MMOCore. It allows players to get experience and level up their enchant profession by enchanting items at the vanilla enchantment tables. The experience gained when enchanting an items depends directly on the new enchants your item obtains, and on the levels of the new enchants.
 
 ## Enchanting Experience
-Some enchants are harder to obtain that others. Therefore they should give more experience. Every enchant has a set amount of EXP **per enchant level** that will be given to the player whenever he gets that enchant while enchanting an item.\
+Some enchants are harder to obtain that others. Therefore they should give more experience. Every enchant has a set amount of EXP **per enchant level** that will be given to the player whenever he gets that enchant while enchanting an item.
+
 In order to determine how much experience a player will earn when enchanting an item, simply sum up all the experience given by all new enchants on the item.
 
 ## enchanting.yml
