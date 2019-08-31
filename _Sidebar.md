@@ -4,6 +4,7 @@
 * [[Commands]]
 * [[Placeholders]]
 * [[Permissions]]
+* [[Installation Guide]]
 
 ## Features
 * [[Player Classes]]
