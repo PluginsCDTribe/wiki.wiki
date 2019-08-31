@@ -1,7 +1,6 @@
 Each class is divided into it's own class file within the folder for organization and easy modification. You may create as many classes as you want, and you may modify/remove the default classes without worry. Creating new classes is as simple as copying the format from the default folders and giving it your own creative ideas.
 
-# Default Classes
-
+## Default Classes
 * Arcane Mage (Subclass Example of Mage)
 * Human (Default Class for a new player)
 * Mage 
@@ -10,7 +9,7 @@ Each class is divided into it's own class file within the folder for organizatio
 * Rogue
 * Warrior
 
-# Configuration File Explanations
+## Configuration File Explanations
 
 * Human.yml
 ```
