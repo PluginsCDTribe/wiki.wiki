@@ -1,5 +1,5 @@
 
-## Installation Guide (subject to change)
+## Installing MMOCore v1.0.6
 MMOCore can be installed by drag & dropping the downloaded jar in your server plugin folder. When using MMOCore with other plugins, there might be specific instructions you need to follow to make MMOCore fully utilize its compatibility potential.
 
 ## When using MMOCore with MMOItems
