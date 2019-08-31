@@ -1,6 +1,6 @@
 Player stats depend on the current player class, items (e.g some items give max mana), attributes (e.g dexterity gives more projectile damage), party (buffs when playing with your friends)..
 
-=== Attribute-Based Stats
+=== Vanilla Stats (Attributes)
 | Stat name | Description |
 | attack_damage | The damage basic attacks deal. |
 | attack_speed | Minecraft vanilla attack speed attribute. |
@@ -10,7 +10,7 @@ Player stats depend on the current player class, items (e.g some items give max 
 | armor | Reduces damage taken, vanilla player attribute. |
 | armor_toughness | Vanilla armor toughness, reduces damage taken (see MC wiki). |
 
-=== Other important stats
+=== Important Stats (MMOCore)
 | health_regeneration | Health [[regeneration|Combat-Log]] (default: in pts/second). |
 | speed_malus_reduction | More info [[here|Armor-Weight]] |
 
