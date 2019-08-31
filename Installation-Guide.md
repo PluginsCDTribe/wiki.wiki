@@ -14,7 +14,7 @@ stamina-regen: '&7■ Stamina Regeneration: &f<plus>#'
 ```
 
 And then, these lines wherever you want in your item lore format language file:
-````
+```
 - '#required-intelligence#'
 - '#required-strength#'
 - '#required-dexterity#'
