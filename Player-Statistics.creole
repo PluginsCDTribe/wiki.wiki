@@ -18,7 +18,7 @@ Player stats depend on the current player class, items (e.g some items give max 
 | armor | Reduces damage taken, vanilla player attribute. |
 | armor_toughness | Vanilla armor toughness, reduces damage taken (see MC wiki). |
 | additional_experience | Extra experience the player earns.
-| cooldown_reduction | 
+| cooldown_reduction | Reduces cooldown of skill by a specific % |
 | magical_damage | Additional magical skill damage. |
 | physical_damage | Additional physical skill/weapon damage. |
 | projectile_damage | Additional projectile based weapon & skill damage. |
