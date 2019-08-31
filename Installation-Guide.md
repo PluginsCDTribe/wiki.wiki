@@ -11,6 +11,7 @@ required-dexterity: '&eRequires # Dexterity'
 
 max-stamina: '&7■ Max Stamina: &f<plus>#'
 stamina-regen: '&7■ Stamina Regeneration: &f<plus>#'
+mana-regen: '&7■ Mana Regeneration: &f<plus>#'
 ```
 
 And then, these lines wherever you want in your item lore format language file. Don't forget to use **/mi reload** afterwards.
@@ -19,6 +20,7 @@ And then, these lines wherever you want in your item lore format language file. 
 - '#required-strength#'
 - '#required-dexterity#'
 ...
+- '#mana-regen#'
 - '#max-stamina#'
 - '#stamina-regen#'
 ```
