@@ -13,7 +13,7 @@ max-stamina: '&7■ Max Stamina: &f<plus>#'
 stamina-regen: '&7■ Stamina Regeneration: &f<plus>#'
 ```
 
-And then, these lines wherever you want in your item lore format language file:
+And then, these lines wherever you want in your item lore format language file. Don't forget to use **/mi reload** afterwards.
 ```
 - '#required-intelligence#'
 - '#required-strength#'
