@@ -4,7 +4,7 @@ MMOCore can be installed by drag & dropping the downloaded jar in your server pl
 
 ## When using MMOCore with MMOItems
 MMOCore adds many new item stats to MMOItems (more info [[here|MMOItems-Compatibility]]). You need to add a few lines to your MMOItems language files in order to make MMOCore 100% hook onto MMOItems. Add the following lines to your stats.yml:
-````
+```
 required-intelligence: '&eRequires # Intelligence'
 required-strength: '&eRequires # Strength'
 required-dexterity: '&eRequires # Dexterity'
