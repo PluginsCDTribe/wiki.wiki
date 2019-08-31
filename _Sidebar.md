@@ -9,6 +9,7 @@
 * [[Player Classes]]
 * [[Leveling]]
 * [[Player Attributes]] **[New!]**
+* [[Player Statistics]]
 * [[Currency System]]
 * [[Player Skills]]
 * [[Mana Explained]]
