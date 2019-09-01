@@ -1,18 +1,27 @@
 All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders.
 
-| Placeholder | Output |
-| %mmocore_level% | Main RPG player level. |
+### Main Placeholders
 | %mmocore_combat% | true/false based on if the player is in combat. |
-| %mmocore_profession_<profession>% | Profession player level. |
 | %mmocore_health% | Nicely formatted health number, rounded to 2 decimal places |
 | %mmocore_max_health% | This will return the players max health, rounded to 2 decimal places. |
+| %mmocore_class_points% | Returns how many [[class points|Player-Classes]] you have. |
+
+### Level & Progression Placeholders
+| Placeholder | Output |
+| %mmocore_level% | Main RPG player level. |
+| %mmocore_level_percent% | Progression to next level in %. |
 | %mmocore_experience% | Returns player experience. |
 | %mmocore_next_level% | Returns player experience needed for next level. Works well beside %rpg_experience%. |
-| %mmocore_class_points% | Returns how many [[class points|Player-Classes]] you have. |
-| %mmocore_mana% | Returns how much mana you have, rounded. |
-| %mmocore_max_mana% | Returns your maximum mana cap, rounded. |
-| %mmocore_mana_bar% | Returns your mana in a bar instead of numbers. Good for visual representation. |
-| %mmocore_stellium% | Returns how much stellium you have. |
-| %mmocore_max_stellium% | Returns your maximum stellium cap, rounded. |
-| %mmocore_stellium_bar% | Returns your stellium in a bar instead of numbers, good for visual representation. |
+| %mmocore_profession_<profession>% | Profession player level. |
+| %mmocore_profession_percent_<profession>% | Current progression to next profession level in %. |
 | %mmocore_class% | Player class name, or name of default class. |
+
+## Resource Placeholders
+| %mmocore_<mana/stamina/stellium>% | How much resource you have, rounded to 1 digit. |
+| %mmocore_max_<mana/stamina/stellium>% | Resource cap, rounded. |
+| %mmocore_<mana/stamina/stellium>_bar% | Resource bar, good for visual representation. |
+
+### Quest Placeholders
+| %mmocore_quest% | Ongoing quest, or "None". |
+| %mmocore_quest_progress% | Progress of current quest, or "0" if no quest. |
+| %mmocore_quest_objective% | Current quest objective, or "None" if no quest. |
