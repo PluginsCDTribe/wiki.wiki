@@ -28,6 +28,6 @@ All placeholders automatically register upon plugin load, and require **Placehol
 | %mmocore_<mana/stamina/stellium>_bar% | Resource bar, good for visual representation. |
 
 === Quests & Objectives
-| %mmocore_quest% | Ongoing quest, or "None". |
+| %mmocore_quest% | Ongoing [[quest|Quests]], or "None". |
 | %mmocore_quest_progress% | Progress of current quest, or "0" if no quest. |
 | %mmocore_quest_objective% | Current quest objective, or "None" if no quest. |
