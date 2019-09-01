@@ -1,4 +1,4 @@
-All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders. Keep in mind you can access PAPI placeholders from MVdWPlaceholderAPI using the following placeholder: {{{{placeholderapi_mmocore_...}}}}.
+All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders. Keep in mind you can access PAPI placeholders from MVdWPlaceholderAPI using {{{{placeholderapi_mmocore_...}}}}.
 
 === Main Placeholders
 | **Placeholder** | **Output** |
