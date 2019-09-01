@@ -13,7 +13,6 @@ All placeholders automatically register upon plugin load, and require **Placehol
 | %mmocore_attribute_reallocation_points% | See above. |
 
 === Class & Professions
-| Placeholder | Output |
 | %mmocore_level% | Main RPG player level. |
 | %mmocore_level_percent% | Progression to next level in %. |
 | %mmocore_experience% | Returns player experience. |
