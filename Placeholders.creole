@@ -1,6 +1,7 @@
 All placeholders automatically register upon plugin load, and require **PlaceholderAPI **to work. You do not need to run any commands to initialize the placeholders.
 
 === Main Placeholders
+| **Placeholder** | **Output** |
 | %mmocore_combat% | true/false based on if the player is in combat. |
 | %mmocore_attribute_<attribute>% | Current value of a [[player attribute|Player-Attributes]]. |
 | %mmocore_health% | Nicely formatted health number, rounded to 2 decimal places |
