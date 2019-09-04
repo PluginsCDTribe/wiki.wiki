@@ -42,7 +42,7 @@ objectives:
         - 'message{format="&aGood job, now get some oak logs!"}'
         - 'sound{sound=ENTITY_EXPERIENCE_ORB_PICKUP}'
     2:
-        type: 'mine{type="OAK_LOG";amount=3}'
+        type: 'mineblock{type="OAK_LOG";amount=3}'
         lore: 'Get three oak logs!'
         triggers:
         - 'message{format="&aGood job, now give these logs to the blacksmith."}'
@@ -86,13 +86,13 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 | Objective | Description | Format |
 | clickon | Player has to click somewhere in the map. | {{{clickon{world=<world-name>;x=<x>;y=<y>;z=<z>;range=<radius>}}} |
 | mineblock | Player has to mine X blocks of the same type. | {{{mineblock{type=<MATERIAL>;amount=<amount>}}}} |
-| kill | Player must kill X vanilla mobs. | {{{kill{type=<ENTITY_TYPE>;amount=<AMOUNT>}}}} |
+| killmob | Player must kill X vanilla mobs. | {{{killmob{type=<ENTITY_TYPE>;amount=<AMOUNT>}}}} |
 | goto | Player has to go to some location. | {{{goto{world=<world-name>;x=<x>;y=<y>;z=<z>;range=<radius>}}}} |
 
 === Citizens Objectives
 | Objective | Description | Format |
 | getitem | Player has to give a Citizen NPC an item. | {{{getitem{type=<MATERIAL>;npc=<Citizen_ID>;amount=<AMOUNT>}}}} |
-| getmmoitem | Player has to give a Citizen NPC an item from MMOItems. | {{{getitem{type=<MI_TYPE>;id=<MI_ID>;npc=<Citizen-ID>;amount=<AMOUNT>}}}} |
+| getmmoitem | Player has to give a Citizen NPC an item from MMOItems. | {{{getmmoitem{type=<MI_TYPE>;id=<MI_ID>;npc=<Citizen-ID>;amount=<AMOUNT>}}}} |
 | talkto | Player must talk to an NPC. | {{{talkto{npc=<Citizen_ID>}}}} |
 {{{getitem{type=MATERIAL;id=DIAMOND;amount=3;npc=0}}}} in this example, you are bringing 3 MMOItems diamonds to the NPC with the ID 0.
 
