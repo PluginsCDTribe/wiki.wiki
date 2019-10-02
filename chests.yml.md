@@ -1,15 +1,15 @@
-# General
+# 概览
 
-chests.yml handles all of your RPG random loot chests!
+chests.yml 处理所有你的 RPG 随机掉落箱！
 
-This wiki page is unfinished as there are more loot options and plugin compatibilities that get added to the possible drop tables.
+本 wiki 页面仍未完成，因为还有更多的掉落选项和插件兼容正在不断地加入可能的掉落表。
 
-# Default Config
+# 默认配置
 
 ```
 'world 59 71 131':
 
-    # Create directly your drop table here.
+    # 直接创建你的掉落表
     drop-table:
         items:
         - 'vanilla{type=DIAMOND} 1 1-3'
@@ -21,29 +21,29 @@ This wiki page is unfinished as there are more loot options and plugin compatibi
         - 'gold{} .9 1-3'
         - 'note{min=1;max=10} .9 1-3'
     
-    # Ticks the chest takes to appear again.
+    # 箱子重新生成的时间间隔（tick）
     regen-time: 40
     
-    # The particle played every 4sec around the chest.
-    # Types available: helix|offset|galaxy
-    # Particle names here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+    # 箱子周围每 4s 显示的例子特效
+    # 可用种类 helix|offset|galaxy
+    # 粒子名称在此处 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
     effect:
         type: helix
         particle: FLAME
 ```
 
-The name of your chest, in this case "world 59 71 131", defines where the chest is placed. It uses WORLD,X,Y,Z format. You do not actually name your chests, and instead just put different coordinates down where you want a chest.
+箱子的名称，如此例中 "world 59 71 131"，定义了箱子放置的位置。它使用了 WORLD,X,Y,Z 格式。你并不需要命名你的箱子，只需要在这里写上你想要的箱子的坐标即可。
 
 * drop-table
 
-This option defines what could possibly be in your chest. It currently supports MMOItems, Vanilla items, MMOCore currency (gold and notes). The format is shown in the default chest.
+此选项定义了箱子里可能有什么。目前支持 MMOItems，原版物品，MMOCore 货币。格式在默认的配置中有。
 
-The 2 sets of numbers after the entry are drop chance and drop amount. In this example .9 (90%) is the chance for the chest to include it, and 1-3 is the randomized amount.
+每个掉落项之后的两个数字分别是掉落概率和数量。在本例中，有 .9（90%）的几率被箱子包含，有 1-3 的随机数量。
 
 * regen-time
 
-This is the time it takes for the chest to respawn with randomized loot, in ticks. When a chest is opened and cleared, it will be deleted. Or a chest can be punched to drop all the loot on the ground.
+箱子重新生成并包含随机掉落的事件，当箱子被打开和清空后，它将被删除。箱子被破坏后也会将其所有物品掉落到地上。
 
 * Effect
 
-In order to make loot chests stand out, you can put particle effects on them so players know they are special chests. You can also use these particle effects to determine chest tiers. Just give different chests and drop tables, different effects!
+为了让掉落箱比较显眼，你可以在箱子上弄一些粒子特效告诉玩家这些箱子比较特殊。你也可以使用这些粒子特效决定箱子的等级，直接给不同掉落物的箱子以不同的特效就行！
