@@ -22,7 +22,7 @@
     * [任务](Quests)
     * [Custom-Skill-Casting](Custom-Skill-Casting)
     * [经验加成](EXP-Boosters)
-    * [Combat-Log](Combat-Log)
+    * [战斗日志](Combat-Log)
     * [Friends](Friends)
     * [Parties](Parties)
 
