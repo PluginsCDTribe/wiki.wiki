@@ -1,5 +1,5 @@
-MMOCore has its own built in mana system. This hooks into MMOItems for "Mana Requirement", as well as "Max Mana" and "Mana Regeneration". You can change the mana values for all classes in the stats.yml config file.
+MMOCore 拥有自己的魔法体系。这基于 MMOItems 中的“法力需求”，以及“魔力上限”和“魔力回复”。你可以在 stats.yml 中修改所有职业的法力值
 
-Spells utilize mana (configurable), and so can MMOItems items.
+玩家可以通过消耗魔力或使用 MMOItems 物品释放技能(可配置)。
 
-You can display mana using [[placeholders|Placeholders]], but by default it comes up in the actionbar when using mana.
+你可以通过[占位符](Placeholders)来显示魔力值。默认情况下，当你使用魔力值时，它会显示在actionbar中。
