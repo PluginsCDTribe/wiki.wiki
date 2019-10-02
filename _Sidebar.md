@@ -13,7 +13,7 @@
     * [等级系统](Leveling)
     * [Player-Attributes](Player-Attributes) **[New!]**
     * [玩家属性值（数值）](Player-Statistics)
-    * [Currency-System](Currency-System)
+    * [货币系统](Currency-System)
     * [Player-Skills](Player-Skills)
     * [Mana-Explained](Mana-Explained)
     * [Armor-Weight](Armor-Weight)

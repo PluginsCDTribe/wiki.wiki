@@ -1,11 +1,15 @@
-MMOCore comes along with a RPG styled physical currency system which consists in two types of items: **bank notes** and **gold coins**. Gold coins are always worth 1 gold however bank notes can be worth anything. This currency system not only add some RPG atmosphere to your server because they can be used to trade, but they can also be added to mob drop tables e.g using MythicMobs to make dropping gold easier.
+MMOCore 附带一个 RPG 风格的物理货币系统，由两种物品组成：**银行纸币** 及 **金币**。金币总是价值 1 金，但是纸币可以价值任何数值。这个货币系统不仅仅给你的服务器增加了一些 RPG 氛围（因为货币可用于交易），并且这些货币可以加入生物的掉落表中（比如说 MythicMobs 掉落金币）使得怪物掉落金钱更为容易。
 
-## 存入 :id=deposit
-Players can deposit their physical bank notes and gold coins directly into their Vault account. This can be used for instance like a bank safe where you can free some inventory space and yet still be able to use your digital Vault cash with NPCs.\
-You can force open the deposit GUI using `/deposit <player>` or simply ask players to use `/deposit` if they have the `mmocore.currency` permission. Using extra plugins, you can also bind this command to specific blocks on right-click, for e.g enderchests, or even bind this command to NPCs using Citizens addons to make a Vault keeper NPC.
+## 存款 :id=deposit
+玩家可以将他们的物理的纸币和金币直接存入他们的银行账户，这可以用于节省一些背包空间，也可以和 NPC 使用数字金钱。
+
+你可以通过使用 `/deposit <player>` 打开存钱的界面，或者让玩家在拥有 `mmocore.currency` 权限的情况下直接用 `/deposit` 命令。配合其他插件，你可以将这个命令绑定到其他方块比如末影箱上，或者直接绑定到 Citizens NPC 的身上。
+
 ![](https://i.imgur.com/IDpIfft.gif)
 
-## 取出 :id=withdraw
-Withdrawing enables players to withdraw some Vault cash and get physical currencies for trading or in order to pay other players. You can start a withdraw request for a player using the `/withdraw <player>` command, or ask them to use `/withdraw` if they have the `mmocore.currency` permission.\
-When a withdraw request is started, players are asked to type in the chat the amount they would like to withdraw. When withdrawing $54, players will receive 4 gold coins worth $1 each, and a $50 bank note: `withdraw = <gold-coins> * 1 + <bank-notes> * 10`.
+## 取款 :id=withdraw
+取款功能可以让玩家取出一些银行账户的钱以换取物理货币，以便用于交易或者与其他玩家交换。你可以对玩家使用 `/withdraw <player>` 命令，或者如上让玩家用 `/withdraw` 命令。
+
+当一个取款请求发起时，玩家需要在聊天栏内输入想要取出的数量。当取出 $54 时，玩家将会获得 4 个金币，每个价值 $1，以及一个 $50 的纸币： `取款 = <金币> * 1 + <纸币> * 10`.
+
 ![](https://i.imgur.com/VNe2NPr.gif)
