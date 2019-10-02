@@ -12,7 +12,7 @@
     * [玩家种族](Player-Classes)
     * [等级系统](Leveling)
     * [Player-Attributes](Player-Attributes) **[New!]**
-    * [Player-Statistics](Player-Statistics)
+    * [玩家属性值（数值）](Player-Statistics)
     * [Currency-System](Currency-System)
     * [Player-Skills](Player-Skills)
     * [Mana-Explained](Mana-Explained)
