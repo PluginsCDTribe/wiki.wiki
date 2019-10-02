@@ -33,7 +33,7 @@
 
 - Professions
     * [Custom-Professions](Custom-Professions)
-    * [Fishing](Fishing)
+    * [Fishing](钓鱼)
     * [Alchemy](Alchemy)
     * [Enchanting](Enchanting)
     * [Smithing](Smithing)

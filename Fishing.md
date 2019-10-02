@@ -1,17 +1,17 @@
-MMOCore may be used to override default fishing drop tables.
+MMOCore 可以用于覆盖默认的钓鱼掉落表。
 
-## Fishing Experience
-Using the `fishitem` [[experience source|Custom-Professions]], you can make players earn a certain amount of EXP when fishing specific items, like fishes, enchanted books, saddles, etc. The rarer the item, the more experience players should earn.
-
----
-
-Currently, the `fishitem` experience source only supports item materials, which means a player will not get extra EXP from looting a mending enchanted book over a Power I enchanted book. The only way to bind specific experience amounts to amounts is to hook onto MMOItems items using the fishing drop tables which can be edited in the fishing.yml profession config file.
-
-**If you don't want to utilize professions in general**, just ignore the fishing experience sources and use the fishing drop tables without specifying any experience. **If you don't want to utilize the MMOCore fishing drop tables**, just use the fishing experience sources, and delete any default fishing drop tables.
+## 钓鱼的经验
+使用 `fishitem` [经验源](Custom-Professions)，你就可以让玩家在钓到特定的物品后获得一定量的经验，比如鱼，附魔书，马鞍等等。钓上的物品越稀有，玩家应获得的经验就越多。
 
 ---
 
-## Config example: /professions/fishing.yml
+目前来说， `fishitem` 经验源只支持物品材料，也就是说玩家在钓到修理附魔书和力量I附魔书不能获得不同的经验。对于不同物品绑定不同的经验量的唯一方法就是与 MMOItems 联动，并使用 fishing.yml 职业配置文件的掉落表。
+
+**如果你基本不想利用职业系统**，你就直接忽略掉钓鱼经验源，直接使用无经验的掉落表就可以了。**如果你不想使用 MMOCore 的钓鱼掉落表**，反之亦然。
+
+---
+
+## 配置样例 /professions/fishing.yml
 ```
 name: Fishing
 experience:
@@ -20,46 +20,45 @@ experience:
 
 exp-sources: {}
 
-# Fishing drop tables which override MC default.
-# When fishing, the plugin reads through all the drop tables
-# and picks THE first one which all conditions are met!!
-# You must put at first place the drop tables which
-# have the most conditions/which are the most important.
-# Number of tugs = number of times you need to click to fish.
+# 覆盖 Minecraft 默认的钓鱼掉落表。
+# 当钓鱼时，插件读取所有的掉落表，
+# 并选自第一个所有条件都满足的。
+# 你必须将条件最多的、最重要的掉落表放在第一个。
+# tugs 的数量等于需要对鱼点击的次数
 on-fish:
     overriding-drop-table:
         conditions:
         - 'region{name=swamp,second-region}'
         
-        # When drop table is read, one of these
-        # items will be selected randomly.
+        # 当掉落表被选中，其中的一个物品将会被随机选中
         items:
         
-        # Tugs needed: 4 to 5
-        # Fishing EXP earned: 1 to 6
+        # 点击数 4 到 5
+        # 钓鱼经验 1 到 6
         - 'mmoitem{type=CONSUMABLE;id=SUSHI_ROLL;tugs=30-40;experience=1-6}'
         
-        # Tugs needed: 10 to 20
-        # Fishing EXP earned: 20 to 30
+        # 点击数 10 到 20
+        # 钓鱼经验 20 到 30
         - 'mmoitem{type=GEM_STONE;id=SPITEFUL_OPAQUE_DIAMOND;tugs=10-15;experience=20-30}'
 
-    # Default drop table which always apply.
-    # When removing every drop table, the vanilla
-    # fishing mecanism is back.
+    # 默认的掉落表总是被使用。
+    # 所有掉落表被移除后，
+    # 将会使用原版的掉落机制。
     default:
         items:
         - 'vanilla{type=SALMON;tugs=4-5;experience=1-6}'
 ```
 
-_As you can see, the default fishing config setup does not utilize fishing experience sources although you can add as many as you want._ Fishing drop tables are defined by two options: conditions and items.
+_如你所见，默认的钓鱼配置并不利用钓鱼经验源，尽管你可以加入任意多的。_ 钓鱼掉落表由两个选项定义：条件和物品。
 
-When a player fishes, MMOCore goes through all the fishing drop tables and picks the first one which conditions are all met by the player. The only condition as of right now is the `region` condition which hooks onto WorldGuard. This condition lets you configure specific drop tables for each WorldGuard region. This lets you create specific regions where you can fish rarer items. You can use the [[waypoints]] system in parallel to create a unique fishing zone with rare drops!
+当玩家钓鱼时，MMOCore 遍历整个钓鱼掉落表，选择第一个满足所有条件的。目前来说唯一一个条件是 `region`（区域）条件，与 WorldGuard 联动。这个条件可以让你为每个 WorldGuard 区域配置不同的掉落表，也就是说某些区域能够钓起更稀有的物品。你可以一同使用[传送点](Waypoints)系统来创建一个独立的稀有钓鱼区域！
 
-If you create a drop table with no condition, make sure it's the last one otherwise it will always be chosen by MMOCore. Moreover creating a no-condition fishing drop table means that MMOCore fishing drop tables **always** override the default vanilla drop tables.
+如果你创建了一个无条件的掉落表，请确保那是最后一个，否则他将总是被 MMOCore 选中。同时，创建一个无条件的钓鱼掉落表意味着 MMOCore **总是**覆盖默认的原版掉落表。
 
-## Fishing drop table items
-Fishing drop table items follow the same format as [[drop tables]] items **however** you must specify two extra parameters which are `tugs` i.e the amount of tugs you need in order to successfully fish the item, and `experience` which is the fishing experience given when successfully fishing the item. The experience may be a range.
+## 钓鱼掉落表的物品
+钓鱼掉落表物品遵循与[掉落表](Drop-Tables)相同的格式，**但是**你必须指定两个额外的参数，也就是 `tugs` - 你在成功钓上这个物品前需要点击的次数，和 `experience`，将物品钓起后的经验。经验可以是一个范围。
 
 ### Tugs
-MMOCore improves the default fishing mecanism by adding **tugs**. When a player catches a fish, the fish tries to resist, therefore the player must spam-click his fishing rod until it gives up! The tugs dictate the amount of clicks needed to catch the fish.
-If a player stops clicking while the fish is resisting, the fish will eventually go away.
+MMOCore 通过增加 `tugs` 来提升原版的钓鱼机制。当玩家抓住一只鱼时，鱼奋力挣脱，玩家不愿让它奋力挣脱，于是就要不断的拽鱼直到鱼放弃抵抗。`tugs` 决定了你要点多少下才能抓住一只力气比较大的鱼。
+
+如果玩家在鱼挣脱的时候停止了点击，鱼最终就会跑掉。
