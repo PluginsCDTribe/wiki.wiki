@@ -1,15 +1,17 @@
-Quests are series of objectives the players must complete in order to earn some loot and experience. There are various types of objectives, like going to a specific location, talking to an NPC, killing X mobs, bringing items back to an NPC... Some of these objectives require extra plugins like [Citizens](https://www.spigotmc.org/resources/citizens.13811/) for NPC objectives or [MythicMobs](https://www.mythicmobs.net/index.php) for extra mob objectives.
+任务时玩家需要完成以得到奖励和经验的一系列目标。目标分为很多种，比如前往特定地点，与 NPC 交谈，击杀 X 个生物，将物品带回给 NPC... 有的这些目标需要其他的插件比如 [Citizens](https://www.spigotmc.org/resources/citizens.13811/) 对应 NPC 目标，[MythicMobs](https://www.mythicmobs.net/index.php) 对应更多的生物的目标。
 
-### Parent Quests
-Quests may require that the player has completed some other quest beforehand, therefore you can setup some sort of storyline. Quests have triggers which are actions, like messages or commands, performed when the player completes an objective. These may be used to explain specific things to the player, or to give them quest items or rewards.
+### 前置任务
+任务可能需要玩家先完成某些其他的任务，以此你可以设立某些故事线之类的东西。任务可以有关联到操作的触发器，当玩家完成某个目标后执行类似发出信息或者命令之类的操作。这些可以用于向玩家解释任务，或者给他们任务物品和奖励。
 
-### Progression
-Whenever a player starts a quest, he can keep track of the quest progression, both in the quest GUI and on the bossbar where he can see what his current quest objective is. The bossbar also tells him how close he is from finishing the quest.\
+### 进度
+当玩家开始一个任务，他可以查看任务的进度，通过任务界面和 Boss 血条他可以看到当前的任务目标是什么。Boss 血条也可以告诉玩家他还有多少才能完成任务。
+
 ![](https://i.imgur.com/SOPzchl.png)
 
-### Quest Menu
-Players can see available and unlocked quests in the quest menu, which they can access using `/quests`.\
+### 任务菜单
+玩家可以查看可用和解锁的任务，通过使用 `/quests` 命令打开对应的任务界面。
+
 ![](https://i.imgur.com/If0S5w6.gif)
 
-**More info on how to setup quests over [[here|Quest-Folder]].**
+**更多关于设置任务的信息[在此](Quest-Folder)**
 
