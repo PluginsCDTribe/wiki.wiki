@@ -1,8 +1,8 @@
-# General
+# 概览
 
-restrictions.yml is where you setup what tools can mine what type of blocks. This is useful when utilizing the MMOCore custom tools that level up to the next type every 20 levels.
+restrictions.yml 是你设置工具可以挖掘哪些类型的方块的地方。你可以利用这来实现类似每升级 20 级解锁下一种类型的方块。
 
-# Default Config
+# 默认配置
 
 ```
 # Mining a block in creative will NOT drop any
@@ -47,8 +47,8 @@ DIAMOND_PICKAXE:
     - REDSTONE_ORE
 ```
 
-By default, the config is setup only for mining and has all of the pickaxes include. You **CAN** add axes, shovels, etc to this list and give them their own restrictions.
+默认情况下，该配置只设置了挖矿，并且包含了所有类型的镐子。你**可以**添加斧头，铲子之类的东西到这个列表里，并给他们自己一些限制。
 
-The options are very simple as well. You start by choosing the tool, then the can-mine, and then you list all of what it can mine under it. 
+这些选项也十分的简单。你从选择工具开始，接着是可以挖掘的东西。
 
-The parent option is used when your tools are tiering up, and you want the stronger tools to automatically inherit all of the blocks from the tools under it. This is just a nice organizational feature.
+`parent` 项用于设置你的工具升级时，你想要更强力的工具可以自动继承更弱的工具。这是个很好的规划特性。
