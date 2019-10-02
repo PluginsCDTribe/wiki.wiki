@@ -1,61 +1,63 @@
 ![](https://i.imgur.com/Vyor7Op.png)
-[Home](https://github.com/Indyuce/mmocore/wiki)
-## Welcome
-* [[Commands]]
-* [[Placeholders]]
-* [[Permissions]]
-* [[Installation Guide]]
 
-## Features
-* [[Player Classes]]
-* [[Leveling]]
-* [[Player Attributes]] **[New!]**
-* [[Player Statistics]]
-* [[Currency System]]
-* [[Player Skills]]
-* [[Mana Explained]]
-* [[Armor Weight]]
-* [[Waypoints]]
-* [[Loot Chests]]
-* [[Quests]]
-* [[Custom Skill Casting]]
-* [[EXP Boosters]]
-* [[Combat Log]]
-* [[Friends]]
-* [[Parties]]
+* [主页](Home.md)
 
-## Smaller Features
-* [[Health Scaling]]
-* [[Lootsplosions]]
-* [[EXP Bar]]
+- 欢迎
+    * [命令](Commands.md)
+    * [Placeholders](Placeholders.md)
+    * [Permissions](Permissions.md)
+    * [Installation-Guide](Installation-Guide.md)
 
-## Professions
-* [[Custom Professions]]
-* [[Fishing]]
-* [[Alchemy]]
-* [[Enchanting]]
-* [[Smithing]]
-* [[Mining and Block Regen]]
+- Features
+    * [Player-Classes](Player-Classes.md)
+    * [Leveling](Leveling.md)
+    * [Player-Attributes](Player-Attributes.md) **[New!]**
+    * [Player-Statistics](Player-Statistics.md)
+    * [Currency-System](Currency-System.md)
+    * [Player-Skills](Player-Skills.md)
+    * [Mana-Explained](Mana-Explained.md)
+    * [Armor-Weight](Armor-Weight.md)
+    * [Waypoints](Waypoints.md)
+    * [Loot-Chests](Loot-Chests.md)
+    * [Quests](Quests.md)
+    * [Custom-Skill-Casting](Custom-Skill-Casting.md)
+    * [EXP-Boosters](EXP-Boosters.md)
+    * [Combat-Log](Combat-Log.md)
+    * [Friends](Friends.md)
+    * [Parties](Parties.md)
 
-## Configuration Files
-* [[Classes Folder]]
-* [[Recipes Folder]]
-* [[Skills Folder]]
-* [[Quests Folder|Quest-Folder]]
-* [[GUI Folder]]
-* [[Drop Tables]]
-### Config Files
-* [[config.yml]]
-* [[chests.yml]]
-* [[items.yml]]
-* [[levels.txt]]
-* [[messages.yml]]
-* [[restrictions.yml]]
-* [[stats.yml]]
-* [[waypoints.yml]]
+- Smaller-Features
+    * [Health-Scaling](Health-Scaling.md)
+    * [Lootsplosions](Lootsplosions.md)
+    * [EXP-Bar](EXP-Bar.md)
 
-## Compatibility & API
-* [[Supported Plugins|Supported-Plugins]]
-* [[MMOItems|MMOItems-Compatibility]]
-* [[MythicMobs|MythicMobs-Compatibility]]
-* [[Plugin API|Plugin-API]]
+- Professions
+    * [Custom-Professions](Custom-Professions.md)
+    * [Fishing](Fishing.md)
+    * [Alchemy](Alchemy.md)
+    * [Enchanting](Enchanting.md)
+    * [Smithing](Smithing.md)
+    * [Mining-and-Block-Regen](Mining-and-Block-Regen.md)
+
+- Configuration-Files
+    * [Classes-Folder](Classes-Folder.md)
+    * [Recipes-Folder](Recipes-Folder.md)
+    * [Skills-Folder](Skills-Folder.md)
+    * [Quests-Folder|Quest-Folder](Quests-Folder|Quest-Folder.md)
+    * [GUI-Folder](GUI-Folder.md)
+    * [Drop-Tables](Drop-Tables.md)
+- Config-Files
+    * [config.yml](config.yml.md)
+    * [chests.yml](chests.yml.md)
+    * [items.yml](items.yml.md)
+    * [levels.txt](levels.txt.md)
+    * [messages.yml](messages.yml.md)
+    * [restrictions.yml](restrictions.yml.md)
+    * [stats.yml](stats.yml.md)
+    * [waypoints.yml](waypoints.yml.md)
+
+- Compatibility & API
+    * [Supported-Plugins|Supported-Plugins](Supported-Plugins|Supported-Plugins.md)
+    * [MMOItems|MMOItems-Compatibility](MMOItems|MMOItems-Compatibility.md)
+    * [MythicMobs|MythicMobs-Compatibility](MythicMobs|MythicMobs-Compatibility.md)
+    * [Plugin-API|Plugin-API](Plugin-API|Plugin-API.md)

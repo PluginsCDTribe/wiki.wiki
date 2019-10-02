@@ -7,7 +7,7 @@ Our class system aims to provide a completely user determined class creation sys
 In order to bring up the class selection menu, you type /profess.
 ![Profess Menu](https://i.imgur.com/xoM064u.gif)
 
-## Class Points
+## Class Points :id=class-point
 In order to pick a class (or change classes) you will need a class point. You get these via admin command. With this versatile command, the server administrators can hand out class points however they choose.
 
 ![Class Points](https://i.imgur.com/23FPfq6.png)

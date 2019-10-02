@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/Vyor7Op.png)
-# Welcome to the MMOCore Wiki!
+# 欢迎来到 MMOCore Wiki！
 
-If you don't see what you need in the wiki, please join the discord and look for further support. We are always happy to help!
+如果你在这里没有找到你想要的东西，烦请加入我们的 Discord 服务器获得更多的协助。我们一直乐意帮助！
 
-> Navigate using the sidebar on the right, we are always trying to keep the wiki updated. Let us know if you see something wrong or a typo!
+> 使用右侧的侧边栏进行导航。我们会尽可能保持 Wiki 是最新的。如果有什么地方打错了或者笔误了，请务必让我们知道！
