@@ -4,7 +4,7 @@
 
 # player-stats.yml 默认配置
 
-```
+```yaml
 # GUI 显示名
 name: 你的角色
 

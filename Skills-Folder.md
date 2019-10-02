@@ -8,7 +8,7 @@
 
 ## 样例技能
 
-```
+```yaml
 name: 火焰风暴（多牛逼哦）
 lore:
 - 释放六个火焰弹射物到附近的敌人，优先为初始目标。
@@ -43,7 +43,7 @@ cooldown:
 MMOCore 目前没有那么多默认的玩家技能。**但是**有一个方法可以使用 MythicMobs 技能创建 MMOCore 的主动技能，使用 MythicMobs（付费或免费版）的技能创建系统。这使得 MMOCore 有了玩家技能无尽的可能性。
 
 创建一个 MythicMobs 技能的 MMOCore 技能，你首先需要创建一个 YAML 配置文件（名称对应 MMOCore 技能 ID）于 `/skills/mythic-mobs` 目录。这里是一个配置模板：
-```
+```yaml
 # MythicMobs 技能的内部名称
 mythicmobs-skill-id: IceBolt
 
@@ -77,7 +77,7 @@ slow:
 一旦你弄好了 MMOCore 的技能，你就可以前往 MythicMobs 的配置建立你的 MythicMobs 技能了，我们将使用一个官方 wiki 提供的技能样例名为 `Ice Bolt`，这会发射一个带有伤害和减速效果的冰弹射物。
 
 打个广告，[MythicMobs wiki](https://pluginscdtribe.github.io/wiki/mythicmobs/FAQ.html) 也是我翻的。
-```
+```yaml
 IceBolt:
   Skills:
   - projectile{onTick=IceBolt-Tick;onHit=IceBolt-Hit;v=8;i=1;hR=1;vR=1} @targetLocation

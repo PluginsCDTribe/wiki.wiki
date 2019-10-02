@@ -6,7 +6,7 @@ messages.yml 是插件的主语言文件，这里你可以更改几乎所有消�
 
 # 默认配置
 
-```
+```yaml
 # Level & Experience
 level-up:
 - ''

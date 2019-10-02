@@ -6,7 +6,7 @@
 计算玩家附魔物品时得到的经验，你只需要简单的把新的附魔的经验全部加起来。
 
 ## enchanting.yml
-```
+```yaml
 base-enchant-exp:
     fire_protection: 10
     sharpness: 10

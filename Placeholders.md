@@ -1,4 +1,4 @@
-占位符系统需要前置**PlaceholderAPI ** 才能正常运行，所有的占位符在插件加载时自动注册，而不需要手动输入命令初始化占位符。
+占位符系统需要前置**PlaceholderAPI** 才能正常运行，所有的占位符在插件加载时自动注册，而不需要手动输入命令初始化占位符。
 当然对于使用 MVdWPlaceholderAPI 的用户可以使用 `{placeholderapi_mmocore_...}` 来访问 PlaceholderAPI 的占位符。
 
 ## 所有占位符

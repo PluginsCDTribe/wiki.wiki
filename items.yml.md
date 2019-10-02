@@ -10,7 +10,7 @@ items.yml 是一个客制化的配置文件，用于各种 GUI 和消息中。
 
 # 默认配置（尽可能勤快的更新）
 
-```
+```yaml
 BACK_TO_PROFESS_SELECTION:
     item: RED_STAINED_GLASS_PANE
     name: '&aBack to Class Selection'

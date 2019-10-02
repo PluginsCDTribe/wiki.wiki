@@ -12,7 +12,7 @@ MMOCore 可以用于覆盖默认的钓鱼掉落表。
 ---
 
 ## 配置样例 /professions/fishing.yml
-```
+```yaml
 name: Fishing
 experience:
     base: 20

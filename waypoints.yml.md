@@ -12,7 +12,7 @@ waypoints.yml 是所有使用的传送点的配置文件。传送点是完全可
 
 ## 默认配置
 
-```
+```yaml
 
 # Waypoint ID, used as reference.
 # Make sure the waypoints have different IDs.

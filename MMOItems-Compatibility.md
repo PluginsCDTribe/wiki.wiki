@@ -26,7 +26,7 @@ MMOItems 提供了物品限制，包括等级和种族的限制，与 MMOCore �
 **条件格式** `profession <profession-name> <level-required>`
 
 **样例配方**，玩家需要达到 5 级的修理。
-```
+```yaml
     steel-sword:
         output:
             type: SWORD
@@ -42,7 +42,7 @@ MMOCore 也添加了新的合成触发器（当一个配方被使用的时候）
 **触发器格式** `exp <profession-name> <experience-amount>`
 
 **样例**，使用后获得 10 点修理等级的经验。
-```
+```yaml
     steel-sword:
         output:
             type: SWORD

@@ -1,5 +1,5 @@
 _Lootsplosion_ 是我们为一个从 Borderlands 系列借鉴的特效的昵称。不像击杀怪物后的无聊的地面掉落物，现在你的掉落物**喷发**了！
-```
+```yaml
 # offset 是 X Z 轴的偏移量
 # Height 是 Y 轴的速度
 # Lootsplosion 只在 MythicMobs 怪物中触发

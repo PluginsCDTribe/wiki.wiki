@@ -1,10 +1,10 @@
-# Overview
+# 概览
 
 stats.yml是设定玩家的默认基础属性值、升级带来的额外属性值、自定义附魔设置、附魔格式等各种选项的文件。当你平衡和调整玩家的属性值时，会经常使用这个文件。
 
-# Default Config
+# 默认配置
 
-```
+```yaml
 default:
     ATTACK_DAMAGE:
         base: 1
@@ -177,6 +177,7 @@ enchant-format:
 
 ```
 # 属性值列表
+
 这个文件或许第一眼看上去很吓人，但我保证实际上并不是这样，让我们来逐步解析这个文件。
 
 “default”部分包含所有的玩家默认属性值，它表示所有玩家以及没有设置属性值的种族的基本属性值。默认的配置提供了除自定义属性之外的所有属性值。
@@ -208,6 +209,7 @@ enchant-format:
 * HEALTH_REGENERATION（生命回复）
 
 MMOCore通过像MMOItems这样的插件重写了原版的生命回复机制，使其更好用且更可靠。你可以自行修改这个值(0.1等于10%)，随等级增长而增长。在你刚开始修改生命回复时，请将其设置为很小的数字，直到你弄清楚到底多大的值是合适的。
+
 * MAX_MANA（魔力上限）
 
 一个自定义的MMOCore属性值，为玩家添加魔力值属性。默认情况下最大魔力值是20，但是如果你不想让玩家拥有魔力值，你可以设置为0。你也将其设置为随等级的增长而增长。
@@ -223,6 +225,7 @@ MMOCore通过像MMOItems这样的插件重写了原版的生命回复机制，�
 * STELLIUM_REGENERATION（星能回复）
 
 一个自定义的MMOCore属性值，可以改变星能回复的速率。默认为0.01(比魔力慢很多)。这也可以修改。记住，星能是使用传送点的必须物!**如果你的服务器没有启用传送点，你就不需要使用星能**。
+
 # 其他属性
 
 * FISHING_STRENGTH（握竿力量）
@@ -237,11 +240,11 @@ MMOCore通过像MMOItems这样的插件重写了原版的生命回复机制，�
 
 另一个跟垂钓有关的属性值，有时候鱼的力气太大，以至于它会把你拉进水里！发生这种情况的默认概率为3%，随等级的增长主键下降，每级下降0.01。也有最小值和最大值。
 
-#工具附魔
+# 工具附魔
 
 你可以直接阅读配置文件中的注释，里面解释得已经很清楚了。
 
-```
+```yaml
 # How coefficients work: the higher the coefficient, the higher the chance is
 # for the enchant to be the one applied when a tool levels up.
 #
@@ -267,15 +270,15 @@ MMOCore通过像MMOItems这样的插件重写了原版的生命回复机制，�
 
 自定义附魔只适用于自定义MMOCore工具，在默认情况下，当工具升级到某个阈值时，会被赋予自定义附魔。
 
-*Fishing Strength附魔会增加握杆力量。
-*Critical Fishing chance附魔将提升立即捕捉到鱼的几率。
-*Critical Fishing Failure Chance附魔会减少你被拉入水中的几率。
-*Durability Use Rate会增加工具的耐久度。
-*Fortune附魔会增加挖矿时获得更多掉落物的几率（仅适用于MMOCore限定的方块以及自定义掉落表）。
-*Gathering Haste附魔类似于效率附魔。
-*Luck of the Field附魔类似于农作物版本的时运附魔。
+* Fishing Strength附魔会增加握杆力量。
+* Critical Fishing chance附魔将提升立即捕捉到鱼的几率。
+* Critical Fishing Failure Chance附魔会减少你被拉入水中的几率。
+* Durability Use Rate会增加工具的耐久度。
+* Fortune附魔会增加挖矿时获得更多掉落物的几率（仅适用于MMOCore限定的方块以及自定义掉落表）。
+* Gathering Haste附魔类似于效率附魔。
+* Luck of the Field附魔类似于农作物版本的时运附魔。
 
-#附魔格式
+# 附魔格式
 
 附魔格式类似于一个语言文件，用于说明附魔属性将如何在工具上显示。
 

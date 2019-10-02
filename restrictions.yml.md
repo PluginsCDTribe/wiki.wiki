@@ -4,7 +4,7 @@ restrictions.yml 是你设置工具可以挖掘哪些类型的方块的地方。
 
 # 默认配置
 
-```
+```yaml
 # Mining a block in creative will NOT drop any
 # custom drops/will not apply block regen, etc.
 #

@@ -8,7 +8,7 @@
 
 ## 血条压缩配置
 你可以很容易地在插件主配置文件中配置血条压缩的功能:
-```
+```yaml
 # Allows to scale health up/down to a specific amount
 # so extra max health does not fill up the screen.
 health-scale:
