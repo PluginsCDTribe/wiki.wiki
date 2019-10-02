@@ -10,7 +10,7 @@
 
 - 特性
     * [玩家种族](Player-Classes)
-    * [Leveling](Leveling)
+    * [等级系统](Leveling)
     * [Player-Attributes](Player-Attributes) **[New!]**
     * [Player-Statistics](Player-Statistics)
     * [Currency-System](Currency-System)

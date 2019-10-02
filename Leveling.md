@@ -1,16 +1,16 @@
-# Overview
+# 概览
 
-Leveling is an important aspect to the classes and RPG setup. There are several ways to obtain EXP, and there are also several things you are able to level. 
+对于 RPG 和种族这类东西来说，升级是个重要的方面。有许多方法获得经验，也有许多东西你可以用于升级。
 
-By default, nothing gives EXP. You are able to set it up so that anything can give you EXP. To begin, there is your "main" level which affects your class level, and then there is a level for each profession. As you level up your professions, you can configure how much main EXP you obtain per level. This is all configurable in every of the profession config e.g in mining.yml:
+默认情况下，没有任何东西会给出经验，但是通过你的设置任何东西都可以给出经验。首先，你的「主」等级影响你的种族等级，接着，每个职业都有一个等级。当你的职业升级时，你可以配置每一级获得多少经验。这些东西可以在每个职业配置文件中设置，比如在 mining.yml 中：
 ```
-# Experience given to the main level
-# when leveling up this profession
+# 当这个职业升级时
+# 加到主等级的经验
 experience:
     base: 20
     per-level: 3
 ```
 
-If you want to directly give main EXP to a player for finishing quests, doing tasks, or killing mobs, you can simply use the command or the experience [[trigger|Quest-Folder]]. If you want MythicMobs to drop EXP, you can add [[experience sources|Custom-Professions]] to classes.
+如果想要直接在玩家钓鱼、做任务或者击杀怪物的时候给玩家主经验，可以简单的使用命令或者使用经验的[触发器](Quest-Folder)。如果你想要 MythicMobs 掉落经验，你可以在自定义职业中添加[经验源](Custom-Professions)到某个种族。
 
-You can toggle whether or not the main EXP level should [[override the vanilla EXP bar|EXP-Bar]].
+你可以选择主经验等级是否应该覆盖 [Minecraft 的经验条](EXP-Bar)。
