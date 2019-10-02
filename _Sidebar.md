@@ -5,8 +5,8 @@
 - 欢迎
     * [命令](Commands)
     * [占位符](Placeholders)
-    * [Permissions](Permissions)
-    * [Installation-Guide](Installation-Guide)
+    * [权限](Permissions)
+    * [安装教程](Installation-Guide)
 
 - 特性
     * [玩家种族](Player-Classes)
