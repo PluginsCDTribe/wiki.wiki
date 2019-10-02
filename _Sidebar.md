@@ -44,8 +44,8 @@
     * [Recipes 目录](Recipes-Folder)
     * [Skills 目录](Skills-Folder)
     * [Quests-Folder|Quest-Folder](Quests-Folder|Quest-Folder)
-    * [GUI-Folder](GUI-Folder)
-    * [Drop-Tables](Drop-Tables)
+    * [GUI 目录](GUI-Folder)
+    * [掉落表](Drop-Tables)
 - Config-Files
     * [config.yml](config.yml)
     * [chests.yml](chests.yml)

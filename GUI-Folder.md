@@ -1,15 +1,14 @@
-# General
+# 概览
 
-This file lets you edit how different GUI's look.
+本文件编辑 GUI 界面的样式。
 
-# player-stats.yml Default Configuration
+# player-stats.yml 默认配置
 
 ```
-# GUI display name
-name: Your Character
+# GUI 显示名
+name: 你的角色
 
-# Number of slots in your inventory. Must be
-# between 9 and 54 and must be a multiple of 9.
+# 背包槽位数量，需要是 9 的倍数，在 9 - 54 之间
 slots: 54
 
 items:
