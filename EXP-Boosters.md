@@ -1,12 +1,15 @@
-Admins can use a [[command|Commands]] in order to create EXP boosters which apply for every online player in the server! Using the `/rpg booster create` command, you can specify how much extra % EXP players will earn, and even **which profession** the booster applies for.
+管理员可以使用一个[命令](Commands)创建经验加成，而经验加成可以应用到服务器中的每个在线玩家！使用 `/rpg booster create` 命令，你可以轻易的指定玩家加成的经验的百分比，甚至是针对某个特定的职业的加成。
 
-## Compatibility Options
-This type of EXP Boosters 100% EULA compliant. **The best way to utilize these boosters is to have plugins like MMOItems or MythicMobs create items which perform that booster admin command when right clicked, applying an EXP booster for every online player!**\
-The `/rpg booster create` command has an optional `player` parameter that you can use to specify the booster creator _(therefore, other online players can see who created the booster)_.
+## 兼容性选项
+这类似的经验加成保证了 100% 的 EULA 兼容。**利用这些经验加成的最好的方式就是使用 MMOItems 或者 MythicMobs 这类的插件，创建右键点击时执行经验加成命令的物品，然后将经验加成提供给每个在线的玩家！**
 
-When a booster is created, a message is broadcast in the entire server:\
+`/rpg booster create` 命令有一个可选的 `玩家` 参数，你可以用此指定经验加成的创建者 _（这样，其他在线玩家就可以得知是谁提供了经验加成）_。
+
+当经验加成创建时，将会在服务器中公告消息。
+
 ![](https://i.imgur.com/LAORxCH.png)
 
-## Active Boosters
-Active boosters are displayed in the player stats menu which you can access using `/player` as seen on the following screenshot. Players can see the time left before the booster expires, who created the bounty, and potentially the profession which the booster applies for.\
+## 激活的经验加成
+激活的经验加成显示在玩家的属性值目录中，可以通过 `/player` 命令看到如下图的信息。玩家可以查看经验加成剩余的有效时间，谁提供的加成，以及可能的加成的职业。
+
 ![](https://i.imgur.com/1DqLp7S.png)

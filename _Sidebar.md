@@ -21,7 +21,7 @@
     * [Loot-Chests(暂无)](Loot-Chests)
     * [任务](Quests)
     * [Custom-Skill-Casting](Custom-Skill-Casting)
-    * [EXP-Boosters](EXP-Boosters)
+    * [经验加成](EXP-Boosters)
     * [Combat-Log](Combat-Log)
     * [Friends](Friends)
     * [Parties](Parties)
