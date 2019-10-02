@@ -1,11 +1,11 @@
-## General
+## 概览
 
-levels.txt is where you define the amount of EXP needed to go from level to level within MMOCore! These amounts are used in **player**, **professsion**, and **tool** levels _except tools only earn 40% of the player EXP._ Many plugins offer complicated formulas or restrictive level amounts, but not anymore.
+levels.txt 是你定义 MMOCore 每一等级所需的经验的地方！这些数量被用于 **玩家**, **职业**, 和 **工具** 等级中 _除了工具只获得玩家经验的 40%_ 。许多插件提供了复杂的公式或者等级限制，但在这里不一样。
 
-## Default Config
+## 默认配置
 
-[Click here to see levels.txt](https://imgur.com/a/vAq9PW9)
+![](https://i.imgur.com/lXpOX20.gif)
 
-In this default example, you start at level 1, then you need 400 EXP for level 2, 600 EXP for level 3, and so on. You can create as many levels as you want this method.  If a player happens to go past the highest level setup in that file, the amount of EXP he needs in order to level up will always be the last value setup.
+在这个默认的样例中，你从等级1开始，接着需要 400 经验升级到等级 2，600 经验到 等级3，以此类推。你可以用这种方法设置任意多的等级。如果玩家的等级超过了最大等级，那么下一级等级所需经验则是最后一个等级的经验。
 
-Something to note, each time you level up, your EXP resets to 0/(required XP), the EXP does not build on itself.
+需要注意的是，每次你升级后，你的经验重设为 0/所需经验，经验并不在等级之间积累。
