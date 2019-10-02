@@ -1,23 +1,22 @@
-## General
+## 概览
 
-The skills folder houses all of the skills that come with the plugin. All of the skills are hardcoded into the plugin jar. If you do not want to use a skill, simply do not assign it to a class.
+技能目录承载了所有该插件的技能。所有技能都在插件 jar 文件中硬编码完成。如果你不需要某个技能，你只需要不将其分配给某个职业。
 
-Each skill has its own YML file where you can edit the lore and how it looks in the /skills menu. It is best to only edit the plain words, and not try and mess with the value placeholders.
+每个技能都有其自己的 YML 文件，在那里你可以编辑其 lore 和其在 `/skills` 目录中的显示样式。推荐最好只编辑普通的文本，并且不要尝试去乱搞那些值占位符。
 
-At this current time, there is no "create your own skill" system, **but we have decided the coolest thing to do is to allow MythicMobs skills to become MMOCore skills. This will effectively replace the need for SkillAPI, or any other skill creation plugins. You will be able to utilize the default skills that we have and continue to add, while creating hundreds of your own skills through MythicMobs syntax.**
+目前来说，还没有那种自创技能的系统，**但是我们认为最牛逼的就是可以让 MythicMobs 的技能也作为 MMOCore 的技能。这会有效的取代对 SkillAPI 的需求，或者其他技能创建插件。你可以利用现有的和即将加入的各种技能，也可以通过 MythicMobs 格式创建几百个你自己的技能。**
 
-## Example Skill
+## 样例技能
 
 ```
-name: Fire Storm
+name: 火焰风暴（多牛逼哦）
 lore:
-- Casts a flurry of 6 fire projectiles onto
-- nearby enemies, proritizing the initial
-- target. Each projectile deals &c{damage} &7damage
-- and ignite the target for &c{ignite} &7seconds.
+- 释放六个火焰弹射物到附近的敌人，优先为初始目标。
+- 每个弹射物造成 &c{damage} &7伤害&f，
+- 并将目标点燃 &c{ignite} &7秒。
 - ''
-- '&e{cooldown}s Cooldown'
-- '&9Costs {mana} Mana'
+- '&e{cooldown} 秒冷却'
+- '&9消耗 {mana} 魔力'
 damage:
   base: 5.0
   per-level: 3.0
@@ -34,20 +33,21 @@ cooldown:
   min: 1.0
 ```
 
-This is an example skill showing the name option, lore, and several attribute modifiers.
+这是一个样例技能，展示了名称选项，lore，和一些其他的属性。
 
-For each skill you can edit the display name, how it looks in the /skills, and then all of its modifiers. The base option is how much damage/value it will have by default, and then per-level is what it will change by each time you level up the skill using skill points. There is a max and minimum for these values as well, that way you can't have a -2sec cooldown.\
+对于每一个技能你都可以更改其显示名称，其在 `/skills` 菜单中的显示，和其他的一些属性。基础的设置就是技能造成的伤害，接着是每使用技能点数升级一次的加成。这些设置都有最大和最小值，比如你不能有 -2 秒的冷却时间。
+
 ![](https://i.imgur.com/PhIpbOr.png)
 
-## Binding MythicMobs skills to MMOCore skills
-MMOCore currently does not have that many default player skills. **However** there is an option to create active MMOCore skills using the MythicMobs (premium or free) skill creation system. This gives you endless possibilities for MMOCore player skills.
+## 绑定 MythicMobs 技能到 MMOCore 技能
+MMOCore 目前没有那么多默认的玩家技能。**但是**有一个方法可以使用 MythicMobs 技能创建 MMOCore 的主动技能，使用 MythicMobs（付费或免费版）的技能创建系统。这使得 MMOCore 有了玩家技能无尽的可能性。
 
-In order to create a MMOCore skill using a MM skill, you need to setup one YAML configuration file (the file name will correspond to the MMOCore skill ID) in the /skills/mythic-mobs folder. Here is the config template:
+创建一个 MythicMobs 技能的 MMOCore 技能，你首先需要创建一个 YAML 配置文件（名称对应 MMOCore 技能 ID）于 `/skills/mythic-mobs` 目录。这里是一个配置模板：
 ```
-# The internal name of the MM skill
+# MythicMobs 技能的内部名称
 mythicmobs-skill-id: IceBolt
 
-# Display options
+# 显示设置
 name: Ice Bolt
 lore:
 - 'Shoots a deadly ice bolt which'
@@ -57,7 +57,7 @@ lore:
 - '&e{cooldown}s Cooldown'
 material: ICE
 
-# Ability modifiers
+# 能力属性
 cooldown:
     base: 3.0
     per-level: -0.1
@@ -70,10 +70,13 @@ slow:
     base: 3
     per-level: 1
 ```
-As you can see, the skill display options and modifiers have the same format as with default MMOCore abilities. However, since you are registering a new skill which has no effect when cast, you need to link it to a MythicMobs skill, using the `mythicmobs-skill-id` config option. Make sure you enter the exact MM skill internal name. At this point, MMOCore should start detecting your skill (if you give it to any class).\
+如你所见，技能显示的选项和属性与普通 MMOCore 技能格式相同。但是，你需要添加一个 `mythicmobs-skill-id` 配置选项来将其链接到一个对应的 MythicMobs 技能。这时，MMOCore 应该开始检测你的技能（如果你将其分给了某个种族）。
+
 ![](https://i.imgur.com/eiQi7HA.png)
 
-Once you have the MMOCore skill setup, head to your MythicMobs config and create your MM skill. We'll be using a wiki skill example called `Ice Bolt` which fires a damaging and slowing ice projectile.
+一旦你弄好了 MMOCore 的技能，你就可以前往 MythicMobs 的配置建立你的 MythicMobs 技能了，我们将使用一个官方 wiki 提供的技能样例名为 `Ice Bolt`，这会发射一个带有伤害和减速效果的冰弹射物。
+
+打个广告，[MythicMobs wiki](https://pluginscdtribe.github.io/wiki/mythicmobs/FAQ.html) 也是我翻的。
 ```
 IceBolt:
   Skills:
@@ -86,9 +89,9 @@ IceBolt-Hit:
   - damage{a=10}
   - potion{type=SLOW;duration=100;lvl=2}
 ```
-Right now, the skill always deal the same amount of damage since there are the following lines: `damage{a=10}` and `potion{type=SLOW;duration=100;lvl=2}`. With MythicMobs **Premium**, you can enter math formulas for the damage and effect duration/amplifier. These formulas can retrieve MythicMobs placeholders which allow MM skills to deal a different amount of damage, based on what the placeholders output! Although math formulas are not available in the free MM version, you can use fully use the placeholder system.
+现在，这个技能总是造成相同量的伤害。原因是 `damage{a=10}` 和 `potion{type=SLOW;duration=100;lvl=2}`。当你使用 MythicMobs **Premium**，你可以输入数学公式用于伤害和药水效果时长和倍数。这些公式可以接受 MythicMobs 的占位符，这允许 MythicMobs 技能基于占位符的输出而造成不同量的伤害。尽管数学公式在免费版中不可用，但是你可以使用占位符系统。
 
-MMOCore adds a new MythicMob placeholder called `<mmocore.skill.(skill).(modifier)>%` which basically returns the value of the skill modifier. Therefore you can use this placeholder in the MM skills to apply the right amount of damage and effect duration:
+MMOCore 添加了一个新的 MythicMobs 占位符，名为 `<mmocore.skill.(技能).(属性)>%`，这可以直接返回技能的属性值。这样，你就可以在 MythicMobs 技能中使用 MMOCore 的技能属性，造成正确量的伤害和技能时长：
 * `damage{a="<mmocore.skill.IceBolt.damage>"}`
-* `potion{type=SLOW;duration="<mmocore.skill.IceBolt.slow> * 20";lvl=2}`.\
-Do not forget to multiply the duration by 20 since the MM input must be in ticks.
+* `potion{type=SLOW;duration="<mmocore.skill.IceBolt.slow> * 20";lvl=2}`.
+不要忘了乘以 20，因为 MythicMobs 的输入必须是游戏刻。
