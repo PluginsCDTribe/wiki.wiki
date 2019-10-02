@@ -1,14 +1,14 @@
-# General
+# 概览
 
-items.yml is a configuration/customization file for tons of GUIs and messages.
+items.yml 是一个客制化的配置文件，用于各种 GUI 和消息中。
 
-This wiki page may get outdated frequently as the lang file updates and more things are added, but it's not a complicated file. You simply edit how you want the things to look. 
+本 wiki 页面可能经常会过期，因为语言文件更新和其他的东西一直被加进来，但是这不是一个复杂的文件。你只是在编写你想要物品看起来像什么样子。
 
-Most of these items are from the /p, /profess, /waypoints, Bank, Anvil, /friend, /party, /skills menus. 
+大多数物品来自 /p, /profess, /waypoints, 银行, 铁砧, /friend, /party, /skills 菜单。 
 
-**Something important to note is that you will need to use the placeholders like they are in the default template. If you want to display the proper thing, check the default template to see the built in placeholders. All of them are used in the default items.yml.**
+**有些重要的东西需要提前说明，你需要使用默认样例中的占位符。如果你想要正确显示的话，看看默认模板的内置占位符。他们都在默认的 items.yml 中**
 
-# Default Configuration (Will update as much as possible)
+# 默认配置（尽可能勤快的更新）
 
 ```
 BACK_TO_PROFESS_SELECTION:
