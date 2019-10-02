@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/Vyor7Op.png)
 
-* [主页](Home)
+* [主页](README)
 
 - 欢迎
     * [命令](Commands)
