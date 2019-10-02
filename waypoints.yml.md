@@ -1,16 +1,16 @@
-## General
+## 概览
 
-waypoints.yml is the configuration and creation folder for all waypoints used. Waypoints are completely optional, and if you do not wish to use them on your server, simply do not set any up. There will be no conflicts.
+waypoints.yml 是所有使用的传送点的配置文件。传送点是完全可选的特性，如果你不想在你的服务器上使用这个特性，你可以直接不去设置任何传送点。不会有任何冲突。
 
-Waypoints will be detailed more heavily on the ingame features waypoints section of the wiki, but a simple rundown is that waypoints are configurable spots in your worlds that can link together as a player unlocks them to create a form of fast travel system.
+传送点在 wiki 中对应的页面有更详细的介绍，但是简单来说传送点是一些用于世界中传送的可配置的点，玩家可以解锁并连接他们用于快速旅行。
 
-For example, by default a player has no waypoints unlocked, but as the player explores the world and discovers waypoints A,B, and D, the player may fast travel between those waypoints. If the player has not discovered waypoint C, then the player will not see it or be able to fast travel to it. Traveling between waypoints costs stellium, as defined in waypoints.yml. When standing on/near a waypoint, you simply shift to open up the fast travel menu. 
+举个栗子，默认玩家没有解锁任何传送点，但是当玩家探索世界并发现传送点 A, B 和 D 后，玩家可以在这些点之间快速传送。如果玩家没有发现 C，玩家就不能看见或者传送到那里去。在传送点之间旅行消耗星能，其被定义在 waypoints.yml 中。当站在一个附近的传送点时，你可以简单的按一下 shift 键打开快速旅行菜单。
 
-A player may perform /waypoints from anywhere in the world to check what he has unlocked, but clicking on the waypoint will not teleport him, unless standing on a waypoint.
+玩家可以在世界的任何地方执行 /wayppints 命令来检查他解锁了哪些传送点，但是点击传送点并不会进行传送，除非他站在某一个上。
 
-There is a cool animation for unlocking and teleporting as well, with sound effects.
+解锁和传送时也有炫酷的动画，伴随音效。
 
-## Default Config
+## 默认配置
 
 ```
 
@@ -61,33 +61,33 @@ spawn2:
 
 ```
 
-## Config Explanation
-You may have as many waypoints as you wish, even more than 1 GUI page. The options are as follows:
+## 配置详解
+你可以创建任意多的传送点，甚至是多于一整页 GUI 的。所有选项如下：
 
 * **Name**
 
-This is the name is that displayed for the waypoint in the /waypoints menu. This is different then the internal ID which is only used for config purposes. They can be different.
+这是在 /waypoints 菜单中显示的名称。这不同于内部的 ID，那玩意儿只用于配置里。他们不一样。
 
 * **Location**
 
-This is where you define where the waypoint block is. Your options are WORLD, X, Y, Z, PITCH, YAW. Pitch and Yaw define where the player is looking. Always put a 0 at the end as shown in the default configs.
+这里你指定了传送点的位置。你的配置的格式为 WORLD, X, Y, Z, PITCH, YAW。pitch 和 yaw 是玩家观察的方向。如配置中所示，最后放一个 0。
 
 * **Radius**
 
-This defines how close a player has to be to the source waypoint block to shift and unlock it. Radius is in blocks, and 5 blocks means that if a player shifts anywhere within 5 blocks of the waypoint, they will unlock it. It is best to match the radius to the build/monument that you put your waypoint in.
+这定义了玩家需要距离传送点多近才能解锁和按 shift 进行传送。半径以方块为单位，5 方块意味着如果玩家在 5 方块的距离以内按下 shift，他就能解锁这个传送点。最好将半径与建筑的大小匹配。
 
 * **Stellium**
 
-This defines how much stellium it costs to travel to a specific waypoint. More high level waypoints may cost more stellium as defined here.
+这定义了进行传送时消耗多少星能。如这里定义的，更高级的传送点需要消耗更多的性能。
 
 * **Sneak**
 
-Whether or not you must sneak to unlock the waypoint.
+指定是否需要蹲下解锁这个传送点。
 
 * **Default**
 
-Whether or not this waypoint is unlocked by default.
+这个传送点默认情况下是否解锁。
 
 * **Dynamic**
 
-Dynamic waypoints can be used anywhere on the map when opening the waypoints menu. This means that any player can teleport at a dynamic waypoint even though he is not standing on any waypoint.
+动态的传送点可以在任何地点打开菜单使用。这意味着玩家可以使用动态传送点进行传送，哪怕他没有实际站在某个传送点附近。
