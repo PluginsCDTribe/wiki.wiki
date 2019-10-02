@@ -59,5 +59,5 @@
 - Compatibility & API
     * [支持的插件](Supported-Plugins)
     * [MMOItems 兼容](MMOItems-Compatibility)
-    * [MythicMobs|MythicMobs-Compatibility](MythicMobs|MythicMobs-Compatibility)
+    * [MythicMobs 兼容](MythicMobs-Compatibility)
     * [Plugin-API|Plugin-API](Plugin-API|Plugin-API)
