@@ -1,16 +1,16 @@
-_Lootsplosion_ is a nickname for an effect we mimicked from other games such as the Borderlands series. Instead of killing mobs, and getting very boring drops that go on the ground, now your drops can LOOTSPLODE!
+_Lootsplosion_ 是我们为一个从 Borderlands 系列借鉴的特效的昵称。不像击杀怪物后的无聊的地面掉落物，现在你的掉落物**喷发**了！
 ```
-# Offset is the distance traveled on X and Y coordinates
-# Height is the Y velocity coordinate. Lootsplosions
-# only trigger with MythicMobs monsters.
+# offset 是 X Z 轴的偏移量
+# Height 是 Y 轴的速度
+# Lootsplosion 只在 MythicMobs 怪物中触发
 lootsplosion:
     enabled: true
     offset: .4
     height: .5
 ```
-Configurable in your config.yml, you can change the X and Y variance at which items will fly out of mobs. Now you can kill bosses and have tons of glowing items go flying for your players to loot!
+你可以在 config.yml 中更改物品飞行 X Y 轴的偏移量，现在你可以击杀 boss 后看到大量发着光的物品四散飞出给你的玩家！
 
-Lootsplosions is fully compatible with MMOItems tiers. When **tiered** items are dropped using MythicMobs drop tables, the dropped items will leave behind them a trail of particles which color depend on their tier! Add to that MMOItems' hint and glowing system and you will have beautiful drops!
+Lootsplosion 完全兼容于 MMOItems 的等级（Tier）系统。当有等级的物品使用 MythicMobs 的掉落表掉落时，掉落的物品将会发出取决于他们的等级的例子效果！添加 MMOItems 的这些功能，你就能获得美丽的掉落物特效！
 
 ---
 

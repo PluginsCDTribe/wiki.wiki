@@ -28,7 +28,7 @@
 
 - Smaller-Features
     * [Health-Scaling](Health-Scaling)
-    * [Lootsplosions](Lootsplosions)
+    * [Lootsplosion（喷发掉落）](Lootsplosions)
     * [EXP-Bar](EXP-Bar)
 
 - Professions
