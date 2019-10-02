@@ -41,7 +41,7 @@
 
 - Configuration-Files
     * [Classes-Folder](Classes-Folder)
-    * [Recipes-Folder](Recipes-Folder)
+    * [Recipes 目录](Recipes-Folder)
     * [Skills-Folder](Skills-Folder)
     * [Quests-Folder|Quest-Folder](Quests-Folder|Quest-Folder)
     * [GUI-Folder](GUI-Folder)
