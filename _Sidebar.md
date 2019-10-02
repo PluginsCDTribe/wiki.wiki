@@ -17,7 +17,7 @@
     * [玩家技能](Player-Skills)
     * [Mana-Explained](Mana-Explained)
     * [Armor-Weight](Armor-Weight)
-    * [Waypoints](Waypoints)
+    * [传送点](Waypoints)
     * [Loot-Chests](Loot-Chests)
     * [Quests](Quests)
     * [Custom-Skill-Casting](Custom-Skill-Casting)
