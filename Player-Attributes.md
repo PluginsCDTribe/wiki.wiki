@@ -1,4 +1,4 @@
-Player attributes are a well known RPG feature which adds more complexity aka theory crafting to class leveling. By default, MMOCore features three player attributes which are **Strength**, **Dexterity** and **Intelligence** but you can add, edit and remove as many attributes as you'd like.
+玩家属性是一个很著名的的RPG特性，它为职业升级增加了更多的复杂性。默认情况下，MMOCore有三个玩家属性，分别是**力量**、**敏捷**和**智力**，你也可以添加、编辑和删除属性。
 
 ## Attributes
 Attributes are RPG statistics which players can level up to unlock new perks. Currently MMOCore only supports stat buffs but we plan on adding item use restrictions where players must have at least X of a specific attribute in order to use an item. Using attribute placeholders you can also setup conditions in things like MythicMobs skills.
