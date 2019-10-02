@@ -8,8 +8,8 @@
     * [Permissions](Permissions)
     * [Installation-Guide](Installation-Guide)
 
-- Features
-    * [Player-Classes](Player-Classes)
+- 特性
+    * [玩家种族](Player-Classes)
     * [Leveling](Leveling)
     * [Player-Attributes](Player-Attributes) **[New!]**
     * [Player-Statistics](Player-Statistics)

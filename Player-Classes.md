@@ -1,34 +1,36 @@
-## Overview
+## 概览
 
-Due to popular demand, one of MMOCores trademark features is its customizable class system! Setting up classes and giving them statistics is detailed in the [[Classes Folder]] section of the wiki.
+由于通常的需求，一个 MMOCore 的标志性特点就是其客制化的种族系统！设立一个种族并给予其统计数据的方法在[种族文件夹](Classes-Folder)中有详细介绍。
 
-Our class system aims to provide a completely user determined class creation system that looks good and works good. We have picked up where other plugins have been abandoned!
+我们的种族系统意在提供一个完整的由用户意愿的种族创建系统，并且不是金玉其外败絮其内的。我们将那些其他插件放弃的东西重新捡了起来。
 
-In order to bring up the class selection menu, you type /profess.
+你可以输入 `/profess` 来打开种族选择界面
+
 ![Profess Menu](https://i.imgur.com/xoM064u.gif)
 
-## Class Points :id=class-point
-In order to pick a class (or change classes) you will need a class point. You get these via admin command. With this versatile command, the server administrators can hand out class points however they choose.
+## 种族点数 :id=class-point
+你需要种族点数来选择一个种族（或者更改它），这可以通过管理员命令获得。通过这个有用的命令，服务器管理员可以按照他们的意愿来分发种族点数。
 
 ![Class Points](https://i.imgur.com/23FPfq6.png)
 
-Classes are cool in order to tie in with MMOItems or other plugins in order to do class restrictions and class bonuses! MMOItems has class and level restrictions built into all of its items, and its crafting stations! Your creativity is the limit.
+由于和 MMOItems 的联动、或者其他插件的种族限制和加成，这个功能真的牛逼极了。MMOItems 有内置的、为所有物品应用的种族和等级限制，同时也包括了合成方面的东西。没有做不到，只有想不到。
 
-The default class is human, and that is what players are initially. They will not be able to gain experience or level up in this class. 
+默认的种族是人类，这是玩家初始拥有的种族。在这个种族内，玩家不能获取经验或者升级。
 
-**More info on how to setup the classes folder [[here|Classes-Folder]].**
+**设立一个种族并给予其统计数据的方法在[种族文件夹](Classes-Folder)中有详细介绍。**
 
-## Event Triggers
-Event triggers can be used to perform specific actions when specific events take place. For instance, they can be used to create leveling rewards when a player levels up, or to give Rage to the Warrior when he deals melee damage. Here is the default event triggers config from the Warrior class.
+## 事件触发
+事件触发可以当特定事件发生时用于执行特定的操作。举个例子，他们可以用于当玩家升级时的升级奖励，或者当玩家暴打别人的时候给（假定的）武士职业以（假定的）怒气值。以下是默认的武士（Warrior）种族拥有的默认事件触发器。
+
 ![](https://i.imgur.com/k6DyiWO.png)
 
-The two first event triggers gives 2 to 3 mana (or rage in the case of the Warrior) to any player whose class is Warrior, whenever he deals **both** physical and melee damage. The third event trigger gives 1 skill point to the warrior whenever he levels up his main class (utilizing the skill point /mmocore admin command).
+前两个事件触发器，在玩家造成物理和近战（这是两种东西）攻击伤害后，给所有武士种族的玩家 2 到 3 点魔力（或者武士的怒气）。第三个事件触发器，当玩家的主种族升级时，给予他一点技能点数（利用了 /mmocore 管理员命令）。
 
-Available triggers can be visualized [[here|Quest-Folder]], scroll all the way down.
+可用的事件触发器可以在[这里](Quest-Folder#triggers)查看，滚到最下面。
 
-### Available Events
+### 可用事件
 - `level-up`
-- `level-up-<profession-id>` e.g `level-up-mining`
+- `level-up-<职业ID>` 比如 `level-up-mining`
 - `melee-damage`
 - `physical-damage`
 - `magic-damage`

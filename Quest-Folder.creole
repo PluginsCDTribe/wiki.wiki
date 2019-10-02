@@ -100,7 +100,7 @@ Next, the quest file lets you put in the **objectives**. A quest is a series of 
 | Objective | Description | Format |
 | killmythicmob | Player has to kill X mythic mobs. | {{{killmythicmob{name=<mythicMobsInternalName>;amount=<AMOUNT>}}}} |
 
-== Available Trigger Types
+== Available Trigger Types :id=triggers
 | Trigger | Description | Format/Example |
 | message | Sends a message to the player. | {{{message{format="&aYour message here... "}}}} |
 | command | Makes the console perform a command. | {{{command{format="tellraw @a {"text":"Hello!"}"}}}} |
