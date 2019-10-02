@@ -1,10 +1,10 @@
-# General
+# 概览
 
-messages.yml is the main language file for this plugin. This is where you may change nearly all messages. 
+messages.yml 是插件的主语言文件，这里你可以更改几乎所有消息。
 
-Make sure to leave the value in there as it is, if you want to see the value displayed properly.
+确保如原来一样填写了每个值，如果你想正确显示什么东西的话。
 
-# Default Config
+# 默认配置
 
 ```
 # Level & Experience
