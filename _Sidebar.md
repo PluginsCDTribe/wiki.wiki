@@ -37,7 +37,7 @@
     * [Alchemy](Alchemy)
     * [附魔](Enchanting)
     * [修理](Smithing)
-    * [Mining-and-Block-Regen](Mining-and-Block-Regen)
+    * [挖矿及矿物再生](Mining-and-Block-Regen)
 
 - Configuration-Files
     * [Classes-Folder](Classes-Folder)

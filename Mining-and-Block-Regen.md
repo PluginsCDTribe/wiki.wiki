@@ -1,13 +1,14 @@
-**Block regen** lets you configure specific blocks which regenerate whenever mined. This is a really useful RPG tool since you will no longer have to worry about the _limited_ resources of a survival open world. If you don't use the [[block restrictions|restrictions.yml]] for a certain world (config.yml), then these **regen settings won't be used in that world.** This setting is good for people with survival worlds who don't want to use the custom block restrictions.
+**方块再生** 可让你指定方块被挖掘后重新生成一个。这是一个非常实用的 RPG 工具，你不必再担心开放生存世界中 _有限_ 的资源量。如果你不使用对某个特定的（config.yml）世界的[方块限制](restrictions.yml)，那么这些再生设置**不会在那个世界中生效**。该设置对那些不想启用自定义方块限制的世界的玩家来说十分有效。
 
-MMOCore also lets you completely override vanilla block drop tables and add complex drop tables with custom items and MMOItems support. You can also entirely disable vanilla drops for every block.
+MMOCore 也可以让你完全覆盖原版的方块掉落表，加入更加复杂的掉落表，使用自定义物品和 MMOItems 支持。你可以为每个方块完全关闭原版掉落表。
 
-You can setup regenerating blocks and block drop tables in **ANY** profession config file, however we will be having a look at the Mining profession block drop tables (ores, stone).
+你可以在任意的职业配置文件中设置方块再生和方块掉落表，尽管我们接下来将会看一看 Mining 职业的方块掉落表（矿石，石头）。
+
 ![](https://i.imgur.com/xiL4NX0.gif)
 
-## Config example: /professions/mining.yml
+## 配置样例： /professions/mining.yml
 
-```
+```yaml
 on-mine:
     EMERALD_ORE:
         drop-table:
@@ -22,47 +23,45 @@ on-mine:
 
     DIAMOND_ORE:
 
-        # Refer to drop-tables.yml
-        # The drop table used by the block.
+        # 参考 drop-tables.yml
+        # 方块使用的掉落表
         drop-table:
             items:
             - 'vanilla{type=DIAMOND} 1 1-3'
            # - 'mmoitem{type=material;id=RARE_DIAMOND} .1 1-3'
            # - 'droptable{id=other-drop-table} .1'
         
-        # Triggers when destroying the block, can
-        # be used to give exp to a player!
+        # 破坏方块的触发器，可以用于给玩家增加经验！
         triggers:
         - 'exp{profession=mining;amount=20}'
         
-        # Set to false if you want to disable vanila drops.
+        # 如果你想禁用原版掉落，设置为 false
         vanilla-drops: false
         
         regen:
         
-            # Ticks the block takes to appear again
+            # 方块再生的时长（tick）
             time: 2000
             
-            # The temporary block which shows
-            # during the block regen time.
+            # 方块再生时显示的临时方块
             #
-            # !! Warning !!
-            # When using the temp-block option, make sure you choose
-            # one temp block and don't use it anywhere else in the
-            # configuration so that block regens do not affect each other
+            # !! 警告 !!
+            # 当使用临时方块选项的时候，
+            # 请确保使用一个没有在其他配置文件中使用的方块种类，
+            # 以避免影响其他的方块再生
             temp-block: STONE
 ```
 
 * **DIAMOND_ORE**\
-This determines what block is affected when broken.
+这决定了被影响的被挖掘的方块
 
 * **drop-table**\
-This determines what drop table to call when the defined block is broken. It can either be a totally new drop table, or the ID of another drop table, which you set up previously, using the **/drop-tables** folder.
+这决定了对应方块破坏后掉落的物品。可以是一个全新的掉落表，或者是其他掉落表的 ID，也就是你提前在 `/drop-tables` 目录下设置的掉落表。
 
 * **regen-time**\
-This is the time in ticks before the block reverts back to its defined block, in this case it is diamond ore.
+这是方块重新变回原来的方块的时长，在这里是钻石矿。
 
 * **temp-block**\
-This is the block that is placed while the main block is regenerating.
+这是原来的方块正在再生时显示的临时方块。
 
-So in this example, when a diamond ore is broken, it will call upon the specified drop table, and it will turn into **stone**. It will revert back to diamond ore and become mineable again after **2000 ticks** i.e 1 minute and 40 seconds.
+所以在如上的样例中，当一个钻石矿被挖掘时，将会选用对应的掉落表，钻石矿将会变成石头。然后这个石头将在 **2000 刻**（1分钟40秒）后重新变为钻石矿以供挖掘。
