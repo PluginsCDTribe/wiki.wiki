@@ -14,7 +14,7 @@
     * [Player-Attributes](Player-Attributes) **[New!]**
     * [玩家属性值（数值）](Player-Statistics)
     * [货币系统](Currency-System)
-    * [Player-Skills](Player-Skills)
+    * [玩家技能](Player-Skills)
     * [Mana-Explained](Mana-Explained)
     * [Armor-Weight](Armor-Weight)
     * [Waypoints](Waypoints)

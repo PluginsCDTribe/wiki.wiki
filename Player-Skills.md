@@ -1,38 +1,42 @@
-## General
-Skills are amazing and unique abilities that players can use to defeat their enemies or buff their party mates fighting and surviving. Skills are either **passive** i.e always active, in which case they don't need to be bound to take effect, or **active**. Active skills must be bound and cast in order to be used.
+## 概览
+技能是玩家用于打败敌人的、、或者增益队伍同伴的攻击和生命的、奇妙又独特得我能力。技能可以是**被动**的，也就是永久激活的状态，也就是说它们不需要手动触发才生效，也可以是**主动**的。主动及鞥呢必须绑定和释放而生效。
 
-## Upgrading a skill :id=upgrade
-Upgrading a skill **increases its power**. Players can choose the skill they would like to upgrade based on their play style and skill path they decided to follow. Upgrading a skill takes **one skill point** which are earned when leveling up. You can upgrade your skills in the skill GUI ({{{/skills}}}).
-{{https://i.imgur.com/RMa1UTF.gif}}
-Select the skill you'd like to upgrade by scrolling through your class' skills at the top of the GUI, and click on the upgrade item. On the bottom of the GUI, you can see how powerful the spell would be with a higher level.
+## 升级一个技能 :id=upgrade
+升级一个技能以**增强其能力**。玩家根据他的玩法风格和技能路线来选择他想要升级的技能。升级技能消耗**一技能点数**，而技能点数在升级时获得。你可以使用 `/skills` 打开技能界面来升级技能。
 
-## Binding active skills
-You have 6 skill slots which you can use to bind **active** skills to certain keybinds, therefore you can't have more than 6 active skills bound at a time. You may bind skills using the skill GUI, available using {{{/skills}}}. Once your skills are upgraded (see above), you can click the {{{Switch to Binding}}} item, in order to display your current available skill slots. You may also see your current bound active skills.
-You can bind the selected skill to a specific slot by clicking the corresponding item. As soon as you click it, it will update and display the newest skill. If slot X is unused, skills bound onto other skill slots will automatically refill empty slots so **lower keybinds are always used**.
-{{https://i.imgur.com/hZgSZ0O.gif}}
+![](https://i.imgur.com/RMa1UTF.gif)
 
-**Once your skills are upgraded and bound, you may [[cast|Custom-Skill-Casting]] them.**
+在界面的种族技能中选择你想要升级的那个技能，然后点击升级按钮。在那个按钮上，你可以了解到更高等级的技能的威力如何。
 
-## List
-| Skill | Description | Potential Class |
+## 绑定主动技能
+你一共有六个技能槽位可用于绑定主动技能到特定的按键，也就是说你不能同时绑定超过六个主动技能。你可以使用技能界面（`/skills`）来绑定技能。一旦你的技能被升级（见上），你可以点击 `切换绑定` 的按钮，显示你的可用技能槽位。你也可以看看当前绑定了哪些主动技能。
+
+你可以用过点击对应的槽位物品按钮来绑定对应选定的技能。在点击后，这个按钮就会更新并显示最新绑定的技能。如果 X 槽位没有使用，绑定到其他键位的技能将会自动填充空槽位，也就是说**低一级的键位总是被使用**。
+
+![](https://i.imgur.com/hZgSZ0O.gif)
+
+**一旦你的技能升级了且绑定了，你就可以[释放](Custom-Skill-Casting)它。**
+
+## 列表
+| 技能 | 描述 | 可用种族 |
 | --- | --- | --- |
-| Ambers | Ambers drop when dealing magic damage. Grants X% max mana back when picked up. | Mage |
-| Combo Attack | Repeatedly slashes the target for X total damage. | Rogue, Warrior |
-| Control | Slows the target. When left clicking, knocks him back in target direction. | Mage |
-| Deep Wound | Punctures target, damaged is increased based on target's missing health | Warrior, Tank/Paladin |
-| Empowered Attack | Charges your weapon with lightning. Your next attack deals extra damage and spreads onto nearby enemies | Warrior, Mage |
-| Evade | You become immune to damage till you attack again/end of duration | Rogue, Mage |
-| Fire Storm | Fire projectiles cast on the target, dealing damage. | Mage |
-| Fireball | Damaging & igniting fireball. | Mage |
-| Furtive Strike | Deals damage, greatly increased if target is isolated | Rogue |
-| Ice Spikes | Ice spikes summon from the ground, damaging and slowing hit enemies. | Mage |
-| Greater Healings | Better version of skill above. | Healer, Mage, Any |
-| Human Shield | Reduces damage taken by ally, and redirect to your a portion of the block damage. | Paladin, Tank |
-| Minor Healings | Heals for X health target/self if crouching. | Healer, Mage, Any |
-| Power Mark | A mark spreads around initial target. Any damage dealt within mark radius accumulates damage. Mark explodes after Xsec, dealing X% of accumulated, stunning & knocking back nearby enemies. The higher the damage, the longer the stun. | Mage |
-| Telekinesy | Target's movement is taken over. Left click to knock him back and end skill. | Mage |
-| Warp | Point the ground & teleport to target location. | Any |
-| Weaken | Weakens target, increasing damage taken. | Any |
+| 结晶 (Ambers) | 造成魔力伤害后掉落对应物品，捡起来后获取最大魔力值 X% 的魔力恢复 | Mage |
+| 连击 (Combo Attack) | 重复攻击目标造成总共 X 的总伤害 | Rogue, Warrior |
+| 控制 (Control) | 降低目标移速，当左键点击时，将其击退 | Mage |
+| 划伤 (Deep Wound) | 对目标造成伤口，随着目标失去血量增加而增加伤害 | Warrior, Tank/Paladin |
+| 充能攻击 (Empowered Attack) | 将武器以雷电能量充能，下一次攻击造成额外的伤害，并且伤害传播到附近的敌人 | Warrior, Mage |
+| 躲避 (Evade) | 免疫伤害直至你反击或免疫效果结束 | Rogue, Mage |
+| 火焰风暴 (Fire Storm) | 发射弹射物至目标，造成伤害 | Mage |
+| 火球术 (Fireball) | 发射一个点燃的火球 | Mage |
+| 偷袭 (Furtive Strike) | 造成伤害，当目标独自出现时极大提升效果 | Rogue |
+| 冰刺 (Ice Spikes) | 从地面升起冰刺，伤害并减速击中的敌人 | Mage |
+| 大回复术 (Greater Healings) | 上述技能更强力的版本 | Healer, Mage, Any |
+| 人盾 (Human Shield) | 减少同伴获得的伤害，将伤害分摊部分 | Paladin, Tank |
+| 小回复术 (Minor Healings) | 治疗自身或目标 X 生命 | Healer, Mage, Any |
+| 能量标记 (Power Mark) | 生成一个标记在初始的目标间传播，在标记半径内造成的伤害累积。标记在 X 秒后爆炸，造成 X% 积累的伤害，击晕且击退附近的敌人。伤害越高，击晕越久 | Mage |
+| 控制 (Telekinesy) | 接管目标的移动，左键击退目标并终止技能 | Mage |
+| 传送 (Warp) | 指向地面并传送至目标点 | Any |
+| 虚弱 (Weaken) | 使目标虚弱，增加收到的伤害 | Any |
 
-## Creating skills using MythicMobs
-More info about that [[here|Skills-Folder]].
+## 使用 MythicMobs 创建技能
+都在[这里](Skills-Folder)
