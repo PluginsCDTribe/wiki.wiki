@@ -1,5 +1,4 @@
-# General
+# 概览
 
-The friends system built into MMOCore is a simple yet effective system. When using the /friends command, it will pull up a GUI that shows all your current friends and options to add more. 
-
-The stats shown when hovering over an online player include class, level, and online time. For an offline player, you will see how long they have been off!
+MMOCore内置的好友系统是一个简洁而实用的系统。当使用/friends命令时，它将显示一个GUI，这个GUI会展示你当前的所有好友以及添加更多好友的选项。
+当鼠标悬停在一个在线玩家上时，则会显示该玩家的职业、等级和在线时间等信息。如果悬停在一个离线玩家上，则会显示玩家退出游戏的时长!

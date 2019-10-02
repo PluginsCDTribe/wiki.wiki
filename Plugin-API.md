@@ -1,24 +1,17 @@
-## Player data
-Player data is stored inside `PlayerData` instances which can be manipulated and accessed using static methods from that class: `PlayerData#get(UUID/Player)`. You can modify the player class, level, party, skill data, quest data, and many more. Player data is loaded sync when the player joins, on event priority NORMAL.
-
-## Damage API
-There is sometimes no way of differenciating a melee attack from a skill attack, however some MMOCore skills only trigger on melee or magic damage... Therefore it is important for **any plugin which damages entities** to tell MMOCore what type of damage this is. This damage registration is done via _DamageHandler_'s. The _DamageHandler_ interface has two methods to override which are `isCustomDamaged(Entity)` and `getCustomDamage(Entity)`.
-
-The `isCustomDamaged(Entity)` method should return if the entity is being damaged using a custom plugin damage system. This method is called on _EntityDamageByEntityEvent_'s therefore the information about custom damage must have been cached before this method is called i.e before the event is called.
-
-The `getCustomDamage(Entity)` should return information about the custom damage, stored inside a _DamageInfo_ instance. This _DamageInfo_ instance contains two different informations: the **damage type (physical, magical or weapon)** and the **amount of damage**. You can create a new _DamageInfo_ instance by using this constructor: `new DamageInfo(DamageType, Double)`.
-
+## 玩家API
+玩家数据被保存在 `PlayerData`实例中，可以使用该类的静态方法 `PlayerData#get(UUID/Player)` 操作和访问玩家数据。你可以修改玩家的种族、等级、组队、技能数据、任务数据等等。玩家数据在玩家加入游戏时加载，事件优先级为正常。
+## 伤害API
+有时候插件无法区分近战攻击和技能攻击，但是一些MMOCore技能只能触发近战或魔法伤害。因此，对于任何会对实体造成伤害的插件来说，告诉MMOCore这是什么类型的伤害是很重要的。伤害监听通过 _DamageHandler_'s 完成。_DamageHandler_ 接口有两个方法可以覆盖，分别是 `isCustomDamaged(Entity)` 和 `getCustomDamage(Entity)`。如果如果对实体造成伤害使用的是插件自定义的伤害体系。
+那么 ' isCustomDamaged(Entity) ' 方法应该返回。此方法在 _EntityDamageByEntityEvent_ 中调用，因此在事件被触发前，有关自定义伤害的信息必须已被保存。
+' getCustomDamage(Entity) ' 应该返回有关自定义伤害的信息，该信息存储在 _DamageInfo_ 实例中。_DamageInfo_ 实例包含两个不同的信息:**伤害类型(物理、魔法或武器)**和**伤害量**。你可以使用这个构造函数 `new DamageInfo(DamageType, Double) ' 来构建一个新的 _DamageInfo_ 实例。
 ---
+任何`Damageable#damage(double, Entity)`方法在调用时都会触发一个EntityDamageByEntityEvent，因此你**必须**在使用此方法之前保存伤害信息。MMOCore和MMOItems都使用 _DamagerManager_ 将自定义损坏信息存储在HashMap中，实体id作为key，DamageInfo实例作为value。当触发EntityDamageByEntityEvent时，在事件优先级监视器上自动清除此映射，以便在清除信息之前运行所有检查。HeroesAPI对魔法目标使用了类似的原理。
+一旦设置了 _DamageHandler_ 实例，就必须在MMOCore中注册它。要做到这一点，只需在你的插件启用时调用这个方法:  `mmocore.plugin.damagehandler.add(yourDamageHandler)`。此方法将你的damageHandler添加到保存了DamageHandler的List中
+每次MMOCore监听到一个伤害事件时，它都会遍历DamageHandlerList，并试图找到负责处理自定义伤害的插件。如果它不能找到任何符合条件的DamageHandler，**攻击将被视为武器攻击**。
+## 添加额外的任务条件/触发器/自定义掉落物品表/条件
+为了提高与其他自定义掉落物品表或任务插件的兼容性，你可能需要注册额外的选项，如自定义掉落物品表、条件或任务条件/触发器
 
-Any `Damageable#damage(double, Entity)` method will call an EntityDamageByEntityEvent when called, therefore you **must** register the damage info before using this method. MMOCore and MMOItems both store custom damage info in an hash map using a _DamagerManager_, with entity IDs as keys and DamageInfo instances as values. This map is cleared automatically when the EntityDamageByEntityEvent is called, on event priority MONITOR so all the checks can be ran before the info is cleared. Heroes API utilizes something similar for spell targets.
-
-Once you have the _DamageHandler_ instance setup, you must register it in MMOCore. To do that, simply call this method when your plugin is enabling: `MMOCore.plugin.damageHandlers.add(yourDamageHandler)`. This method adds your damageHandler to a list of damage handlers.\
-Every time MMOCore detects a damage event, it goes through the damage handlers list and tries to find the plugin which is responsible of the custom damage. If it cannot find any, the **attack will be considered a weapon attack**.
-
-## Adding extra quest conditions/triggers/drop table items/conditions
-In order to improve compatibility with other drop table or quest plugins, you may need to register extra options like drop table items, conditions, or quest conditions/triggers.
-
-Loading these options are made using _MMOLoader_ instances. The more loaders MMOCore has, the more of these options it can recognize (just like skill mecanics or drop table items in MythicMobs). First, you need to setup your MMOLoader so it loads any extra option. For example, here is the default MMOLoader:
+使用 _MMOLoader_ 实例加载这些选项。MMOCore拥有的加载器越多，它能够识别的选项就越多(就像MythicMobs中的技能机制或自定义掉落物品表一样)。首先，你需要创建你的MMOLoader，使它加载任何额外的选项。例如，这里是默认的MMOLoader:
 ```
 @Override
     public Trigger loadTrigger(MMOLineConfig config) {
@@ -83,6 +76,5 @@ Loading these options are made using _MMOLoader_ instances. The more loaders MMO
         return null;
     }
 ```
-As you can see, you must override one method from the MMOLoader instance for each option type (trigger/condition/drop item...). `config` returns an object which lets you get info about line configs like `vanilla{type=DIAMOND} 0.5 1-3` (similar to MythicMobs API).
-
-Once your MMOLoader is setup, you must register it in MMOCore using `MMOCore.plugin.loadManager.registerLoader(yourMMOLoader)`. Make sure you register it before **MMOCore is enabled**. Either make your plugin load before MMOItems and register it when it enables, or don't risk any loading order issue and register it when your plugin is **loading** after MMOCore has been loaded.
+可以看到，对于每个选项类型(触发器/条件/自定义掉落物品表…)，必须覆盖MMOLoader实例中的一个对应的方法。每个方法都会返回一个对象，该对象允许你获取像 `vanilla{type=DIAMOND} 0.5 1-3` 这样的格式来配置信息(类似于MythicMobs API)。
+创建好MMOLoader后，你需要使用“MMOCore.plugin.loadmanager.registerloader (yourMMOLoader)”在MMOCore中注册它。请确保在 **MMOCore加载** 之前注册它。要么让你的插件在MMOItems之前加载，并在它启用时注册它，要么不要冒任何涉及加载顺序问题的风险，即不要在MMOCore加载后，又在你的插件**加载**时注册它。

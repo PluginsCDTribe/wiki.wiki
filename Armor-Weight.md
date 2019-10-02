@@ -1,9 +1,9 @@
-Armor weight is a realistic option which can be used to add weight to armor sets. Some armor pieces are considered heavy and slow the player's movement speed down by a specific percentage (configurable in the main plugin config). For instance, when the `speed malus` is set to 5%, wearing 4 pieces of a heavy armor set will slow the player down by 20%.
+护甲重量是一个相当重要的属性值。有些护甲很重，会降低玩家一定百分比的移动速度(可在插件配置中修改)。例如，当某个护甲的速度减缓被设置为5%时，穿着4件这样的护甲将会降低玩家20%的移动速度。
 
-However you may setup [[classes|Player-Classes]] like warriors, tanky healers or paladins which resist more this weight speed debuff by giving them more _Speed Malus Reduction_. This is a unique RPG statistic which represents the percentage of the speed malus (due to armor weight) which is **negated**.
+然而，像战士，坦克治疗者或者圣骑士，这些职业被赋予了更多速度减缓抗性。这是一个独特的RPG属性值，它代表了由于护甲重量带来的移动速度减缓。
 
-## Example
-The speed malus is set to 5%. Heavy armors are iron, gold and diamond sets.
+## 举例
+护甲的速度减缓被设置为5%。该护甲由铁、金和钻石组成。
 
-A warrior with 30% _Speed Malus Reduction_ wears a leather chestplate and iron leggings, boots and helmet. The player is therefore wearing 3 heavy armor pieces, therefore the speed malus is equal to `3 * 5 = 15%`. Since this warrior has 30% _Speed Malus Reduction_, 30% of that 15% speed malus is negated, what's left is `15% * ( 1 - 30%) = 15% * 0.7 = 10.5%`.\
-The total speed malus reduction is 10.5% for a warrior, whereas it could have been 15% if the player were a mage with 0% _Speed Malus Reduction_.
+一个战士拥有 30% 的 _移速减缓抗性_ 穿着皮革护胸和铁护腿，靴子和头盔。玩家穿着3件重甲，因此减缓的移动速度等于 `3 * 5 = 15%`。因为战士拥有 30% _移速减缓抗性_, 15%移速减缓的30%被抵消了，剩下的就是 `15% *(1 - 30%)= 15% * 0.7 = 10.5%` 。
+对战士来说最终移动速度降低了10.5%，而对法师(_移速减缓抗性_ 为0%)来说最终移动速度降低了15%。

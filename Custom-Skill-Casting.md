@@ -1,6 +1,6 @@
-In order to cast active skills, or abilities, players must enter **casting mode** by pressing the [F] keybind (hand swap key). When in casting mode, as long as you do not exit it by pressing [F] again, you may cast the skills you have bound by pressing any key from [1] to [6]. Active skills players can cast are showed on the player action bar when in casting mode as seen on the following screenshot.
+玩家按下[F]键可进入**施法模式**。在施法模式下，只要你没有再次按下 [F] 退出，你可以通过按任意键从 [1] 到 [6] 来施放你所绑定的技能。玩家可以施法的主动技能在施法模式下显示在玩家操作栏上，如下图所示。
 ![](https://i.imgur.com/KTJMCXb.png)
 
 ## Skill Slot _Offset_
-You may notice the keys you need to press on the screenshot are not exactly all the keys from [1] to [6]. Since the player's held item slot is currently the 4th slot of his hotbar, he cannot press [4] (Minecraft does not register useless slot swaps) and therefore he cannot cast the skill he bound to his 4th skill slot. This is why all the skill slots after the 4th slot have been offset by 1.\
-_If the player holds his item in the 7th, 8th or 9th slot of his hotbar, there will be no offset_.
+你可能会注意到在截图上显示的按键并不是从 [1] 到 [6] 的按键。由于玩家手持物品的栏位是他物品栏的第4个栏位，他不能通过按下 [4] 来施放技能(Minecraft不会监听无效的栏位交换)，因此他不能施放绑定到他的第4个栏位的技能。这就是为什么在第4个位置之后的所有技能槽都被发生了偏移。
+_如果玩家的手持物品处在物品栏的第7、8或9格中，则不会有偏移。_
