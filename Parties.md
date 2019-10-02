@@ -1,24 +1,25 @@
-Parties are a basic system built into MMOCore where you and up to 7 friends can party up for extra boosts and information! This system is a great groundwork for party integration into other plugins such as DungeonsXL. More updates will come to parties as well.
+队伍是一个 MMOCore 中的基础系统，它可以让你和最多七个朋友组成队伍，获得额外的加成和信息！这个系统与其他的组队系统如 DungeonsXL 高度协同。关于队伍的更多更新也即将到来。
 
-## How to use
-To begin, you can type the /party command. If you are not already in a party, it will ask you if you want to create one.\
+## 如何使用
+首先输入 `/party` 命令。如果你没有在一个队伍中，将会询问你是否想要创建一个。
+
 ![](https://i.imgur.com/ON6yehs.png)
 
-After that, you will be brought into the main party GUI. Inside the GUI is where you will invite your friends, and see the information on the party. By default, parties give a slight regeneration and experience boost.\
+在这之后，你将会进入队伍的主界面，在这之中你可以邀请好友，查看队伍的信息。默认情况下，队伍将会提供少量回复和经验加成。
+
 ![](https://i.imgur.com/7Vx1Ld2.png)
 
-## Party Buffs
-The more players are in your party, the more party buffs you will get. Party buffs are completely configurable in the config.yml. These buffs are displayed on a special cake item which pops up in the player stats GUI when you are in a party!
+## 队伍增益
+在队伍中的玩家越多，你就会获得越多的增益。队伍增益在 config.yml 中是完全客制化的，这些增益显示在一个蛋糕物品中，当你在队伍中时你的玩家界面就会显示这个蛋糕按钮！
 ```
 party:
 
-    # Edit party buffs here. You may
-    # add as many stats as you want.
+    # 在这里编辑队伍加成。
+    # 你可以添加任意属性值
     buff:
         health-regeneration: 3
         additional-experience: 5
     
-    # Prefix you need to put in the chat
-    # to talk in the party chat.
+    # 当向队伍内聊天时，你需要的聊天前缀
     chat-prefix: '@'
 ```

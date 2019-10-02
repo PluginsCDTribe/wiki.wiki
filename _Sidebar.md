@@ -24,7 +24,7 @@
     * [经验加成](EXP-Boosters)
     * [战斗日志](Combat-Log)
     * [Friends](Friends)
-    * [Parties](Parties)
+    * [队伍](Parties)
 
 - Smaller-Features
     * [Health-Scaling](Health-Scaling)
