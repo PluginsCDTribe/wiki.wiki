@@ -1,4 +1,4 @@
-This simple RPG option lets you display the current player's RPG level using the vanilla EXP bar. Players can also see how close/far they are from reaching the next level by looking at the actual EXP bar progression. This option can be enabled in the main plugin config file.
+这个简单的RPG功能允许你使用原版经验栏显示当前玩家的RPG等级。玩家也可以通过观察经验条的进度来了解他们离升级有多近/多远。这个功能可以在插件主配置文件中启用。
 ```
 # Enable this open to override vanilla EXP and display
 # level progress on the vanilla experience bar.

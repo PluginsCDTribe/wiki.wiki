@@ -5,5 +5,5 @@
 ## 举例
 护甲的速度减缓被设置为5%。该护甲由铁、金和钻石组成。
 
-一个战士拥有 30% 的 _速度减缓抗性_ wears a leather chestplate and iron leggings, boots and helmet. The player is therefore wearing 3 heavy armor pieces, therefore the speed malus is equal to `3 * 5 = 15%`. Since this warrior has 30% _Speed Malus Reduction_, 30% of that 15% speed malus is negated, what's left is `15% * ( 1 - 30%) = 15% * 0.7 = 10.5%`.\
-The total speed malus reduction is 10.5% for a warrior, whereas it could have been 15% if the player were a mage with 0% _Speed Malus Reduction_.
+一个战士拥有 30% 的 _移速减缓抗性_ 穿着皮革护胸和铁护腿，靴子和头盔。玩家穿着3件重甲，因此减缓的移动速度等于 `3 * 5 = 15%`。因为战士拥有 30% _移速减缓抗性_, 15%移速减缓的30%被抵消了，剩下的就是 `15% *(1 - 30%)= 15% * 0.7 = 10.5%` 。
+对战士来说最终移动速度降低了10.5%，而对法师(_移速减缓抗性_ 为0%)来说最终移动速度降低了15%。

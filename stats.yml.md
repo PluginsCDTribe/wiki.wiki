@@ -1,6 +1,6 @@
 # Overview
 
-stats.yml is the file that handles things from default statistics, to levelup statistics, to custom enchant setup, to enchant format. This file will be used frequently as you balance and tweak your values. 
+stats.yml是设定玩家的默认基础属性值、升级带来的额外属性值、自定义附魔设置、附魔格式等各种选项的文件。当你平衡和调整玩家的属性值时，会经常使用这个文件。
 
 # Default Config
 
@@ -176,72 +176,70 @@ enchant-format:
     LUCK_OF_THE_FIELD: '&c+{value}% Luck of the Field'
 
 ```
-# Stats List
-This file may look scary at first, but I promise you it is not all that. Lets break it down.
+# 属性值列表
+这个文件或许第一眼看上去很吓人，但我保证实际上并不是这样，让我们来逐步解析这个文件。
 
-The "default" section with all of the player statistics under it handles the base statistics for all players and classes, unless it is overridden by a classes attributes specifically. The default config gives you vanilla values for everything, except our new custom attributes.
+“default”部分包含所有的玩家默认属性值，它表示所有玩家以及没有设置属性值的种族的基本属性值。默认的配置提供了除自定义属性之外的所有属性值。
 
-* ATTACK_DAMAGE
+* ATTACK_DAMAGE（攻击伤害）
 
-Attack Damage is the base stat for how much damage you deal. You can modify its per level if you want the player to get stronger on levelup. I recommend starting with low values as you raise this, so people do not become hulk.
+攻击伤害这一基础属性表示你能造成伤害的多少。如果你想让玩家在升级时变得更强，你可以修改攻击伤害随等级的增长速率。强烈建议从低数值开始增长，这样玩家就不会都变成桐姥爷。
 
-* ATTACK_SPEED
+* ATTACK_SPEED（攻击速度）
 
-Attack Speed is the base stat for how fast/slow the attack cooldown is. This is obviously changed by most weapons. You can modify its per level value if people should attack faster as they level up. This is described as Attacks Per Second, so by default with your first you can attack 4 times per second. A higher number is faster attacks.
+攻击速度是决定攻击冷却快慢的基础属性。这一属性显然已经被大多数武器修改了。如果你觉得玩家在升级时应该获得更快的攻击速度，你可以修改其每一级的值。该数值代表你每秒可以进行的攻击次数，默认情况下你每秒可以攻击4次。数字越大，攻击速度越快。
 
-* MAX_HEALTH
+* MAX_HEALTH（生命上限）
 
-Max Health is the base stat for how much health a player has. 20 health, is 10 hearts, which is default for minecraft. You can modify its per level to gain more health as you level up.
+生命上限是一个玩家最多拥有多少生命值的基础属性。20点生命值，就是10颗红心，这是MineCraft设定的默认值。你可以修改其每一级的值，使玩家获得更高的生命上限。
 
-* MOVEMENT_SPEED
+* MOVEMENT_SPEED（移动速度）
 
-Movement Speed is the base stat for how fast your character moves (WALKING SPEED). Base is .2, just like vanilla minecraft. A higher value will move faster. Beware, high values can make you SUPER SONIC. Modify the per level if players should get faster on levelup.
+移动速度是玩家移动速度的基础属性(步行速度)。默认为0.2，和原版的MineCraft一样。更高的数值表示更快的移动速度。注意，过高的数值会让你的玩家不自觉地释放`音速冲击`。如果你觉得可以让玩家获得更快的移动速度，修改每个等级对应的数值。
 
-* SPEED_MALUS_REDUCTION
+* SPEED_MALUS_REDUCTION（移速减缓抗性）
 
-Speed Malus Reduction is one of our custom stats. In config.yml you can edit what armors slow you down by wearing them, sort of like an item weight. This reduction will offset that effect. Therefore if you want strong classes to not get weighed down by heavy armor, you should give them Speed Malus Reduction. You can increase this per level as well.
+移速减缓抗性是我们的一个自定义属性值。在config.yml你可以配置什么样的护甲会减慢玩家的速度，就像一个物品的重量。这种抗性将抵消这种影响。因此，如果你想要强壮的职业不被重甲压垮，你应该给予他们移速减缓抗性。你也可以在设置其随等级的增长而增长。
 
-* KNOCKBACK_RESISTANCE
+* KNOCKBACK_RESISTANCE（击退抗性）
 
-Knockback Resistance will modify how much knockback you take. You may modify it from 0 as well, and change per level.
+击退抗性会改变你被攻击时退后的距离。你也可以把它的初始值设定为0，然后设置其随等级的增长而增长。
 
-* HEALTH_REGENERATION
+* HEALTH_REGENERATION（生命回复）
 
-MMOCore rewrites vanilla health regen to be better and more reliable with plugins like MMOItems. You can edit this value (.1 is equivalent to 10%), and change it per level. When editing this value please use very small numbers until you figure it out otherwise you will have insta regen.
+MMOCore通过像MMOItems这样的插件重写了原版的生命回复机制，使其更好用且更可靠。你可以自行修改这个值(0.1等于10%)，随等级增长而增长。在你刚开始修改生命回复时，请将其设置为很小的数字，直到你弄清楚到底多大的值是合适的。
+* MAX_MANA（魔力上限）
 
-* MAX_MANA
+一个自定义的MMOCore属性值，为玩家添加魔力值属性。默认情况下最大魔力值是20，但是如果你不想让玩家拥有魔力值，你可以设置为0。你也将其设置为随等级的增长而增长。
 
-A custom MMOCore stat that introduces Mana to your server. Max mana is 20 by default, but you can set to 0 if you don't want players to have mana. You can also increase this per level.
+* MANA_REGENERATION（魔力回复）
 
-* MANA_REGENERATION
+一个自定义的MMOCore属性值，表示魔力回复的速度。默认值是0.166，每次升级的时候会有轻微的增长。你可以根据自己的意愿将其更改得更快或更慢。
 
-A custom MMOCore stat that changes how fast mana regens. By default it is .166, with a slight jump as you level up each time. You may change this to be faster or slower as you wish.
+* MAX_STELLIUM（星能上限）
 
-* MAX_STELLIUM
+一个自定义的MMOCore属性值，它为服务器引入了另一个虚拟属性。星能将会在另一个Wiki页面中详细介绍，星能是使用传送点的必须物，它的恢复速度要慢得多。星和魔力一样，拥有上限和回复速率。
 
-A custom MMOCore stat that introduces another virtual essence to your server. Stellium will be described more in another wiki page, but stellium is fuel for waypoints, and is meant to be a much slower regenning mana. This acts the same as mana with max stellium and stellium regeneration rate.
+* STELLIUM_REGENERATION（星能回复）
 
-* STELLIUM_REGENERATION
+一个自定义的MMOCore属性值，可以改变星能回复的速率。默认为0.01(比魔力慢很多)。这也可以修改。记住，星能是使用传送点的必须物!**如果你的服务器没有启用传送点，你就不需要使用星能**。
+# 其他属性
 
-A custom MMOCore stat that changes how fast Stellium regens. By defailt it is .01 (much slower than mana). This can be changed as well. Remember, Stellium is fuel for Waypoints! **If you don't use waypoints on your server, you don't need to use stellium**.
+* FISHING_STRENGTH（握竿力量）
 
-# Other Options
+我们重写了自定义捕鱼机制，现在你可以将不同的鱼上钩的时间修改得更长，甚至把你拉入水中。握竿力量会影响拖动的距离，在握竿力量为0的情况下你被拖动的距离等于配置文件中定义的距离。一开始你的握竿力量默认为0，每升一级会增加0.3。你也可以设置一个最小和最大的值!
 
-* FISHING_STRENGTH
+* CRITICAL_FISHING_CHANCE（爆发几率）
 
-With our rewritten custom fishing mechanic, now different fish can take longer to reel in, and even pull you into the water. Fishing Strength affects the amount of tugs but default you offset from the fishing config. By default, you start with 0 fishing strength but gain 0.3 every level. You can also set a min and max value!
+另一个跟垂钓有关的属性值，在一定几率下你将立即抓住你钓上鱼，而不是被鱼拖动。与握竿力量相同，5的值代表是5%的几率。
 
-* CRITICAL_FISHING_CHANCE
+* CRITICAL_FISHING_FAILURE_CHANCE（落水几率）
 
-Another fishing mechanic stat, this is the chance that you will instantly catch the fish instead of having to tug. Same as fishing strength, a 5 value is a 5% chance. Same options as fishing strength as well.
+另一个跟垂钓有关的属性值，有时候鱼的力气太大，以至于它会把你拉进水里！发生这种情况的默认概率为3%，随等级的增长主键下降，每级下降0.01。也有最小值和最大值。
 
-* CRITICAL_FISHING_FAILURE_CHANCE
+#工具附魔
 
-Another fishing mechanic stat, sometimes the fish is too strong for you and will pull you in! By default, there is a 3% chance of this happening, and then every level that chance goes down by .01 (as defined by the negative value). There is a min and max as well.
-
-#Tool Enchants
-
-Instead of restating how coefficients work, you can just read the config file comments. It is explained well.
+你可以直接阅读配置文件中的注释，里面解释得已经很清楚了。
 
 ```
 # How coefficients work: the higher the coefficient, the higher the chance is
@@ -267,17 +265,17 @@ Instead of restating how coefficients work, you can just read the config file co
 # The enchant value will be a random number between (3 - 1) and (3 + 1), so between 2 and 4.
 ```
 
-The custom enchants are only for custom MMOCore tools, and by default are given to a tool as it levels up to a certain threshhold. The custom enchants are very basic at the launch of the plugin.
+自定义附魔只适用于自定义MMOCore工具，在默认情况下，当工具升级到某个阈值时，会被赋予自定义附魔。
 
-* Fishing Strength will add more fishing strength.
-* Critical Fishing chance will add more chance to instantly catch fish.
-* Critical Fishing Failure Chance will help offset the chance of being pulled in.
-* Durability Use Rate will act like unbreaking.
-* Fortune will have the chance to get more drops when mining (only works with MMOCore block restrictions and custom drop tables.)
-* Gathering Haste acts like efficiency.
-* Luck of the Field acts like fortune, for crops.
+*Fishing Strength附魔会增加握杆力量。
+*Critical Fishing chance附魔将提升立即捕捉到鱼的几率。
+*Critical Fishing Failure Chance附魔会减少你被拉入水中的几率。
+*Durability Use Rate会增加工具的耐久度。
+*Fortune附魔会增加挖矿时获得更多掉落物的几率（仅适用于MMOCore限定的方块以及自定义掉落表）。
+*Gathering Haste附魔类似于效率附魔。
+*Luck of the Field附魔类似于农作物版本的时运附魔。
 
-#Enchant Formats
+#附魔格式
 
-The enchant formats section is like a lang file for how the enchants are displayed on the tools.
+附魔格式类似于一个语言文件，用于说明附魔属性将如何在工具上显示。
 

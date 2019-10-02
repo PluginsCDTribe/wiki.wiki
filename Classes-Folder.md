@@ -1,15 +1,15 @@
-Each class is divided into it's own class file within the folder for organization and easy modification. You may create as many classes as you want, and you may modify/remove the default classes without worry. Creating new classes is as simple as copying the format from the default folders and giving it your own creative ideas.
+每个种族的配置存放在文件夹不同的文件中，便于组织和修改。你可以创建自定义的种族，并且可以修改/删除默认的类。创建新的种族非常简单，只需要复制默认的种族配置文件，并发挥你自己的创意修改即可。
 
-## Default Classes
-* Arcane Mage (Subclass Example of Mage)
-* Human (Default Class for a new player)
-* Mage 
-* Marksman
-* Paladin
-* Rogue
-* Warrior
+## 默认种族
+* 奥术法师 (法师的子种族)
+* 人类 (新玩家默认的种族)
+* 法师
+* 射手
+* 圣骑士
+* 流氓
+* 战士
 
-## Configuration File Explanations
+## 配置文件说明
 
 * Human.yml
 ```
@@ -20,11 +20,11 @@ options:
     display: false
 ```
 
-Human is by default the class that a new player will spawn in with. It's display will show "Human" when placeholders are used.
+人类是新玩家默认的种族。name被设置为 `human`，当使用占位符时，显示 “Human”。
 
-The default setting shows that it is the default class. You may only have 1 default class at a time.
+在上述配置中人类是默认种族，并且同一时间内你只能设置一个默认种族。
 
-The display setting shows that this class will not show up in the /profess menu. 
+display被设置为 `false`，因此这个职业不会展示在 /profess 指令打开的菜单中。
 
 * Mage.yml
 ```
@@ -80,17 +80,12 @@ skills:
         level: 15
 ```
 
-Mage is an example of a normal class. It is not a subclass, and it is not a default class. When you are making normal classes you do not need to include the options section like you do with the default one. By default, classes will show up in the /profess menu and not be default.
-
-The "Display" section works the same way as it does with the default class, except now you can customize the lore that is displayed in the /profess menu. We have provided all classes a very extensive default lore setup, and you may simplify it as much as you want. **Something important to note:** When you are editing the lore and specifying things like "Attack Damage" and other attributes, **this will not actually change those attributes, this is just where you setup the lore**.
-
-The "Item" option is what item the class is represented with in /profess.
-
-The "Attributes" section is where you define what the actual base stats are for this class. **BY DEFAULT, ALL CLASSES WILL USE THE BASE STATS FROM STATS.YML, SO YOU DO NOT HAVE TO SPECIFY ANYTHING IN THE ATTRIBUTES SECTION IF YOU DON'T WANT THE CLASS TO HAVE SPECIAL BOOSTS**. Changing these attributes will override the stats.yml and give your class either a boost or a buff in the respective field. The base option is what the attribute will start at, and the per-level option is what the value will go up by per every level.
-
-The "Subclasses" section is where you define if you want your class to be able to level up and unlock other classes at a certain level. With this default setup, a mage will unlock the Arcane Mage class when the player gets his mage class to level 10. This will then show up in the /profess menu. The Arcane Mage will not show up in /profess for all players, only for those who meet the class requirement.
-
-The "Skills" section is where you determine what skills that class gets to use, and at what level. Very self explanatory, the skill name is defined first, with the level it is unlocked at below it.
+法师(mage)是一个普通种族的例子。它不是一个子种族，也不是一个默认种族。在创建普通种族时，不需要像创建默认种族那样包含options配置。默认情况下，种族将出现在 /profess 指令打开的菜单中，并且不会是默认的种族。
+“display”配置的工作方式与默认种族相同，只是现在你可以自定义 /profess 指令打开的菜单中显示的lore。我们已经为所有的职业提供了一个非常广泛的默认设置，你可以尽可能的简化它。**需要注意的重要一点是:**当你在编辑lore并指定诸如“攻击伤害(Attack Damage)”等属性时，**实际上不会真的改变这些属性，这只是你设置物品描述的配置**。
+“item”配置是中在 /profess 指令打开的菜单中表示的物品。
+“attributes”配置定义了该种族的基本属性。**默认情况下，所有种族都将使用stats.yml中的基本属性值。因此，如果不希望该种族有特定的属性值 **，则不必在Attributes配置中指定任何内容。更改这些属性将覆盖这些stats.yml中定义的属性，从而修改该种族的基本属性值。`base` 选项是属性的初始值，而 `per-level` 选项是每升一级获得的额外属性值。
+“subclasses”配置是你定义是否希望该种族能够升级，并且指定达到哪个等级可以升级的部分。在插件默认的设置中，当法师的等级达到10级时，法师将可以升级奥术法师职业。这时`奥术法师`职业会出现在 /profess 指令打开的菜单中。`奥术法师`职业不会出现在所有玩家的菜单中，而是只会出现在那些达到条件的玩家的菜单中。
+“skills”配置是你设置该种族能够使用哪些技能以及使用级别的部分。非常明显，首先你需要定义技能名称，然后你要在下方定义技能的解锁等级。
 
 * arcane-mage.yml
 
@@ -125,13 +120,13 @@ attributes:
         per-level: 1.3
 ```
 
-The Arcane Mage is a subclass of the mage class, unlocked at level 10. You MUST use the
+奥术法师是法师的子种族, 并且会在10级解锁。你需要定义:
 
 ```
 options:
     display: false
 ```
 
-When you are creating subclasses otherwise they WILL show up for everybody.
+否则这个子种族会出现在所有玩家的菜单中。
 
-Nothing else is different for a subclass. Display, Attributes, Skills, etc are all setup the same.
+子种族的配置方法也大同小异。display, attributes, skills, 以及其他配置基本是相同的。

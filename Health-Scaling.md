@@ -1,13 +1,13 @@
-Health scaling is a small sized RPG feature which makes the player health bar always display the same amount of hearts (while still having extra max. health). When scaling your health to 40 (default value), the player health bar will always display 2 rows (`2 * 20`) of hearts.
+血条压缩是一个轻量的RPG功能，它使得玩家的生命栏总是显示相同数量的红心(同时不会影响生命值的上限)。当你的生命上限增加到40(默认情况)时，玩家的生命栏将显示2行 (总共 2 * 20) 个红心。
 
-## Without Health Scale
+## 没有压缩血条的情况下
 ![](https://i.imgur.com/2wl2fpg.png)
 
-## With Health Scale
+## 压缩了血条的情况下
 ![](https://i.imgur.com/BNrYOoG.png)
 
-## Health scale config
-You can configurate the health scale feature in the main plugin config file. It is pretty self explanatory:
+## 血条压缩配置
+你可以很容易地在插件主配置文件中配置血条压缩的功能:
 ```
 # Allows to scale health up/down to a specific amount
 # so extra max health does not fill up the screen.

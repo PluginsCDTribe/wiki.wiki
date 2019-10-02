@@ -1,4 +1,4 @@
-The default alchemy profession allows players to earn experience when brewing any type of potions: splash, lingering, upgraded vanilla potions. Here is the most important part of the alchemy profession config file.
+默认的酿造师职业允许玩家在酿造任何类型的药水时获得经验，包括:飞溅，逗留，升级原版药水。以下是酿造师职业配置文件中最重要的部分。
 
 ```
 exp-sources:
@@ -38,15 +38,12 @@ alchemy-experience:
         ...
 ```
 
-As you can see, the only alchemy experience source is brewing (brewing stand). You may also specify what type of potions the player must brew in order to get experience in that specific profession using the `brewitem` **experience source**. If you want the player to earn EXP when only brewing speed and regen potions, use `'brewpotion{effect=SPEED,REGEN}'` (separate potion types using a comma).
+你可以发现，酿造经验的唯一来源是酿造(台)。你也可以使用 `brewitem` **experience source**指定玩家必须酿造何种类型的药剂才能获得特定职业的经验。如果你想让玩家在只酿造速度和回复药剂时获得经验值，使用 ``brewpotion{effect=SPEED,REGEN}`` (使用逗号分隔药水类型)。
+`酿造经验`的配置规定了玩家从酿造药水中获得多少经验。玩家从酿造**中获得的经验取决于药水效果类型**:罕见药水，换句话说，那些需要更稀有成分的药剂，比如“恶魂之泪”(而不是“ 闪烁的西瓜”)，应该能带来更多的酿造经验。
+另外，粗制、浓稠和平凡的药水应该给玩家带来较少的经验，因为玩家必须先酿造它们，然后才能酿造其他药水。
+### 基础经验
+每种酿造台酿造的药水都有一个基础经验,例如玩家酿造一瓶火焰抗性药水将获得15个经验点，酿造一瓶跳跃药水将获得20个经验点(默认设置)。
 
-The `alchemy-experience` config section dictates how much experience the player will get from brewing any potion. The experience a player gets from brewing **directly depends on the potion effect type**: rarer potions i.e potions which require rarer ingredients like ghast tears (over glistering melons) should grant more alchemy experience.\
-On the other hand, mundane, thick and awkward potions should give less experience since players must brew them before brewing any other potion.
-
-### Base EXP
-Every potion type has a base EXP which the player earns when brewing 1, 2 or 3 potions (at the same time) of this type in a brewing stand, for example the player will earn 15EXP from brewing a fire resistance potion and 20EXP from brewing a jump potion _(with the default setup)_.
-
-### Alchemy EXP modifiers
-When using **redstone to extend the effect duration**, the player will earn X% of the potion effect base experience e.g when extending a jump potion, the player will earn `40% * 20 = 5EXP`. This percentage can be setup with the `special.extend` option. When using **glowstone to upgrade the effect**, the player will also earn X% of the potion effect base experience. This percentage can be setup with the `special.upgrade` option.
-
-When using **gunpowder to brew a splash potion** or **dragon breath to brew a lingering potion**, the player will earn X% of the potion effect base experience (percentages are configurable using `special.splash` and `special.lingering`).
+### 额外酿造经验
+当我们使用**红石**延长药水效果持续时间时，玩家将获得数量为X%的药水效果基础经验的额外经验。例如，当延长跳跃药水的持续时间时，玩家将获得 `40% * 20 = 5经验值`。这个百分比可以用 `special.extend` 设置。扩展”选项。当使用**萤石**升级药水效果时，玩家也将获得数量为X%的药水效果基础经验的额外经验。这个百分比同样可以用 `special.extend` 设置。
+当使用**火药**酿造飞溅药水或使用**龙息**酿造滞留药水时，玩家将获得数量为X%的药水效果基础经验的额外经验(可以使用`special.splash` 和 `special.lingering`来设置百分比)。
