@@ -36,7 +36,7 @@
     * [Fishing](钓鱼)
     * [Alchemy](Alchemy)
     * [附魔](Enchanting)
-    * [Smithing](Smithing)
+    * [修理](Smithing)
     * [Mining-and-Block-Regen](Mining-and-Block-Regen)
 
 - Configuration-Files

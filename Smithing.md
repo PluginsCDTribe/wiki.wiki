@@ -1,35 +1,33 @@
-Smithing is a specific type of profession where players can earn EXP when repairing items using the vanilla anvil. The experience earned by the player depends on the item the player is repairing, and on the amount of durability the player is repairing.
+铁匠是一种特殊的职业，玩家可以通过在原版的铁砧上修复物品获得经验。获得的经验取决于玩家正在修复的物品，以及该物品的耐久值。
 
-The config file is pretty self explanatory: you can setup how much smithing experience you want the player to earn when repairing 100 durability points of a specific item using the vanilla anvil.
+配置文件是不言自明的：你可以设置玩家在铁砧上每修复特定物品 100 点耐久获得的经验。
 
 ## smithing.yml
 ```
-# Experience given by repairing 100
-# durability points from a specific material.
+# 修复某个特定材料 100 点耐久获得的经验值
 
-# Warning, diamonds/iron ingots/<any material
-# which repairs a specific type of tool> do
-# not repair the same amount of durability!
+# 警告，钻石/铁锭/任意通过原始材料修复工具并不总是获得相同量的耐久！
+
 repair-exp:
 
-    # Swords
+    # 剑
     DIAMOND_SWORD: 1.923 # Max durability: 1561
     GOLDEN_SWORD: 62.5 # Max durability: 32
     IRON_SWORD: 8 # Md: 250
     STONE_SWORD: 7.634 # Md: 131
     WOODEN_SWORD: 13.56 # Md: 59
     
-    # Picks
+    # 镐子
     DIAMOND_PICKAXE: 1.923
     GOLDEN_PICKAXE: 62.5
     IRON_PICKAXE: 8
     STONE_PICKAXE: 7.634
     WOODEN_PICKAXE: 13.56
     
-    # Add as many as you want: bows, shields..
+    # 加你想要的东西：弓，盾牌 ...
 ```
 
-## Note
-All items do not have the same amount of maximum durability however repairing a tool in the anvil **always repairs 25% of that maximum amount!** This is why the experience values look a bit weird. When repairing a diamond pickaxe using a diamond in the anvil, you are repairing 25% of these 1561 durability points which is about 390 durability points corresponding to `390 / 100 * 1,923 = 7.6 EXP`.
+## 注意
+所有最大耐久不相同的物品在铁砧上使用其材料维修时，**总是修复最大耐久的 25%的值！** 这就是经验值看起来可能有些奇怪的原因。当使用钻石修复一个钻石镐子的时候，你修复了 1561 耐久的 25% 也就是大概 390 点耐久，对应经验为 `390 / 100 * 1,923 = 7.6 EXP`.
 
-When repairing a golden sword, you are only repairing 25% of 32 durability points i.e 8 durability points which represents `8 / 100 * 62.5 = 5 EXP`. Repairing a diamond sword using the vanilla anvil gives more experience that repairing a golden sword.
+当修复一个金剑时，你只会修复最大耐久 32 点的 25% 也就是 8 点耐久值，对应的经验值就是 `8 / 100 * 62.5 = 5 EXP`。使用原版铁砧修复钻石剑获得的经验总是高于金剑带来的经验。
