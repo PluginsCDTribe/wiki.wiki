@@ -15,7 +15,7 @@
 | /mmocore admin class <玩家> <种族> | 设置玩家种族 |
 | /mmocore admin exp <玩家> <职业/main> <数量> | 手动给予玩家职业经验 |
 | /mmocore admin level <玩家> <职业/main> <数量> |和 EXP 命令相似，不过是直接给予玩家职业等级 |
-| /mmocore admin class-points <玩家> <数量> | 给予玩家[职业点数](Player-Classes#class-point) |
+| /mmocore admin class-points <玩家> <数量> | 给予玩家[种族点数](Player-Classes#class-point) |
 | /mmocore admin skill-points <玩家> <数量> | 给予玩家[技能点数](Player-Skills#upgrade)，这样玩家就能够升级他们的技能 |
 | /mmocore admin reset <玩家> | 强制重置玩家的所有数据，如 种族、等级、经验等 |
 | /mmocore admin nocd <玩家> | 由管理员使用，无视魔力使用及技能冷却测试技能 |

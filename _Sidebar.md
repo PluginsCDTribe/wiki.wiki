@@ -4,7 +4,7 @@
 
 - 欢迎
     * [命令](Commands.md)
-    * [Placeholders](Placeholders.md)
+    * [占位符](Placeholders.md)
     * [Permissions](Permissions.md)
     * [Installation-Guide](Installation-Guide.md)
 
