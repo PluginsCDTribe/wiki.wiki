@@ -1,9 +1,9 @@
-Enchanting is a specific type of profession in MMOCore. It allows players to get experience and level up their enchant profession by enchanting items at the vanilla enchantment tables. The experience gained when enchanting an items depends directly on the new enchants your item obtains, and on the levels of the new enchants.
+附魔是 MMOCore 中的一种特殊职业。它将允许玩家在原版的附魔台上附魔物品得到经验并升级他们的附魔职业。附魔得到的经验完全取决于物品得到的附魔，以及得到的附魔的等级。
 
-## Enchanting Experience
-Some enchants are harder to obtain that others. Therefore they should give more experience. Every enchant has a set amount of EXP **per enchant level** that will be given to the player whenever he gets that enchant while enchanting an item.
+## 附魔经验
+部分附魔比其他的附魔更加难以得到。这就是说它们更应给出更多的经验。每个附魔都有对应等级不同的经验，也就是**每附魔等级**的经验玩家将会获得。
 
-In order to determine how much experience a player will earn when enchanting an item, simply sum up all the experience given by all new enchants on the item.
+计算玩家附魔物品时得到的经验，你只需要简单的把新的附魔的经验全部加起来。
 
 ## enchanting.yml
 ```
@@ -47,6 +47,6 @@ base-enchant-exp:
     infinity: 10
 ```
 
-## Example
-A player enchants a diamond sword with _Efficiency IV_, _Unbreaking III_ and _Silk Touch_. Therefore the experience given to the player is: `total = sum of all (<enchant exp> * <enchant level>)` i.e
-`total = 4 * 40 + 3 * 10 + 1 * 50 = 160 + 30 + 50 = 240 Enchanting EXP`
+## 样例
+一个玩家给钻石剑附魔了 _效率 IV_, _耐久 III_ 和 _精准采集_。因此玩家应该获得的经验值为： `总和 = 全部的 (<附魔经验> * <附魔经验>)` 比如，
+`总和 = 4 * 40 + 3 * 10 + 1 * 50 = 160 + 30 + 50 = 240 附魔经验`

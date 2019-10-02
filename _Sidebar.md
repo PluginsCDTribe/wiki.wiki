@@ -35,7 +35,7 @@
     * [Custom-Professions](Custom-Professions)
     * [Fishing](钓鱼)
     * [Alchemy](Alchemy)
-    * [Enchanting](Enchanting)
+    * [附魔](Enchanting)
     * [Smithing](Smithing)
     * [Mining-and-Block-Regen](Mining-and-Block-Regen)
 
