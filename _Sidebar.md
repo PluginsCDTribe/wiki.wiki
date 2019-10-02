@@ -57,7 +57,7 @@
     * [waypoints.yml](waypoints.yml)
 
 - Compatibility & API
-    * [Supported-Plugins|Supported-Plugins](Supported-Plugins|Supported-Plugins)
+    * [支持的插件](Supported-Plugins)
     * [MMOItems|MMOItems-Compatibility](MMOItems|MMOItems-Compatibility)
     * [MythicMobs|MythicMobs-Compatibility](MythicMobs|MythicMobs-Compatibility)
     * [Plugin-API|Plugin-API](Plugin-API|Plugin-API)
