@@ -1,28 +1,31 @@
 MMOCore is built to be used with [[MMOItems|https://www.spigotmc.org/resources/mmoitems-premium.39267]] although it is not a dependency. MMOCore features a lot of compatibility options for MMOItems, here is the detailed list.
 
-=== Extra MMOItems Stats
-When using both MMOCore and MMOItems, extra item stats will automatically enable and will be added to the MMOItems item edition GUI.
-| Stat | Description |
-| Max Mana | This stat is a default MI stat but it **does** support MMOCore |
-| Max Stellium | Allows to add extra MMOCore stellium. |
-| Mana Regeneration | Increases mana regen by X%. |
-| Stellium Regeneration | Increases stellium regen by X%. |
+## 更多的 MMOItems 属性
+当同事使用 MMOCore 和 MMOItems 时，额外的物品属性将会自动启用并添加到 MMOItems 的物品编辑 GUI 中。
 
-=== Extra drop table items
-| Item | Usage | Description |
-| mmoitem | {{{mmoitem{type=MMOITEM_TYPE;id=MMOITEM_ID} <chance> <min-max>}}} | Adds an mmoitem to an MMOCore [[drop table|Drop-Tables]]. |
+| 属性 | 描述 |
+| - | - |
+| Max Mana | 默认的魔力属性，但是它支持 MMOCore |
+| Max Stellium | 允许添加额外的 MMOCore 星能 |
+| Mana Regeneration | 增加 X% 的魔力恢复量 |
+| Stellium Regeneration | 增加 X% 的星能恢复量 |
 
-=== Quest Objectives & Triggers
-MMOItems add new quest [[objectives|Quest-Folder]] to MMOCore quests, where players have to get an item and give it to a specific Citizen NPC. You can also setup quest [[triggers|Quest-Folder]] which give an MMOItem when a specific quest objective is completed. Last but not least, you can add items from MI to MMOCore [[drop tables|Drop-Tables]].
+## 额外的掉落表物品
+| 物品 | 用法 | 描述 |
+| - | - | - |
+| mmoitem | {{{mmoitem{type=MMOITEM_TYPE;id=MMOITEM_ID} <几率> <min-max>}}} | 添加一个 MMOItems 到 MMOCore 的[掉落表](Drop-Tables)中 |
 
-=== Item Restrictions, Mana
-MMOItems features item restrictions, including level and class restrictions which **do work** with MMOCore. MMOItems abilities wand weapons may also use mana or stamina/stellium which is also supported by MMOCore.
+## 任务目标及触发器
+MMOItems 添加新的[目标](Quest-Folder)到 MMOCore 的任务中，玩家需要获得一个物品并交到指定的 Citizens NPC 处。你可以设置[触发器](Quest-Folder)，指定需要给一个指定的 MMOItems 物品作为目标。最后，你可以添加 MMOItems 到 MMOCore 的掉落表中。
 
-=== Extra features for MMOItems crafting
-In MMOItems, some recipes have specific conditions which must be met for the player to be able to use the crafting recipe. MMOCore adds profession level crafting restrictions i.e players must be at least Lvl X in some profession like smithing or mining, in order to use the recipes.
-**Condition format:** {{{profession <profession-name> <level-required>}}}
+## 物品限制，魔力
+MMOItems 提供了物品限制，包括等级和种族的限制，与 MMOCore 兼容。MMOItems 的魔杖物品也可以使用魔力或者耐力/星能，这也被 MMOCore 支持。
 
-**Recipe example**, where the player must be at least Lvl 5 in //Smithing//.
+## MMOItems 合成的额外特性
+在 MMOItems 中，部分配方需要有特定的条件达到才能使玩家可以合成。MMOCore 添加了职业等级限制，比如玩家必须达到某些等级的 X 级，才可以使用这个配方。
+**条件格式** `profession <profession-name> <level-required>`
+
+**样例配方**，玩家需要达到 5 级的修理。
 ```
     steel-sword:
         output:
@@ -35,10 +38,10 @@ In MMOItems, some recipes have specific conditions which must be met for the pla
         - 'mmoitem MATERIAL STEEL_INGOT 4 Steel_Ingot'
 ```
 
-MMOCore also adds a new type of crafting trigger (actions made when a recipe is used), which can be used to give experience to a player (either main experience, or experience in a specific profession).
-**Trigger format:** {{{exp <profession-name> <experience-amount>}}}
+MMOCore 也添加了新的合成触发器（当一个配方被使用的时候），可以用于给玩家经验（主经验或者对应职业的经验）。
+**触发器格式** `exp <profession-name> <experience-amount>`
 
-**Same example**, which grants 10 //Smithing //EXP when used
+**样例**，使用后获得 10 点修理等级的经验。
 ```
     steel-sword:
         output:
